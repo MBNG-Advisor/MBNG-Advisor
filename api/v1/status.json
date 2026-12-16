@@ -46,23 +46,85 @@
     },
     "leveling-materials": {
       "verified_at": "2026-11-08",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "devnote-3605317",
+          "kind": "post",
+          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+          "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:11Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
+        },
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
+        }
+      ]
     },
     "link-bonus": {
       "verified_at": "2026-10-27",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "devnote-3605317",
+          "kind": "post",
+          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+          "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:11Z",
+          "matched": [
+            "숙련 연계"
+          ]
+        }
+      ]
     },
     "mado-gear-s3": {
       "verified_at": "2026-12-17",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "혹한의 장비",
+            "영혼석",
+            "마력석",
+            "마도 저항 장비"
+          ]
+        }
+      ]
     },
     "mado-resist": {
       "verified_at": "2026-12-17",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "마도 저항"
+          ]
+        }
+      ]
     },
     "maintenance": {
       "verified_at": "2026-12-17",
@@ -76,23 +138,119 @@
     },
     "season3-schedule": {
       "verified_at": "2026-12-17",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "devnote-3605317",
+          "kind": "post",
+          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+          "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:11Z",
+          "matched": [
+            "시즌3"
+          ]
+        },
+        {
+          "key": "notice-3605315",
+          "kind": "post",
+          "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:08Z",
+          "matched": [
+            "시즌3"
+          ]
+        },
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "시즌3",
+            "시즌 3",
+            "크라테야",
+            "화이트 서큐버스",
+            "나이트메어 드릴",
+            "룬다 어비스"
+          ]
+        }
+      ]
     },
     "soulstream": {
       "verified_at": "2026-11-10",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "소울스트림"
+          ]
+        }
+      ]
     },
     "summon-barrier": {
       "verified_at": "2026-11-09",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "devnote-3605317",
+          "kind": "post",
+          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+          "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:11Z",
+          "matched": [
+            "불길한 소환의 결계"
+          ]
+        }
+      ]
     },
     "weekly": {
       "verified_at": "2026-12-17",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "devnote-3605317",
+          "kind": "post",
+          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+          "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:11Z",
+          "matched": [
+            "주간 횟수",
+            "클리어 전리품",
+            "아르바이트",
+            "뱅가드 브리치"
+          ]
+        },
+        {
+          "key": "update-3605161-17ee75",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T23:17:04Z",
+          "matched": [
+            "주간 전리품",
+            "주간 미션",
+            "클리어 전리품",
+            "입장 횟수",
+            "신규 레이드",
+            "아르바이트",
+            "길드 미션",
+            "뱅가드 브리치"
+          ]
+        }
+      ]
     }
   }
 }

@@ -21,6 +21,21 @@
   "tables": {
     "events": [
       {
+        "id": "3606495",
+        "title": "마비노기 모바일 시즌3 업데이트 기념 복귀 모험가님을 위한 넥슨캐시 플레이 미션 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.13(수) 오후 11시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-13",
+        "end_time": "23:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3606495",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
         "id": "3605182",
         "title": "에린 상점 이벤트 안내",
         "period": "2026.12.17(목) 점검 후 ~ 2027.6.24(목) 오전 5시 59분까지",

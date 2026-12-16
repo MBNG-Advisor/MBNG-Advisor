@@ -15,7 +15,8 @@
         "3501174": "신규/복귀 모험가님을 위한 슬기로운 시즌2 꿀팁 모음집",
         "3545060": "최근 운영과 준비 중인 업데이트에 대해 안내드립니다.",
         "3563156": "(수정) 10/15(목) 업데이트 예정 사항에 대해 안내해 드립니다.",
-        "3574742": "11/5(목) 업데이트 미리보기: 주술회전 콜라보 및 레이드 등의 업데이트 소식을 전해드립니다."
+        "3574742": "11/5(목) 업데이트 미리보기: 주술회전 콜라보 및 레이드 등의 업데이트 소식을 전해드립니다.",
+        "3605317": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄"
       }
     },
     "News/Notice": {
@@ -65,7 +66,8 @@
         "3605156": "이스칼드 레아스 토탈 패키지 종합 안내",
         "3605158": "신규 전설 패션 장비 ‘아스트로캣’ 안내",
         "3605159": "12/17(목) 신규 스타터 패키지 안내",
-        "3605307": "Google Play Points 6배 적립 프로모션 안내"
+        "3605307": "Google Play Points 6배 적립 프로모션 안내",
+        "3605315": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내"
       }
     },
     "News/Update": {
@@ -84,7 +86,7 @@
         "3582627": "(수정) 11/19(목) 업데이트 노트",
         "3586879": "11/26(목) 업데이트 노트",
         "3592472": "12/3(목) 업데이트 노트",
-        "3605161": "12/17(목) 업데이트 노트"
+        "3605161": "(추가) 12/17(목) 업데이트 노트"
       }
     }
   },
@@ -495,6 +497,43 @@
       }
     },
     {
+      "key": "devnote-3605317",
+      "kind": "post",
+      "board": "News/Devnote",
+      "post_id": "3605317",
+      "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+      "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-16T23:17:11Z",
+      "datasets": [
+        "leveling-materials",
+        "link-bonus",
+        "season3-schedule",
+        "summon-barrier",
+        "weekly"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "link-bonus": [
+          "숙련 연계"
+        ],
+        "season3-schedule": [
+          "시즌3"
+        ],
+        "summon-barrier": [
+          "불길한 소환의 결계"
+        ],
+        "weekly": [
+          "주간 횟수",
+          "클리어 전리품",
+          "아르바이트",
+          "뱅가드 브리치"
+        ]
+      }
+    },
+    {
       "key": "notice-3605152-075bbd",
       "kind": "post-edited",
       "board": "News/Notice",
@@ -511,7 +550,100 @@
           "소울스트림"
         ]
       }
+    },
+    {
+      "key": "notice-3605315",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3605315",
+      "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-16T23:17:08Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "update-3605161-17ee75",
+      "kind": "post-edited",
+      "board": "News/Update",
+      "post_id": "3605161",
+      "title": "(추가) 12/17(목) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-16T23:17:04Z",
+      "datasets": [
+        "leveling-materials",
+        "mado-gear-s3",
+        "mado-resist",
+        "season3-schedule",
+        "soulstream",
+        "weekly"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "mado-gear-s3": [
+          "혹한의 장비",
+          "영혼석",
+          "마력석",
+          "마도 저항 장비"
+        ],
+        "mado-resist": [
+          "마도 저항"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "시즌 3",
+          "크라테야",
+          "화이트 서큐버스",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "soulstream": [
+          "소울스트림"
+        ],
+        "weekly": [
+          "주간 전리품",
+          "주간 미션",
+          "클리어 전리품",
+          "입장 횟수",
+          "신규 레이드",
+          "아르바이트",
+          "길드 미션",
+          "뱅가드 브리치"
+        ]
+      }
     }
   ],
-  "posts": {}
+  "posts": {
+    "News/Devnote/3605317": {
+      "hash": "3c204cbddb8c3a5e6291dfc3609bea0fec9fee8ee26dda599c68512a91c0a878",
+      "date": "2026-12-17",
+      "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+      "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605315": {
+      "hash": "69ffa314b3108affed8823c8eff157cbbb54400ba242e572057973fe30bff5a7",
+      "date": "2026-12-17",
+      "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
+      "checked": "2026-12-17"
+    },
+    "News/Update/3605161": {
+      "hash": "6eed1fed8cad8dd6179fcbadb64da6a4e2ea07cc9796c3e4f3b45f62d1d8f167",
+      "date": "2026-12-16",
+      "title": "(추가) 12/17(목) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+      "checked": "2026-12-17"
+    }
+  }
 }

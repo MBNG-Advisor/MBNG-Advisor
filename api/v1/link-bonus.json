@@ -12,8 +12,20 @@
   "description": "숙련 연계 대상 무기의 ★와 각인 강화 단계별 각인 룬 값, 아군 회복에 적용될 때의 대체 값, 추가 공격력 계산식",
   "verified_at": "2026-10-27",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "devnote-3605317",
+        "kind": "post",
+        "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
+        "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+        "date": "2026-12-17",
+        "detected_at": "2026-12-16T23:17:11Z",
+        "matched": [
+          "숙련 연계"
+        ]
+      }
+    ]
   },
   "params": {
     "diff_rate": 0.4,

@@ -6,7 +6,16 @@
 <atom:link href="https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:17:16 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:17:18 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 1건</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-526166ae2dc28f34</guid>
+<pubDate>Wed, 16 Dec 2026 23:17:18 GMT</pubDate>
+<category>events</category>
+<description>추가: 마비노기 모바일 시즌3 업데이트 기념 복귀 모험가님을 위한 넥슨캐시 플레이 미션 이벤트 안내 (2026.12.17(목) 점검 후 ~ 2027.1.13(수) 오후 11시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 종료 15건</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
