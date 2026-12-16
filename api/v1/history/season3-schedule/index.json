@@ -1,0 +1,21 @@
+{
+  "api": "MBNG Advisor 데이터 API",
+  "version": "v1",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
+  },
+  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
+  "dataset": "season3-schedule",
+  "title": "시즌 3 적용 일정",
+  "versions": [
+    {
+      "revision": 1,
+      "date": "2026-12-17",
+      "hash": "71253f832885c129",
+      "summary": "새 데이터: 시즌 3 적용 일정(12/16~2027-01-14)",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/1.json"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "api": "MBNG Advisor 데이터 API",
+  "version": "v1",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
+  },
+  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
+  "dataset": "mado-resist",
+  "title": "마도 저항 초과 피해",
+  "revision": 2,
+  "date": "2026-12-17",
+  "summary": "시즌 3 신규 콘텐츠(크라테야, 룬다 어비스 신규 구역)의 필요 마도 저항·마도 압력 추가",
+  "hash": "33c9228a91873d38",
+  "params": {
+    "cap_pct": 50
+  },
+  "data": {
+    "examples": [
+      {
+        "over": 500,
+        "final_damage_pct": 4.1,
+        "src": [
+          "guide-3481543"
+        ]
+      },
+      {
+        "over": 1000,
+        "final_damage_pct": 7.9,
+        "src": [
+          "guide-3481543"
+        ]
+      },
+      {
+        "over": 2000,
+        "final_damage_pct": 14.6,
+        "src": [
+          "guide-3481543"
+        ]
+      },
+      {
+        "over": 4000,
+        "final_damage_pct": 25,
+        "src": [
+          "guide-3481543"
+        ]
+      },
+      {
+        "over": 8000,
+        "final_damage_pct": 37.5,
+        "src": [
+          "guide-3481543"
+        ]
+      }
+    ],
+    "content_pressure": [
+      {
+        "content": "레이드 크라테야",
+        "difficulty": "입문",
+        "from": "2026-12-21T06:00:00+09:00",
+        "need_power": 85500,
+        "rec_power": 90000,
+        "over_power": 103500,
+        "need_resist": 2000,
+        "pressure": 3000,
+        "src": [
+          "upd-3605161"
+        ]
+      },
+      {
+        "content": "레이드 크라테야",
+        "difficulty": "어려움",
+        "from": "2026-12-21T06:00:00+09:00",
+        "need_power": 112000,
+        "rec_power": 118000,
+        "over_power": 135500,
+        "need_resist": 2900,
+        "pressure": 3900,
+        "src": [
+          "upd-3605161"
+        ]
+      },
+      {
+        "content": "룬다 어비스 신규 구역",
+        "difficulty": "입문",
+        "from": "2026-12-21T06:00:00+09:00",
+        "need_power": 88000,
+        "rec_power": 93000,
+        "over_power": 106500,
+        "need_resist": 1500,
+        "pressure": 2500,
+        "src": [
+          "upd-3605161"
+        ]
+      },
+      {
+        "content": "룬다 어비스 신규 구역",
+        "difficulty": "어려움",
+        "from": "2026-12-21T06:00:00+09:00",
+        "need_power": 105000,
+        "rec_power": 111000,
+        "over_power": 127000,
+        "need_resist": 2200,
+        "pressure": 3200,
+        "src": [
+          "upd-3605161"
+        ]
+      }
+    ]
+  }
+}

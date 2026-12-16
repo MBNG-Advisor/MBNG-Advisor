@@ -170,9 +170,11 @@
                 "events",
                 "leveling-materials",
                 "link-bonus",
+                "mado-gear-s3",
                 "mado-resist",
                 "maintenance",
                 "rune-engraving-rate",
+                "season3-schedule",
                 "soulstream",
                 "summon-barrier",
                 "weekly"
@@ -224,9 +226,11 @@
                 "events",
                 "leveling-materials",
                 "link-bonus",
+                "mado-gear-s3",
                 "mado-resist",
                 "maintenance",
                 "rune-engraving-rate",
+                "season3-schedule",
                 "soulstream",
                 "summon-barrier",
                 "weekly"
@@ -699,10 +703,120 @@
         }
       }
     },
+    "/v1/mado-gear-s3.json": {
+      "get": {
+        "summary": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
+        "description": "서리의 장비·혹한의 장비를 만드는 데 드는 영혼석·마력석 수량(무기는 클래스 계열별, 장신구·방어구는 부위별)과 재료를 얻는 곳",
+        "tags": [
+          "데이터"
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "api": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "license": {
+                      "$ref": "#/components/schemas/License"
+                    },
+                    "attribution": {
+                      "type": "string"
+                    },
+                    "disclaimer": {
+                      "type": "string"
+                    },
+                    "dataset": {
+                      "type": "string",
+                      "enum": [
+                        "mado-gear-s3"
+                      ]
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "verified_at": {
+                      "type": "string",
+                      "description": "마지막으로 출처와 대조한 날"
+                    },
+                    "status": {
+                      "$ref": "#/components/schemas/Status"
+                    },
+                    "params": {
+                      "type": "object"
+                    },
+                    "notes": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "monitoring": {
+                      "type": "object",
+                      "properties": {
+                        "auto": {
+                          "type": "boolean",
+                          "description": "true: 공식 게시판을 감시가 그대로 옮겨 자동 갱신"
+                        },
+                        "keywords": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "pages": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Source"
+                      }
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "recipes": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/MadoGearS3Recipes"
+                          }
+                        },
+                        "stones": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/MadoGearS3Stones"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/v1/mado-resist.json": {
       "get": {
         "summary": "마도 저항 초과 피해",
-        "description": "마도 저항이 콘텐츠의 압력을 넘은 만큼 늘어나는 최종 피해의 최대치와 공식 예시",
+        "description": "마도 저항이 콘텐츠의 압력을 넘은 만큼 늘어나는 최종 피해의 최대치와 공식 예시, 시즌 3 신규 콘텐츠의 필요 마도 저항·압력",
         "tags": [
           "데이터"
         ],
@@ -791,6 +905,12 @@
                           "type": "array",
                           "items": {
                             "$ref": "#/components/schemas/MadoResistExamples"
+                          }
+                        },
+                        "content_pressure": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/MadoResistContentPressure"
                           }
                         }
                       }
@@ -999,6 +1119,110 @@
                           "type": "array",
                           "items": {
                             "$ref": "#/components/schemas/RuneEngravingRateRates"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/season3-schedule.json": {
+      "get": {
+        "summary": "시즌 3 적용 일정",
+        "description": "시즌 3 '용의 피' 업데이트로 콘텐츠가 열리거나 끝나거나 바뀌는 시각",
+        "tags": [
+          "데이터"
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "api": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "license": {
+                      "$ref": "#/components/schemas/License"
+                    },
+                    "attribution": {
+                      "type": "string"
+                    },
+                    "disclaimer": {
+                      "type": "string"
+                    },
+                    "dataset": {
+                      "type": "string",
+                      "enum": [
+                        "season3-schedule"
+                      ]
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "verified_at": {
+                      "type": "string",
+                      "description": "마지막으로 출처와 대조한 날"
+                    },
+                    "status": {
+                      "$ref": "#/components/schemas/Status"
+                    },
+                    "params": {
+                      "type": "object"
+                    },
+                    "notes": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "monitoring": {
+                      "type": "object",
+                      "properties": {
+                        "auto": {
+                          "type": "boolean",
+                          "description": "true: 공식 게시판을 감시가 그대로 옮겨 자동 갱신"
+                        },
+                        "keywords": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "pages": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Source"
+                      }
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "changes": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/Season3ScheduleChanges"
                           }
                         }
                       }
@@ -1783,6 +2007,114 @@
           }
         }
       },
+      "MadoGearS3Recipes": {
+        "type": "object",
+        "required": [
+          "grade",
+          "type",
+          "target",
+          "materials",
+          "src"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "grade": {
+            "type": "string",
+            "enum": [
+              "서리",
+              "혹한"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "무기",
+              "장신구",
+              "중갑",
+              "경갑",
+              "천옷"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "description": "무기는 클래스 계열, 그 밖에는 부위"
+          },
+          "materials": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "qty"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "qty": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          },
+          "src": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "출처 id 목록(sources.json)"
+          }
+        }
+      },
+      "MadoGearS3Stones": {
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "new",
+          "where",
+          "src"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "영혼석",
+              "마력석"
+            ]
+          },
+          "new": {
+            "type": "boolean",
+            "description": "시즌 3 신규"
+          },
+          "where": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+            "description": "얻을 수 있게 되는 시각"
+          },
+          "src": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "출처 id 목록(sources.json)"
+          }
+        }
+      },
       "MadoResistExamples": {
         "type": "object",
         "required": [
@@ -1802,6 +2134,60 @@
             "minimum": 0,
             "maximum": 100,
             "description": "늘어나는 최종 피해(%)"
+          },
+          "src": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "출처 id 목록(sources.json)"
+          }
+        }
+      },
+      "MadoResistContentPressure": {
+        "type": "object",
+        "required": [
+          "content",
+          "difficulty",
+          "need_power",
+          "rec_power",
+          "over_power",
+          "need_resist",
+          "pressure",
+          "src"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "content": {
+            "type": "string"
+          },
+          "difficulty": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+            "description": "열리는 시각(한국 시간)"
+          },
+          "need_power": {
+            "type": "integer"
+          },
+          "rec_power": {
+            "type": "integer"
+          },
+          "over_power": {
+            "type": "integer",
+            "description": "압도 전투력"
+          },
+          "need_resist": {
+            "type": "integer",
+            "description": "필요 마도 저항"
+          },
+          "pressure": {
+            "type": "integer",
+            "description": "마도 압력"
           },
           "src": {
             "type": "array",
@@ -1956,6 +2342,43 @@
             "minimum": 0,
             "maximum": 100,
             "description": "각인 성공률(%). 실패하면 장비가 저주받음"
+          },
+          "src": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "출처 id 목록(sources.json)"
+          }
+        }
+      },
+      "Season3ScheduleChanges": {
+        "type": "object",
+        "required": [
+          "at",
+          "when",
+          "area",
+          "change",
+          "src"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+            "description": "적용 시각(한국 시간). 점검 후 적용은 점검 종료 예정 시각"
+          },
+          "when": {
+            "type": "string",
+            "description": "공식 글의 시점 표기"
+          },
+          "area": {
+            "type": "string"
+          },
+          "change": {
+            "type": "string"
           },
           "src": {
             "type": "array",
@@ -2151,6 +2574,16 @@
                 "max": {
                   "type": "integer",
                   "minimum": 1
+                },
+                "from": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+                  "description": "이 시각(한국 시간)부터 대상. 없으면 처음부터"
+                },
+                "until": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+                  "description": "이 시각(한국 시간) 전까지 대상. 없으면 계속"
                 }
               }
             }

@@ -11,6 +11,13 @@
   "title": "마도 저항 초과 피해",
   "versions": [
     {
+      "revision": 2,
+      "date": "2026-12-17",
+      "hash": "33c9228a91873d38",
+      "summary": "시즌 3 신규 콘텐츠(크라테야, 룬다 어비스 신규 구역)의 필요 마도 저항·마도 압력 추가",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/2.json"
+    },
+    {
       "revision": 1,
       "date": "2026-11-10",
       "hash": "7b70c2acef3aaeae",

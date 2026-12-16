@@ -11,6 +11,13 @@
   "title": "주간 숙제",
   "versions": [
     {
+      "revision": 4,
+      "date": "2026-12-17",
+      "hash": "96a213a83c51f49e",
+      "summary": "시즌 3: 레이드 목록 날짜 전환(화이트 서큐버스 12/21 종료, 크라테야 12/21 추가), 필드 보스 아에라칸",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/4.json"
+    },
+    {
       "revision": 3,
       "date": "2026-11-27",
       "hash": "5fcd32a13f9f95e4",

@@ -92,6 +92,16 @@
               "max": {
                 "type": "integer",
                 "minimum": 1
+              },
+              "from": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+                "description": "이 시각(한국 시간)부터 대상. 없으면 처음부터"
+              },
+              "until": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+                "description": "이 시각(한국 시간) 전까지 대상. 없으면 계속"
               }
             }
           }
@@ -294,6 +304,54 @@
           "minimum": 0,
           "maximum": 100,
           "description": "늘어나는 최종 피해(%)"
+        },
+        "src": {
+          "$ref": "#/src"
+        }
+      }
+    },
+    "content_pressure": {
+      "type": "object",
+      "required": [
+        "content",
+        "difficulty",
+        "need_power",
+        "rec_power",
+        "over_power",
+        "need_resist",
+        "pressure",
+        "src"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "content": {
+          "type": "string"
+        },
+        "difficulty": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+          "description": "열리는 시각(한국 시간)"
+        },
+        "need_power": {
+          "type": "integer"
+        },
+        "rec_power": {
+          "type": "integer"
+        },
+        "over_power": {
+          "type": "integer",
+          "description": "압도 전투력"
+        },
+        "need_resist": {
+          "type": "integer",
+          "description": "필요 마도 저항"
+        },
+        "pressure": {
+          "type": "integer",
+          "description": "마도 압력"
         },
         "src": {
           "$ref": "#/src"
@@ -594,6 +652,120 @@
             "maintenance"
           ],
           "description": "점검 뒤 첫 등장 시각이 새로 정해짐. 점검 사이에는 주기가 일정"
+        },
+        "src": {
+          "$ref": "#/src"
+        }
+      }
+    }
+  },
+  "mado-gear-s3": {
+    "recipes": {
+      "type": "object",
+      "required": [
+        "grade",
+        "type",
+        "target",
+        "materials",
+        "src"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "grade": {
+          "type": "string",
+          "enum": [
+            "서리",
+            "혹한"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "무기",
+            "장신구",
+            "중갑",
+            "경갑",
+            "천옷"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "description": "무기는 클래스 계열, 그 밖에는 부위"
+        },
+        "materials": {
+          "$ref": "#/materials",
+          "description": "영혼석·마력석만(공지 범위). 혹한 레시피 아이템이 있으면 더 적게 든다"
+        },
+        "src": {
+          "$ref": "#/src"
+        }
+      }
+    },
+    "stones": {
+      "type": "object",
+      "required": [
+        "name",
+        "kind",
+        "new",
+        "where",
+        "src"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "영혼석",
+            "마력석"
+          ]
+        },
+        "new": {
+          "type": "boolean",
+          "description": "시즌 3 신규"
+        },
+        "where": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+          "description": "얻을 수 있게 되는 시각"
+        },
+        "src": {
+          "$ref": "#/src"
+        }
+      }
+    }
+  },
+  "season3-schedule": {
+    "changes": {
+      "type": "object",
+      "required": [
+        "at",
+        "when",
+        "area",
+        "change",
+        "src"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\+09:00$",
+          "description": "적용 시각(한국 시간). 점검 후 적용은 점검 종료 예정 시각"
+        },
+        "when": {
+          "type": "string",
+          "description": "공식 글의 시점 표기"
+        },
+        "area": {
+          "type": "string"
+        },
+        "change": {
+          "type": "string"
         },
         "src": {
           "$ref": "#/src"

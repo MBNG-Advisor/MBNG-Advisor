@@ -50,7 +50,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
       "auto": false,
       "verified_at": "2026-11-08",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
       "tables": {
@@ -72,16 +72,31 @@
       }
     },
     {
+      "id": "mado-gear-s3",
+      "title": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/mado-gear-s3.json",
+      "auto": false,
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "revision": 1,
+      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json",
+      "tables": {
+        "recipes": 40,
+        "stones": 11
+      }
+    },
+    {
       "id": "mado-resist",
       "title": "마도 저항 초과 피해",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/mado-resist.json",
       "auto": false,
-      "verified_at": "2026-11-04",
-      "state": "check_needed",
-      "revision": 1,
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "revision": 2,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/index.json",
       "tables": {
-        "examples": 5
+        "examples": 5,
+        "content_pressure": 4
       }
     },
     {
@@ -111,12 +126,25 @@
       }
     },
     {
+      "id": "season3-schedule",
+      "title": "시즌 3 적용 일정",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
+      "auto": false,
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "revision": 1,
+      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
+      "tables": {
+        "changes": 19
+      }
+    },
+    {
       "id": "soulstream",
       "title": "소울스트림 생산·주간 구매",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/soulstream.json",
       "auto": false,
       "verified_at": "2026-11-10",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
       "tables": {
@@ -130,7 +158,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
       "auto": false,
       "verified_at": "2026-11-09",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
       "tables": {
@@ -142,9 +170,9 @@
       "title": "주간 숙제",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/weekly.json",
       "auto": false,
-      "verified_at": "2026-11-10",
-      "state": "check_needed",
-      "revision": 3,
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "revision": 4,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {
         "items": 13

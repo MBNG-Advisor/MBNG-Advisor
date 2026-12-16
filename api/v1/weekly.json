@@ -10,76 +10,10 @@
   "dataset": "weekly",
   "title": "주간 숙제",
   "description": "매주 월요일 06:00(한국 시간)에 초기화되는 주간 횟수 제한 콘텐츠와 주간 최대 횟수",
-  "verified_at": "2026-11-10",
+  "verified_at": "2026-12-17",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "notice-3592471",
-        "kind": "post",
-        "title": "12/3(목) 정기점검 안내 (06:00~10:00)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
-        "date": "2026-12-01",
-        "detected_at": "2026-12-01T09:17:06Z",
-        "matched": [
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "notice-3592471-d24b4d",
-        "kind": "post-edited",
-        "title": "(완료) 12/3(목) 정기점검 안내 (06:00~07:40)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
-        "date": "2026-12-03",
-        "detected_at": "2026-12-03T08:56:03Z",
-        "matched": [
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "notice-3599459",
-        "kind": "post",
-        "title": "시즌3 콘텐츠 변경 사전 안내 공지",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3599459",
-        "date": "2026-12-11",
-        "detected_at": "2026-12-11T14:17:06Z",
-        "matched": [
-          "주간 전리품",
-          "클리어 전리품",
-          "입장 횟수",
-          "신규 레이드",
-          "길드 미션",
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "page-guide-2839865-49e06429",
-        "kind": "page-changed",
-        "title": "레이드 가이드 본문 변경",
-        "url": "https://mabinogimobile.nexon.com/Info/Guide/2839865",
-        "date": "2026-12-11",
-        "detected_at": "2026-12-11T06:36:00Z",
-        "matched": []
-      },
-      {
-        "key": "update-3605161",
-        "kind": "post",
-        "title": "12/17(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-        "date": "2026-12-16",
-        "detected_at": "2026-12-16T08:15:53Z",
-        "matched": [
-          "주간 전리품",
-          "주간 미션",
-          "클리어 전리품",
-          "입장 횟수",
-          "신규 레이드",
-          "아르바이트",
-          "길드 미션",
-          "뱅가드 브리치"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "reset": "매주 월요일 06:00 (Asia/Seoul)",
@@ -88,11 +22,12 @@
       "미션",
       "성장·생활"
     ],
-    "raid_verified_at": "2026-11-27"
+    "raid_verified_at": "2026-12-17"
   },
   "notes": [
     "요일 아르바이트는 클리어 시 매일 06시에 새로 생겨 주간 상한이 없으므로 제외(아르바이트 가이드 2025-12-18 기준)",
-    "레이드 보스는 레이드 가이드(2026-11-23 기준)의 현재 목록"
+    "레이드 보스는 시즌3 업데이트 노트(12/17) 기준. 화이트 서큐버스는 2026-12-21 05:59 종료, 크라테야는 같은 날 06:00부터(counts의 from·until)",
+    "12/17 점검으로 검은 구멍·결계 주간 달성 횟수가 초기화됨(그 주 검은 구멍 전체 11회, 결계 7회)"
   ],
   "monitoring": {
     "auto": false,
@@ -218,6 +153,15 @@
       "checked": "2026-11-10"
     },
     {
+      "id": "ntc-3599459",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "공지",
+      "title": "시즌3 콘텐츠 변경 사전 안내 공지",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3599459",
+      "published": "2026-12-11"
+    },
+    {
       "id": "upd-3147463",
       "type": "official",
       "type_label": "넥슨 공식 공개 글",
@@ -243,6 +187,15 @@
       "title": "11/5(목) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3575034",
       "published": "2026-11-04"
+    },
+    {
+      "id": "upd-3605161",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "업데이트 노트",
+      "title": "12/17(목) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+      "published": "2026-12-16"
     }
   ],
   "data": {
@@ -320,7 +273,8 @@
           },
           {
             "name": "화이트 서큐버스",
-            "max": 1
+            "max": 1,
+            "until": "2026-12-21T06:00:00+09:00"
           },
           {
             "name": "에이렐",
@@ -329,11 +283,18 @@
           {
             "name": "적월의 스카스",
             "max": 1
+          },
+          {
+            "name": "크라테야",
+            "max": 1,
+            "from": "2026-12-21T06:00:00+09:00"
           }
         ],
         "description": "보스별 주 1회, 난이도와 관계없이 공유",
         "src": [
-          "guide-2839865"
+          "guide-2839865",
+          "upd-3605161",
+          "ntc-3599459"
         ]
       },
       {
@@ -346,10 +307,11 @@
             "max": 1
           }
         ],
-        "description": "주 1회(1회 획득 후 다른 필드 보스도 미지급)",
+        "description": "주 1회(1회 획득 후 다른 필드 보스도 미지급). 12/21 06시부터 거인의 무덤 필드 보스 아에라칸 추가",
         "src": [
           "guide-2751102",
-          "upd-3480721"
+          "upd-3480721",
+          "upd-3605161"
         ]
       },
       {

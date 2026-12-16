@@ -31,6 +31,56 @@
 출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
 </item>
 <item>
+<title>불길한 소환의 결계 시간·신규 육성 스토리 필수 재료·소울스트림 생산·주간 구매 · 시즌 3 업데이트 노트 대조: 값 변경 없음</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json</link>
+<guid isPermaLink="false">mbng-af69aaa29e2de81c</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>summon-barrier</category>
+<category>leveling-materials</category>
+<category>soulstream</category>
+<description>결계 출현 시각 변경 없음
+신규 육성 재료: 메인 퀘스트 6장은 100레벨 이후라 목록 변경 없음(가이드 퀘스트 '100레벨을 향하여' 진행 중단)
+소울스트림 신규 항성 21종 추가, 생산·구매 수치 변경 없음
+출처: 12/17(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3605161</description>
+</item>
+<item>
+<title>시즌 3 적용 일정 · 새 데이터: 시즌 3 적용 일정(12/16~2027-01-14)</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json</link>
+<guid isPermaLink="false">mbng-7b15062b04c1e98f</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>season3-schedule</category>
+<description>출처: 12/17(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3605161
+출처: 시즌3 콘텐츠 변경 사전 안내 공지 https://mabinogimobile.nexon.com/News/Notice/3599459</description>
+</item>
+<item>
+<title>시즌 3 마도 저항 장비(서리·혹한) 제작 재료 · 새 데이터: 시즌 3 서리·혹한 장비의 영혼석·마력석 수량과 획득 지역</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json</link>
+<guid isPermaLink="false">mbng-d8e9fe9423a51796</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>mado-gear-s3</category>
+<description>출처: 시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내 https://mabinogimobile.nexon.com/News/Notice/3604750</description>
+</item>
+<item>
+<title>마도 저항 초과 피해 · 시즌 3 신규 콘텐츠(크라테야, 룬다 어비스 신규 구역)의 필요 마도 저항·마도 압력 추가</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/index.json</link>
+<guid isPermaLink="false">mbng-4b0f2f0101c70753</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>mado-resist</category>
+<description>초과 피해 최대치(50%)와 예시는 변경 없음
+출처: 12/17(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3605161</description>
+</item>
+<item>
+<title>주간 숙제 · 시즌 3: 레이드 목록 날짜 전환(화이트 서큐버스 12/21 종료, 크라테야 12/21 추가), 필드 보스 아에라칸</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/index.json</link>
+<guid isPermaLink="false">mbng-89bac582db1df598</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>weekly</category>
+<description>counts에 from·until(한국 시간) 필드 추가
+나머지 항목 횟수는 시즌3 공지·업데이트 노트와 대조해 변경 없음
+출처: 12/17(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3605161
+출처: 시즌3 콘텐츠 변경 사전 안내 공지 https://mabinogimobile.nexon.com/News/Notice/3599459</description>
+</item>
+<item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 추가 17건</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
 <guid isPermaLink="false">mbng-11d3bdadc48f941a</guid>

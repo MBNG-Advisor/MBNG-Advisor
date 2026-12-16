@@ -12,42 +12,8 @@
   "description": "소울별 서버 내 캐릭터 능력치 합 구간과 시간당 생산 범위, 소울 주간 구매 가격",
   "verified_at": "2026-11-10",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "notice-3605152",
-        "kind": "post",
-        "title": "12/17(목) 신규 스페셜 패키지 안내",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
-        "date": "2026-12-16",
-        "detected_at": "2026-12-16T08:16:05Z",
-        "matched": [
-          "소울스트림"
-        ]
-      },
-      {
-        "key": "update-3605161",
-        "kind": "post",
-        "title": "12/17(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-        "date": "2026-12-16",
-        "detected_at": "2026-12-16T08:15:53Z",
-        "matched": [
-          "소울스트림"
-        ]
-      },
-      {
-        "key": "notice-3605152-075bbd",
-        "kind": "post-edited",
-        "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-16T21:17:07Z",
-        "matched": [
-          "소울스트림"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "weekly_purchase_limit": 30,

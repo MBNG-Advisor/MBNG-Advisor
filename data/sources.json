@@ -202,5 +202,29 @@
     "label": "11/5 업데이트 노트",
     "url": "https://mabinogimobile.nexon.com/News/Update/3575034",
     "published": "2026-11-04"
+  },
+  "upd-3605161": {
+    "type": "official",
+    "kind": "업데이트 노트",
+    "title": "12/17(목) 업데이트 노트",
+    "label": "12/17 업데이트 노트",
+    "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+    "published": "2026-12-16"
+  },
+  "ntc-3599459": {
+    "type": "official",
+    "kind": "공지",
+    "title": "시즌3 콘텐츠 변경 사전 안내 공지",
+    "label": "시즌3 콘텐츠 변경 안내",
+    "url": "https://mabinogimobile.nexon.com/News/Notice/3599459",
+    "published": "2026-12-11"
+  },
+  "ntc-3604750": {
+    "type": "official",
+    "kind": "공지",
+    "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내",
+    "label": "시즌3 마도 저항 장비·신규 룬 안내",
+    "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
+    "published": "2026-12-14"
   }
 }

@@ -46,53 +46,23 @@
     },
     "leveling-materials": {
       "verified_at": "2026-11-08",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "update-3592472",
-          "kind": "post",
-          "title": "12/3(목) 업데이트 노트",
-          "url": "https://mabinogimobile.nexon.com/News/Update/3592472",
-          "date": "2026-12-02",
-          "detected_at": "2026-12-02T09:17:04Z",
-          "matched": [
-            "메인 퀘스트"
-          ]
-        },
-        {
-          "key": "update-3605161",
-          "kind": "post",
-          "title": "12/17(목) 업데이트 노트",
-          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-          "date": "2026-12-16",
-          "detected_at": "2026-12-16T08:15:53Z",
-          "matched": [
-            "메인 퀘스트"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "link-bonus": {
       "verified_at": "2026-10-27",
       "state": "ok",
       "pending": []
     },
+    "mado-gear-s3": {
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "pending": []
+    },
     "mado-resist": {
-      "verified_at": "2026-11-04",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "update-3605161",
-          "kind": "post",
-          "title": "12/17(목) 업데이트 노트",
-          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-          "date": "2026-12-16",
-          "detected_at": "2026-12-16T08:15:53Z",
-          "matched": [
-            "마도 저항"
-          ]
-        }
-      ]
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "pending": []
     },
     "maintenance": {
       "verified_at": "2026-12-17",
@@ -104,132 +74,25 @@
       "state": "ok",
       "pending": []
     },
+    "season3-schedule": {
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "pending": []
+    },
     "soulstream": {
       "verified_at": "2026-11-10",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3605152",
-          "kind": "post",
-          "title": "12/17(목) 신규 스페셜 패키지 안내",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
-          "date": "2026-12-16",
-          "detected_at": "2026-12-16T08:16:05Z",
-          "matched": [
-            "소울스트림"
-          ]
-        },
-        {
-          "key": "update-3605161",
-          "kind": "post",
-          "title": "12/17(목) 업데이트 노트",
-          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-          "date": "2026-12-16",
-          "detected_at": "2026-12-16T08:15:53Z",
-          "matched": [
-            "소울스트림"
-          ]
-        },
-        {
-          "key": "notice-3605152-075bbd",
-          "kind": "post-edited",
-          "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
-          "date": "2026-12-17",
-          "detected_at": "2026-12-16T21:17:07Z",
-          "matched": [
-            "소울스트림"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "summon-barrier": {
       "verified_at": "2026-11-09",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3599459",
-          "kind": "post",
-          "title": "시즌3 콘텐츠 변경 사전 안내 공지",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3599459",
-          "date": "2026-12-11",
-          "detected_at": "2026-12-11T14:17:06Z",
-          "matched": [
-            "불길한 소환의 결계"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "weekly": {
-      "verified_at": "2026-11-10",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3592471",
-          "kind": "post",
-          "title": "12/3(목) 정기점검 안내 (06:00~10:00)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
-          "date": "2026-12-01",
-          "detected_at": "2026-12-01T09:17:06Z",
-          "matched": [
-            "뱅가드 브리치"
-          ]
-        },
-        {
-          "key": "notice-3592471-d24b4d",
-          "kind": "post-edited",
-          "title": "(완료) 12/3(목) 정기점검 안내 (06:00~07:40)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
-          "date": "2026-12-03",
-          "detected_at": "2026-12-03T08:56:03Z",
-          "matched": [
-            "뱅가드 브리치"
-          ]
-        },
-        {
-          "key": "notice-3599459",
-          "kind": "post",
-          "title": "시즌3 콘텐츠 변경 사전 안내 공지",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3599459",
-          "date": "2026-12-11",
-          "detected_at": "2026-12-11T14:17:06Z",
-          "matched": [
-            "주간 전리품",
-            "클리어 전리품",
-            "입장 횟수",
-            "신규 레이드",
-            "길드 미션",
-            "뱅가드 브리치"
-          ]
-        },
-        {
-          "key": "page-guide-2839865-49e06429",
-          "kind": "page-changed",
-          "title": "레이드 가이드 본문 변경",
-          "url": "https://mabinogimobile.nexon.com/Info/Guide/2839865",
-          "date": "2026-12-11",
-          "detected_at": "2026-12-11T06:36:00Z",
-          "matched": []
-        },
-        {
-          "key": "update-3605161",
-          "kind": "post",
-          "title": "12/17(목) 업데이트 노트",
-          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-          "date": "2026-12-16",
-          "detected_at": "2026-12-16T08:15:53Z",
-          "matched": [
-            "주간 전리품",
-            "주간 미션",
-            "클리어 전리품",
-            "입장 횟수",
-            "신규 레이드",
-            "아르바이트",
-            "길드 미션",
-            "뱅가드 브리치"
-          ]
-        }
-      ]
+      "verified_at": "2026-12-17",
+      "state": "ok",
+      "pending": []
     }
   }
 }
