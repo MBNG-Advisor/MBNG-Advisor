@@ -7,7 +7,7 @@
   },
   "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "monitoring": {
     "boards": [
       "https://mabinogimobile.nexon.com/News/Devnote",
@@ -40,7 +40,7 @@
       "pending": []
     },
     "events": {
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-17",
       "state": "ok",
       "pending": []
     },
@@ -95,7 +95,7 @@
       ]
     },
     "maintenance": {
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-17",
       "state": "ok",
       "pending": []
     },
@@ -126,6 +126,17 @@
           "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
           "date": "2026-12-16",
           "detected_at": "2026-12-16T08:15:53Z",
+          "matched": [
+            "소울스트림"
+          ]
+        },
+        {
+          "key": "notice-3605152-075bbd",
+          "kind": "post-edited",
+          "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
+          "date": "2026-12-17",
+          "detected_at": "2026-12-16T21:17:07Z",
           "matched": [
             "소울스트림"
           ]

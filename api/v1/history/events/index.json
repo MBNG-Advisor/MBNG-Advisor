@@ -11,6 +11,13 @@
   "title": "진행 중 이벤트",
   "versions": [
     {
+      "revision": 17,
+      "date": "2026-12-17",
+      "hash": "ab188528a76a879c",
+      "summary": "진행 중 이벤트: 종료 15건",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/17.json"
+    },
+    {
       "revision": 16,
       "date": "2026-12-16",
       "hash": "a0980c4559d2fdd3",
