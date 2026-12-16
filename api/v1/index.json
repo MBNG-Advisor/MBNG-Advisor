@@ -7,7 +7,7 @@
   },
   "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "docs": "https://wonjeong-dev.github.io/MBNG-Advisor/api/",
   "openapi": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/openapi.json",
   "principles": [
@@ -36,12 +36,12 @@
       "title": "진행 중 이벤트",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/events.json",
       "auto": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-16",
       "state": "ok",
-      "revision": 15,
+      "revision": 16,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 27
+        "events": 44
       }
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/mado-resist.json",
       "auto": false,
       "verified_at": "2026-11-04",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/index.json",
       "tables": {
@@ -89,7 +89,7 @@
       "title": "점검 일정",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/maintenance.json",
       "auto": true,
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-16",
       "state": "ok",
       "revision": 10,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
@@ -116,7 +116,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/soulstream.json",
       "auto": false,
       "verified_at": "2026-11-10",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
       "tables": {

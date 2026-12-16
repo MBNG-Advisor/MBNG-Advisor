@@ -12,8 +12,20 @@
   "description": "마도 저항이 콘텐츠의 압력을 넘은 만큼 늘어나는 최종 피해의 최대치와 공식 예시",
   "verified_at": "2026-11-04",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "update-3605161",
+        "kind": "post",
+        "title": "12/17(목) 업데이트 노트",
+        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+        "date": "2026-12-16",
+        "detected_at": "2026-12-16T08:15:53Z",
+        "matched": [
+          "마도 저항"
+        ]
+      }
+    ]
   },
   "params": {
     "cap_pct": 50

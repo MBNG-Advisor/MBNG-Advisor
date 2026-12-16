@@ -10,7 +10,7 @@
   "dataset": "events",
   "title": "진행 중 이벤트",
   "description": "공식 이벤트 게시판에서 '진행중'으로 표시된 이벤트의 제목과 기간",
-  "verified_at": "2026-12-14",
+  "verified_at": "2026-12-16",
   "status": {
     "state": "ok",
     "pending": []
@@ -43,6 +43,261 @@
   ],
   "data": {
     "events": [
+      {
+        "id": "3605182",
+        "title": "에린 상점 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.6.24(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-06-24",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605182",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605181",
+        "title": "[겨울 축제] 스노우 상점 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.7(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-07",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605181",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605180",
+        "title": "[겨울 축제] 출석 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.7(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-07",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605180",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605179",
+        "title": "[겨울 축제] 나 겨울 요정 아니다 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.7(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-07",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605179",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605178",
+        "title": "[겨울 축제] 미션 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.7(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-07",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605178",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605177",
+        "title": "매일매일 행운 출석 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.3.25(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-03-25",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605177",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605175",
+        "title": "[겨울 축제] 룬 부스트 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605175",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605174",
+        "title": "도전! 크라테야 이벤트 안내",
+        "period": "2026.12.21(월) 오전 6시 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-21",
+        "start_time": "06:00",
+        "start_note": null,
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605174",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605173",
+        "title": "도전! 더 깊은 룬다 어비스로 이벤트 안내",
+        "period": "2026.12.21(월) 오전 6시 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-21",
+        "start_time": "06:00",
+        "start_note": null,
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605173",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605172",
+        "title": "에린 버닝 챌린지 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.3.25(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-03-25",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605172",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605171",
+        "title": "각인 강화 지원 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605171",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605170",
+        "title": "바쁘다 바빠, 점핑업! 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.3.25(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-03-25",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605170",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605169",
+        "title": "(추가) 한번 더! 점핑업! 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.3.25(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-03-25",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605169",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605168",
+        "title": "겨울의 시드스넷타 이벤트 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605168",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605167",
+        "title": "함께 놀자! 친구 초대 이벤트! 안내",
+        "period": "2026.12.17(목) 점검 후 ~ 2027.3.25(목) 오전 5시 59분까지",
+        "start_date": "2026-12-17",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-03-25",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605167",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605166",
+        "title": "(추가) 12/17(목) 넥슨에센셜 신규 상품 업데이트 기념 이벤트 종합 안내",
+        "period": "",
+        "start_date": null,
+        "start_time": null,
+        "start_note": null,
+        "end_date": null,
+        "end_time": null,
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605166",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3605165",
+        "title": "시즌3 ‘용의 피’ 업데이트 기념 이벤트 모아보기",
+        "period": "",
+        "start_date": null,
+        "start_time": null,
+        "start_note": null,
+        "end_date": null,
+        "end_time": null,
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3605165",
+        "src": [
+          "board-events"
+        ]
+      },
       {
         "id": "3599454",
         "title": "(추가) 시즌3 \"BIG CAMPFIRE SHOWCASE\" 방송 기념 온타임 이벤트 안내",

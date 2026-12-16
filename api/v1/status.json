@@ -7,7 +7,7 @@
   },
   "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "monitoring": {
     "boards": [
       "https://mabinogimobile.nexon.com/News/Devnote",
@@ -40,7 +40,7 @@
       "pending": []
     },
     "events": {
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-16",
       "state": "ok",
       "pending": []
     },
@@ -58,6 +58,17 @@
           "matched": [
             "메인 퀘스트"
           ]
+        },
+        {
+          "key": "update-3605161",
+          "kind": "post",
+          "title": "12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-16",
+          "detected_at": "2026-12-16T08:15:53Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
         }
       ]
     },
@@ -68,11 +79,23 @@
     },
     "mado-resist": {
       "verified_at": "2026-11-04",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3605161",
+          "kind": "post",
+          "title": "12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-16",
+          "detected_at": "2026-12-16T08:15:53Z",
+          "matched": [
+            "마도 저항"
+          ]
+        }
+      ]
     },
     "maintenance": {
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-16",
       "state": "ok",
       "pending": []
     },
@@ -83,8 +106,31 @@
     },
     "soulstream": {
       "verified_at": "2026-11-10",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "notice-3605152",
+          "kind": "post",
+          "title": "12/17(목) 신규 스페셜 패키지 안내",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
+          "date": "2026-12-16",
+          "detected_at": "2026-12-16T08:16:05Z",
+          "matched": [
+            "소울스트림"
+          ]
+        },
+        {
+          "key": "update-3605161",
+          "kind": "post",
+          "title": "12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-16",
+          "detected_at": "2026-12-16T08:15:53Z",
+          "matched": [
+            "소울스트림"
+          ]
+        }
+      ]
     },
     "summon-barrier": {
       "verified_at": "2026-11-09",
@@ -153,6 +199,24 @@
           "date": "2026-12-11",
           "detected_at": "2026-12-11T06:36:00Z",
           "matched": []
+        },
+        {
+          "key": "update-3605161",
+          "kind": "post",
+          "title": "12/17(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-16",
+          "detected_at": "2026-12-16T08:15:53Z",
+          "matched": [
+            "주간 전리품",
+            "주간 미션",
+            "클리어 전리품",
+            "입장 횟수",
+            "신규 레이드",
+            "아르바이트",
+            "길드 미션",
+            "뱅가드 브리치"
+          ]
         }
       ]
     }
