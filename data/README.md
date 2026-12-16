@@ -20,12 +20,13 @@
 | `schemas.json` | 표별 레코드 형식(JSON Schema). 빌드가 검사하고 `openapi.json`에 싣습니다 |
 | `sources.json` | 출처 사전 |
 | `changes.json` | 값 변경·재확인 기록. 감시가 자동으로 남긴 항목에는 `auto: true`와 시각 `at`(UTC)이 있습니다 |
-| `watch.json` | 공식 글 감시 상태(본 글, 가이드 본문 해시, 감지한 사건)와 실행 정보(`runner`). `tools/watch-official.mjs`가 씁니다. 넥슨 공식 사이트가 해외 접속에는 한국어 목록을 주지 않아 GitHub Actions가 아니라 한국 PC에서 `tools/watch-local.ps1`로 돌립니다(작업 스케줄러 'MBNG Advisor 공식 글 감시', 1시간마다) |
+| `watch.json` | 공식 글 감시 상태(본 글, 가이드 본문 해시, 최근 45일 업데이트·공지·개발자 노트 글의 본문 해시 `posts`, 감지한 사건)와 실행 정보(`runner`). `tools/watch-official.mjs`가 씁니다. 넥슨 공식 사이트가 해외 접속에는 한국어 목록을 주지 않아 GitHub Actions가 아니라 한국 PC에서 `tools/watch-local.ps1`로 돌립니다(작업 스케줄러 'MBNG Advisor 공식 글 감시', 1시간마다) |
 
 ## 갱신 절차
 
 1. 감시가 사건을 남기면 해당 데이터의 상태가 `check_needed`가 됩니다. 운영자 PC에 Windows 알림이 뜨고, 요약이 `%USERPROFILE%\mbng-watch\재확인-날짜.md`에 남습니다.
    - 감시 PC에는 근거 가이드 본문이 `%USERPROFILE%\mbng-watch\pages`에 보관돼, 요약에 바뀐 낱말(예전·지금)이 함께 나옵니다. 넥슨 글이라 저장소에는 올리지 않습니다.
+   - 업데이트·공지·개발자 노트 글 본문도 `pages\posts`에 보관합니다. 제목이 바뀐 글은 바뀐 낱말을 보여 주고, 6시간마다 최근 14일 업데이트·공지 글을 다시 읽어 제목은 그대로인데 본문만 고친 글도 찾습니다(감시 키워드가 있으면 `post-body-changed` 사건).
    - 가이드 끝의 '본 가이드는 YYYY/M/D의 게임 상황을 기준으로' 문장만 바뀌었으면 사건을 만들지 않고, 출처의 `basis`·`checked`를 고친 뒤 `changes.json`에 '자동 재확인'으로 남깁니다.
 2. 공식 글을 읽거나 게임에서 확인합니다.
 3. 값이 바뀌었으면 `datasets/<id>.json`의 레코드와 `src`를 고치고, 필요하면 `sources.json`에 출처를 더합니다.

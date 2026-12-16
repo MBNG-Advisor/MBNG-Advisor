@@ -141,7 +141,11 @@ export const basisOf = t => { const m = t.match(BASIS_RE); return m ? ymd(+m[1],
 export const sameExceptBasis = (a, b) => a.replace(BASIS_RE, '§') === b.replace(BASIS_RE, '§');
 // 낱말 단위 차이. 바뀐 곳마다 앞 낱말 몇 개와 '- 예전'·'+ 지금'을 돌려준다
 export function wordDiff(a, b, max = 10) {
-  const A = a.split(/\s+/).filter(Boolean), B = b.split(/\s+/).filter(Boolean), n = A.length, m = B.length;
+  // 앞뒤 같은 낱말을 먼저 걷어 내고 가운데만 비교한다(업데이트 노트처럼 긴 글도 한두 군데 고친 경우는 비교할 수 있게)
+  const A0 = a.split(/\s+/).filter(Boolean), B0 = b.split(/\s+/).filter(Boolean);
+  let p = 0; while (p < A0.length && p < B0.length && A0[p] === B0[p]) p++;
+  let s = 0; while (s < A0.length - p && s < B0.length - p && A0[A0.length - 1 - s] === B0[B0.length - 1 - s]) s++;
+  const A = A0.slice(p, A0.length - s), B = B0.slice(p, B0.length - s), n = A.length, m = B.length;
   if (n * m > 2e7) return [{ ctx: '', del: `(본문이 길어 낱말 비교를 생략: 예전 ${n}낱말, 지금 ${m}낱말)`, add: '' }];
   const W = m + 1, L = new Uint16Array((n + 1) * W);
   for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i * W + j] = A[i] === B[j] ? L[(i + 1) * W + j + 1] + 1 : Math.max(L[(i + 1) * W + j], L[i * W + j + 1]);
@@ -149,7 +153,7 @@ export function wordDiff(a, b, max = 10) {
   const flush = () => { if (cur) { H.push(cur); cur = null } };
   while (i < n || j < m) {
     if (i < n && j < m && A[i] === B[j]) { flush(); i++; j++; continue }
-    if (!cur) cur = { ctx: A.slice(Math.max(0, i - 6), i).join(' '), del: [], add: [] };
+    if (!cur) cur = { ctx: A0.slice(Math.max(0, p + i - 6), p + i).join(' '), del: [], add: [] };
     if (j < m && (i >= n || L[i * W + j + 1] >= L[(i + 1) * W + j])) cur.add.push(B[j++]);
     else cur.del.push(A[i++]);
   }
