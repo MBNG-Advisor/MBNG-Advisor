@@ -39,3 +39,7 @@
 `datasets/`에 파일을 만들고 `schemas.json`에 표 형식을 넣습니다(값이 없을 수 있는 필드는 `"type": ["string", "null"]`). 앱에서도 쓰면 `tools/build.mjs`의 `APPGEN`에 앱 상수 생성 함수를 넣고, HTML에 `/*@data:ID*/…/*@end:ID*/` 구간을 둡니다. API에만 내는 데이터는 생성 함수를 넣지 않습니다(`events`).
 
 공식 사이트 읽기(목록·다음 쪽·점검 공지·이벤트 기간·본문 비교)는 `tools/official-parse.mjs`에 모여 있습니다. 공식 사이트의 robots.txt는 전체 허용이고(2026-11-10 확인), sitemap.xml에는 FAQ만 있어 새 가이드를 자동으로 찾지는 못합니다.
+
+## 룬 사용 순위·룬 경합 (앱 전용, 자동)
+
+커뮤니티 자료(황산갈매기 자료실 주간 채용률)라 `data/`와 공개 API에는 넣지 않는다. `tools/rune-stats.mjs`가 앱 HTML의 `/*@rune:raw*/`·`/*@rune:rc*/` 구간만 다시 만든다. 감시(`tools/watch-local.ps1`)가 하루 한 번 `--stamp`로 실행하고, 새 주 자료일 때만 파일이 바뀌어 감시 커밋에 함께 실린다. 손으로 돌릴 때는 `node tools/rune-stats.mjs`(새 주가 아니면 아무것도 안 함, `--force`로 강제).

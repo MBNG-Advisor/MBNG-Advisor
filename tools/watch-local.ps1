@@ -41,6 +41,8 @@ try {
   git reset --hard --quiet origin/main 2>&1 | ForEach-Object { W $_ }
   if (Test-Path $sum) { Remove-Item $sum }
   node tools/watch-official.mjs --summary $sum --pages-dir $pages 2>&1 | ForEach-Object { W $_ }
+  # 룬 사용 순위·룬 경합: 하루 한 번 황산갈매기 자료실 대시보드를 확인해 새 주 자료면 앱 구간을 바꾼다(2026-12-17 사용자 승인)
+  node tools/rune-stats.mjs --stamp (Join-Path $base "rune-check.txt") 2>&1 | ForEach-Object { W $_ }
   node tools/build.mjs 2>&1 | ForEach-Object { W $_ }
   if (git status --porcelain data api "MBNG Advisor.html") {
     git add data api "MBNG Advisor.html"
