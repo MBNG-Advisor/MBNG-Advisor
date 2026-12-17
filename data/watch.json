@@ -747,6 +747,42 @@
       }
     },
     {
+      "key": "notice-3595154-b34f457",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3595154",
+      "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:12Z",
+      "datasets": [
+        "link-bonus",
+        "season3-schedule",
+        "soulstream",
+        "weekly"
+      ],
+      "matched": {
+        "link-bonus": [
+          "숙련 연계"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "나이트메어 드릴"
+        ],
+        "soulstream": [
+          "소울스트림",
+          "소울 구매"
+        ],
+        "weekly": [
+          "주간 보상",
+          "주간 미션",
+          "펫 원정대",
+          "아르바이트",
+          "협동 미션"
+        ]
+      }
+    },
+    {
       "key": "notice-3595154-bc2fb49",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -783,6 +819,24 @@
       }
     },
     {
+      "key": "notice-3604288-b118829",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3604288",
+      "title": "넥슨＆삼성 “PlayConnect” 서비스 CBT 예정사항 및 사전 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3604288",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:14Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3604288-b529189",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -797,6 +851,38 @@
       "matched": {
         "season3-schedule": [
           "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3604750-b158df9",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3604750",
+      "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:16Z",
+      "datasets": [
+        "mado-gear-s3",
+        "mado-resist",
+        "season3-schedule"
+      ],
+      "matched": {
+        "mado-gear-s3": [
+          "서리의 장비",
+          "혹한의 장비",
+          "영혼석",
+          "마력석",
+          "마도 저항 장비"
+        ],
+        "mado-resist": [
+          "마도 저항"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "시즌 3",
+          "룬다 어비스"
         ]
       }
     },
@@ -829,6 +915,48 @@
           "시즌3",
           "시즌 3",
           "룬다 어비스"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605121-b5e0c50",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605121",
+      "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:18Z",
+      "datasets": [
+        "mado-gear-s3",
+        "mado-resist",
+        "season3-schedule",
+        "summon-barrier",
+        "weekly"
+      ],
+      "matched": {
+        "mado-gear-s3": [
+          "영혼석",
+          "마도 저항 장비"
+        ],
+        "mado-resist": [
+          "마도 저항"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "크라테야",
+          "화이트 서큐버스",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "summon-barrier": [
+          "불길한 소환의 결계"
+        ],
+        "weekly": [
+          "클리어 전리품",
+          "입장 횟수",
+          "길드 미션",
+          "뱅가드 브리치"
         ]
       }
     },
@@ -893,6 +1021,42 @@
       }
     },
     {
+      "key": "notice-3605142-b3ffbea",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605142",
+      "title": "12/17(목) 신규 데카 스페셜 패키지 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605142",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:19Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605145-b2caa4d",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605145",
+      "title": "12/17(목) 신규 선물하기 상품 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605145",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:21Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605145-b843fe8",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -905,6 +1069,28 @@
         "season3-schedule"
       ],
       "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605146-b0e9a25",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605146",
+      "title": "(추가) 12/17(목) 신규 아이템샵 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605146",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:23Z",
+      "datasets": [
+        "leveling-materials",
+        "season3-schedule"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
         "season3-schedule": [
           "시즌3"
         ]
@@ -927,6 +1113,24 @@
         "leveling-materials": [
           "메인 퀘스트"
         ],
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605147-b85f4c1",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605147",
+      "title": "12/17(목) NEW 클래스 패키지 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605147",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:24Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
         "season3-schedule": [
           "시즌3"
         ]
@@ -969,6 +1173,24 @@
       }
     },
     {
+      "key": "notice-3605148-b8decd2",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605148",
+      "title": "12/17(목) 깜짝 특가 상품 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605148",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:26Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605149-b4c591a",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -977,6 +1199,24 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605149",
       "date": "2026-12-17",
       "detected_at": "2026-12-17T06:17:27Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605149-b556fd4",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605149",
+      "title": "12/17(목) 신규 알뜰 상품 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605149",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:28Z",
       "datasets": [
         "season3-schedule"
       ],
@@ -1005,6 +1245,24 @@
       }
     },
     {
+      "key": "notice-3605150-bdba3e3",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605150",
+      "title": "12/17(목) 신규 모험가 프리미엄 패스 ＆ 클라우드 플라이트 컬렉션 백 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605150",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:30Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605151-b90a25a",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -1013,6 +1271,24 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605151",
       "date": "2026-12-17",
       "detected_at": "2026-12-17T06:17:30Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605151-be1e2e8",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605151",
+      "title": "12/17(목) 신규 연속 패키지 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605151",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:31Z",
       "datasets": [
         "season3-schedule"
       ],
@@ -1041,6 +1317,28 @@
       }
     },
     {
+      "key": "notice-3605152-b3dac4d",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605152",
+      "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:33Z",
+      "datasets": [
+        "season3-schedule",
+        "soulstream"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ],
+        "soulstream": [
+          "소울스트림"
+        ]
+      }
+    },
+    {
       "key": "notice-3605152-b89b829",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -1063,6 +1361,24 @@
       }
     },
     {
+      "key": "notice-3605153-b094f77",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605153",
+      "title": "12/17(목) 펫 럭키박스 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605153",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:35Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605153-bb9b802",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -1081,6 +1397,24 @@
       }
     },
     {
+      "key": "notice-3605154-b4cd6d6",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605154",
+      "title": "12/17(목) 패션 럭키박스 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605154",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:37Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605154-badc99b",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -1089,6 +1423,24 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605154",
       "date": "2026-12-17",
       "detected_at": "2026-12-17T06:17:35Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605156-b76ce6e",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605156",
+      "title": "이스칼드 레아스 토탈 패키지 종합 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605156",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:38Z",
       "datasets": [
         "season3-schedule"
       ],
@@ -1135,6 +1487,24 @@
       }
     },
     {
+      "key": "notice-3605158-b7bd7d3",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605158",
+      "title": "신규 전설 패션 장비 ‘아스트로캣’ 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605158",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:40Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3605159-b5125ca",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -1143,6 +1513,42 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605159",
       "date": "2026-12-17",
       "detected_at": "2026-12-17T06:17:40Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605159-b7bffa8",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605159",
+      "title": "12/17(목) 신규 스타터 패키지 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605159",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:42Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605307-bf300fc",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605307",
+      "title": "Google Play Points 6배 적립 프로모션 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605307",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:43Z",
       "datasets": [
         "season3-schedule"
       ],
@@ -1179,6 +1585,24 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
       "date": "2026-12-17",
       "detected_at": "2026-12-16T23:17:08Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "notice-3605315-bc959e1",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605315",
+      "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T12:17:45Z",
       "datasets": [
         "season3-schedule"
       ],
@@ -1313,140 +1737,140 @@
       "checked": "2026-12-17"
     },
     "News/Notice/3595154": {
-      "hash": "c2fb49a9d3a96869b70c02a1b9287641a39d29e3d8ca713e3cea56b7dca3d1a2",
+      "hash": "34f4570cdb5bd2f50eb9ca0d99cd15fd7fba45f08e0330cfbca1009be2fa1460",
       "date": "2026-12-16",
       "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
       "checked": "2026-12-17"
     },
     "News/Notice/3604288": {
-      "hash": "52918987ad4f49adc7bc4a4ba69172013bc206287bf4dd3a1de3a18cb893d6da",
+      "hash": "1188297a3cbdce028fbf53c84dbff62cd4bcab012cab52bc3f44848864e69d1c",
       "date": "2026-12-14",
       "title": "넥슨＆삼성 “PlayConnect” 서비스 CBT 예정사항 및 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3604288",
       "checked": "2026-12-17"
     },
     "News/Notice/3604750": {
-      "hash": "ae057ff8a5eb23d720ce992cee656681ed7fb2cbc273391803ee356ca620a034",
+      "hash": "158df9deb84132c2229c3b9acae99c85b9883be5017970b80c33d869e261527d",
       "date": "2026-12-14",
       "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
       "checked": "2026-12-17"
     },
     "News/Notice/3605121": {
-      "hash": "96773688c7712bab216ceb717962fb2a2f1e2dc5e050be46a97818e0c6d91734",
+      "hash": "5e0c5053c346a10f187f0a89f3814acecb19deb9f368159466df6ccb0757abe2",
       "date": "2026-12-15",
       "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
       "checked": "2026-12-17"
     },
     "News/Notice/3605142": {
-      "hash": "176410a89b8e4e4d8b4496e2208a37562b1ea9bf3699acab33b53698bbd784c7",
+      "hash": "3ffbea6eedccb91e7582879f818d48aefd0f24ef9cec10c3b86d72ad958a2315",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 데카 스페셜 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605142",
       "checked": "2026-12-17"
     },
     "News/Notice/3605145": {
-      "hash": "843fe81b6afd5b16d379ab1e230f534e56538b2adc5b284026b1253b8668f8c5",
+      "hash": "2caa4d30d19c50fd5ce4e3b2451307e7646ccda74ab4ea527d0a31957daa8c3c",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 선물하기 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605145",
       "checked": "2026-12-17"
     },
     "News/Notice/3605146": {
-      "hash": "4ea05a386ba1c5d86681203d614e8513a80f5bcfc0322af87b0d9bcca26b4d14",
+      "hash": "0e9a25b506fad322a93ee2a42980dfa5c54cb03b8fb11ae8f02b3e2b5e624020",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 신규 아이템샵 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605146",
       "checked": "2026-12-17"
     },
     "News/Notice/3605147": {
-      "hash": "e6b8779b3b29e6e6528d2fa5b9c30e1c5a1ff935eac6a377a4e69c1185de225e",
+      "hash": "85f4c111f222a3d1cf23d93e28cc3ec79076d2b5c416cc0cc9bb8a88efbc9ed8",
       "date": "2026-12-16",
       "title": "12/17(목) NEW 클래스 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605147",
       "checked": "2026-12-17"
     },
     "News/Notice/3605148": {
-      "hash": "2750718cc047e757b276556f01cda3a1668dbecb410c2b0e345a0808774aee0f",
+      "hash": "8decd2bcb3088737968c6917db7a78ee4e91ea366ab50a8a6d45598ccc019def",
       "date": "2026-12-16",
       "title": "12/17(목) 깜짝 특가 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605148",
       "checked": "2026-12-17"
     },
     "News/Notice/3605149": {
-      "hash": "4c591ad0a78d15e094981a9af4a41dc6bfd56c24969731dc10137f53cf028514",
+      "hash": "556fd4d6f5c49d65fa4fddb6d0bb49ab899274abc74ee9e1abc3cf83d60253ff",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 알뜰 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605149",
       "checked": "2026-12-17"
     },
     "News/Notice/3605150": {
-      "hash": "a4445fdeba6c5543bf915f43d09f64a4c20bd90e866f2050b6b346ebe7872fe5",
+      "hash": "dba3e3fea137604459b8551a0f67e09fda54fa9b2b49d22f97f26d2c9784348d",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 모험가 프리미엄 패스 ＆ 클라우드 플라이트 컬렉션 백 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605150",
       "checked": "2026-12-17"
     },
     "News/Notice/3605151": {
-      "hash": "90a25a982ac742686a9a6eca4fb6c72bf332e251f0b4b1edc4982cd60aa614ce",
+      "hash": "e1e2e82a6f0c14b3cd1a228d96e240d0e92eac736d64c73f5226fe424e67acd7",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 연속 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605151",
       "checked": "2026-12-17"
     },
     "News/Notice/3605152": {
-      "hash": "89b829d0f95295b00d9fa3e830540859b1760351f4096f4cd8552ec0c527fdcf",
+      "hash": "3dac4d4953a57c0ce3c6621427f013378b5aad6feb96967e32ed1916147cc7d4",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
       "checked": "2026-12-17"
     },
     "News/Notice/3605153": {
-      "hash": "b9b802509cc31ab69898596c61e7de4649081ca7e4addc29395d898b063ff69d",
+      "hash": "094f77443e9a7a844cefba33dc71aedf3de9d333dcf52a1ba2cf0bc469749acb",
       "date": "2026-12-16",
       "title": "12/17(목) 펫 럭키박스 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605153",
       "checked": "2026-12-17"
     },
     "News/Notice/3605154": {
-      "hash": "adc99bb030e8ac6f0bf18a67126c00630b847373d4fff6e19e4fe7b339f0d577",
+      "hash": "4cd6d6556aa86f129995c56d3f13a09fce3c5b8638df6081112872c227d23882",
       "date": "2026-12-16",
       "title": "12/17(목) 패션 럭키박스 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605154",
       "checked": "2026-12-17"
     },
     "News/Notice/3605156": {
-      "hash": "b5f7c9bed27b25530aae42198f3c50dc7a72bda74b4b0e97c5e4b3d37830ff7c",
+      "hash": "76ce6e6f07ab08e0cff9bfe5b7c5559ccef9d8f3853dc3f72a7c8d89c98a4b28",
       "date": "2026-12-16",
       "title": "이스칼드 레아스 토탈 패키지 종합 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605156",
       "checked": "2026-12-17"
     },
     "News/Notice/3605158": {
-      "hash": "4c6130c22446f40e0b1a1ce6665786199135a21fb66c9365d2f1ed3bede4c8a9",
+      "hash": "7bd7d34a835526b495f62501564f83f7feac5d670622da7bc232332cb3c54ac9",
       "date": "2026-12-16",
       "title": "신규 전설 패션 장비 ‘아스트로캣’ 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605158",
       "checked": "2026-12-17"
     },
     "News/Notice/3605159": {
-      "hash": "5125ca0d0a778a37344e9f2992c1268a53b72bd8ef87e741c5de132557621d3d",
+      "hash": "7bffa834919fd696d336323bda70c1dc951488423c5dc31b624fd965fc640886",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 스타터 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605159",
       "checked": "2026-12-17"
     },
     "News/Notice/3605307": {
-      "hash": "fe1c5bd929601f660808599d634b03d7f665b19a3d44fa00d3e7c88d543e8488",
+      "hash": "f300fc4527a6628f587b1d3b2c2e42a8211d3d3c475bfde3bc7ab016796478e2",
       "date": "2026-12-17",
       "title": "Google Play Points 6배 적립 프로모션 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605307",
       "checked": "2026-12-17"
     },
     "News/Notice/3605315": {
-      "hash": "e7eee6cfb4a1e5da2d9562e2e5ed924a2d2941abf95152bea79f467682123102",
+      "hash": "c959e124e493f08c2a77af78fa82fd6aaa3553ee49c3a4cbae0cd3e3f806e507",
       "date": "2026-12-17",
       "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",

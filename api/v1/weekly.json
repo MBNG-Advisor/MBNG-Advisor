@@ -15,6 +15,21 @@
     "state": "check_needed",
     "pending": [
       {
+        "key": "notice-3595154-b34f457",
+        "kind": "post-body-changed",
+        "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
+        "date": "2026-12-17",
+        "detected_at": "2026-12-17T12:17:12Z",
+        "matched": [
+          "주간 보상",
+          "주간 미션",
+          "펫 원정대",
+          "아르바이트",
+          "협동 미션"
+        ]
+      },
+      {
         "key": "notice-3595154-bc2fb49",
         "kind": "post-body-changed",
         "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
@@ -27,6 +42,20 @@
           "펫 원정대",
           "아르바이트",
           "협동 미션"
+        ]
+      },
+      {
+        "key": "notice-3605121-b5e0c50",
+        "kind": "post-body-changed",
+        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+        "date": "2026-12-17",
+        "detected_at": "2026-12-17T12:17:18Z",
+        "matched": [
+          "클리어 전리품",
+          "입장 횟수",
+          "길드 미션",
+          "뱅가드 브리치"
         ]
       },
       {
