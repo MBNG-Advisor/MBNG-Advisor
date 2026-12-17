@@ -65,8 +65,8 @@
     "title": "어비스 가이드",
     "label": "어비스 가이드",
     "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-    "basis": "2026-07-02",
-    "checked": "2026-11-10"
+    "basis": "2026-12-17",
+    "checked": "2026-12-17"
   },
   "guide-3344477": {
     "type": "official",
@@ -226,5 +226,14 @@
     "label": "시즌3 마도 저항 장비·신규 룬 안내",
     "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
     "published": "2026-12-14"
+  },
+  "notice-3605121": {
+    "type": "official",
+    "kind": "공지",
+    "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
+    "label": "12/17 정기점검 공지",
+    "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+    "basis": "2026-12-17",
+    "checked": "2026-12-17"
   }
 }

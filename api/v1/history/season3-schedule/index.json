@@ -11,6 +11,20 @@
   "title": "시즌 3 적용 일정",
   "versions": [
     {
+      "revision": 3,
+      "date": "2026-12-17",
+      "hash": "4f0b2ee6d6e72842",
+      "summary": "12/17 점검 실제 종료 08:00 반영, 공지 둘째 쪽 글 8건 재확인",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/3.json"
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-17",
+      "hash": "34df56d63ebf74e8",
+      "summary": "시즌 3 점검 뒤 재확인: 값 변경 없음",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/2.json"
+    },
+    {
       "revision": 1,
       "date": "2026-12-17",
       "hash": "71253f832885c129",

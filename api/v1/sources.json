@@ -86,8 +86,8 @@
       "kind": "가이드",
       "title": "어비스 가이드",
       "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-      "basis": "2026-07-02",
-      "checked": "2026-11-10"
+      "basis": "2026-12-17",
+      "checked": "2026-12-17"
     },
     {
       "id": "guide-3344477",
@@ -193,6 +193,16 @@
       "kind": "게임 화면 확인",
       "title": "소울 주간 구매 가격(첫 구매 10,000골드, 회차마다 +20, 소울별 누적 독립)",
       "checked": "2026-10-27"
+    },
+    {
+      "id": "notice-3605121",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "공지",
+      "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+      "basis": "2026-12-17",
+      "checked": "2026-12-17"
     },
     {
       "id": "now-rune-engrave",

@@ -12,20 +12,8 @@
   "description": "마도 저항이 콘텐츠의 압력을 넘은 만큼 늘어나는 최종 피해의 최대치와 공식 예시, 시즌 3 신규 콘텐츠의 필요 마도 저항·압력",
   "verified_at": "2026-12-17",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "update-3605161-17ee75",
-        "kind": "post-edited",
-        "title": "(추가) 12/17(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-16T23:17:04Z",
-        "matched": [
-          "마도 저항"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "cap_pct": 50

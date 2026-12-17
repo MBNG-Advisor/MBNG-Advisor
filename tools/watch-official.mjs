@@ -18,7 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { OFF, today, nowIso, sleep, get, body, parseList, parseMaint, maintKey, fetchEvents, basisOf, sameExceptBasis, wordDiff } from './official-parse.mjs';
+import { OFF, today, nowIso, sleep, get, body, parseList, pager, pageUrl, parseMaint, maintKey, fetchEvents, basisOf, sameExceptBasis, wordDiff } from './official-parse.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BOARDS = ['News/Update', 'News/Notice', 'News/Devnote'];
@@ -87,6 +87,8 @@ for (const board of BOARDS) {
   const html = await get(OFF + board);
   if (!html) continue;
   const L = parseList(html, board);
+  // 공지는 큰 패치 날 패키지 안내가 몰려 점검 공지가 둘째 쪽으로 밀린다(2026-12-17 점검 공지를 놓침). 둘째 쪽도 읽는다
+  if (board === 'News/Notice' && L.length) { const p = pager(html); if (p && p.total > L.length) { await sleep(1500); const h2 = await get(pageUrl(OFF + board, 2, p)); if (h2) for (const x of parseList(h2, board)) if (!L.some(y => y.id === x.id)) L.push(x) } }
   if (!L.length) { console.warn(`목록을 읽지 못함 ${board} (길이 ${html.length}, 제목 ${(html.match(/<title>([^<]*)/) || [])[1] || '없음'}, 글 표시 ${(html.match(/data-threadid/g) || []).length}개)`); continue }
   if (board === 'News/Notice') noticeList = L;
   const B = state.boards[board] || (state.boards[board] = { seen: {} });

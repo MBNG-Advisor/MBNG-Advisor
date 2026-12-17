@@ -12,23 +12,8 @@
   "description": "서리의 장비·혹한의 장비를 만드는 데 드는 영혼석·마력석 수량(무기는 클래스 계열별, 장신구·방어구는 부위별)과 재료를 얻는 곳",
   "verified_at": "2026-12-17",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "update-3605161-17ee75",
-        "kind": "post-edited",
-        "title": "(추가) 12/17(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-16T23:17:04Z",
-        "matched": [
-          "혹한의 장비",
-          "영혼석",
-          "마력석",
-          "마도 저항 장비"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "season": 3

@@ -12,50 +12,8 @@
   "description": "매주 월요일 06:00(한국 시간)에 초기화되는 주간 횟수 제한 콘텐츠와 주간 최대 횟수",
   "verified_at": "2026-12-17",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "devnote-3605317",
-        "kind": "post",
-        "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
-        "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-16T23:17:11Z",
-        "matched": [
-          "주간 횟수",
-          "클리어 전리품",
-          "아르바이트",
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "page-guide-3164452-31c8d49e",
-        "kind": "page-changed",
-        "title": "어비스 가이드 본문 변경",
-        "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-17T00:17:36Z",
-        "matched": []
-      },
-      {
-        "key": "update-3605161-17ee75",
-        "kind": "post-edited",
-        "title": "(추가) 12/17(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-16T23:17:04Z",
-        "matched": [
-          "주간 전리품",
-          "주간 미션",
-          "클리어 전리품",
-          "입장 횟수",
-          "신규 레이드",
-          "아르바이트",
-          "길드 미션",
-          "뱅가드 브리치"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "reset": "매주 월요일 06:00 (Asia/Seoul)",
@@ -151,8 +109,8 @@
       "kind": "가이드",
       "title": "어비스 가이드",
       "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-      "basis": "2026-07-02",
-      "checked": "2026-11-10"
+      "basis": "2026-12-17",
+      "checked": "2026-12-17"
     },
     {
       "id": "guide-3344477",
