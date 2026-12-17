@@ -1758,6 +1758,11 @@ const MD_PRESS=[
 ['레이드 크라테야','어려움','2026-12-21T06:00:00+09:00',112000,118000,135500,2900,3900],
 ['룬다 어비스 신규 구역','입문','2026-12-21T06:00:00+09:00',88000,93000,106500,1500,2500],
 ['룬다 어비스 신규 구역','어려움','2026-12-21T06:00:00+09:00',105000,111000,127000,2200,3200]];/*@end:mado-resist*/
+/* 서리·혹한 단계별 마도 저항: 공식 미공개. 모비라이프 마도저항 계산기에서 읽은 커뮤니티 자료(앱에만 둔다). [종류, 오르는 횟수, 무기[최소,최대,증가], 그 외[최소,최대,증가]] */
+const MD3_DATE='2026-12-17',MD3_URL='https://mabimobi.life/calculator/resist',MD3_T=[['서리',11,[560,1100,54],[280,550,27]],['혹한',21,[1100,1820,36],[550,910,18]]];
+const MD_TY=['잔영','해연','서리','혹한'],MD_S3={서리:1,혹한:1},MD_TT={...MD_T,...Object.fromEntries(MD3_T.map(([k,,,o])=>[k,o]))};
+/* 시즌 3 장비 이름(모비라이프 아이템 도감, 서리·혹한 같은 이름). 무기 순서는 기본값을 고르는 데만 쓴다(사용자가 바꿀 수 있음) */
+const MD_W3=['브로드 소드','자이언트 블레이드','커브드 엣지소드','샤프 트라이던트','커브드 보우','콤파운드 롱보우','켈틱 크로스보우','커브드 완드','프로스트 오브','해머헤드 케인','썬더스톰 코일','커브드 힐링 완드','심볼 크로스 스태프','클래식 쿼터스태프','페더드 의식용 단검','롱 류트','라운드 하프','스파이크 탬버린','런들 대거','커브드 듀얼소드','비스트 너클'],MD_ARM3=['철판 갑옷','징박은 가죽 갑옷','누비 전투복'];
 const MD_W=CRAFT.filter(r=>r[0]==='잔영'&&r[2]==='무기').map(r=>r[1]);
 const MD_SRC={n1217:['News/Update/3605161','12/17 업데이트 노트','2026-12-16 게시'],s3md:['News/Notice/3604750','시즌3 마도 저항 장비·신규 룬 안내','2026-12-14 게시'],mado:['Info/Guide/3481543','공식 마도 저항 가이드','2026-08-13 기준'],alch:['Info/Guide/2751105','공식 연금술 가이드','2026-09-17 기준'],enh:['Info/Guide/2751136','공식 각인 강화 가이드','2026-04-23 기준'],seal:['Info/Guide/3481542','공식 인장 가이드','2026-09-17 기준'],appr:['Info/Guide/2751079','공식 감정·판매 가이드','2025-06-19 기준'],
  n625:['News/Update/3480721','6/25 업데이트 노트','2026-06-24 게시'],n702:['News/Update/3489835','7/2 업데이트 노트','2026-07-01 게시'],n813:['News/Update/3521707','8/13 업데이트 노트','2026-08-12 게시'],n917:['News/Update/3545062','9/17 업데이트 노트','2026-09-16 게시'],n1015:['News/Update/3563175','10/15 업데이트 노트','2026-10-14 게시'],
@@ -1775,46 +1780,67 @@ const MD_SRC={n1217:['News/Update/3605161','12/17 업데이트 노트','2026-12-
  b706:['https://arca.live/b/mabimobile/176001363','아카라이브 엠블럼 기억 각인 글','2026-07-06'],b928:['https://arca.live/b/mabimobile/149134519','아카라이브 ★8 덮어쓰기 글','2025-09-28'],b420:['https://arca.live/b/mabimobile/168284716','아카라이브 기억 각인 비용 글','2026-04-20'],
  b1125:['https://arca.live/b/mabimobile/154934041','아카라이브 부위별 기억 각인 비용 글','2025-11-25'],b704:['https://arca.live/b/mabimobile/175852649','아카라이브 타직업 전설 장신구 룬 글','2026-07-04']};
 const mdL=k=>{const[u,n,d]=MD_SRC[k];return u?`<a href="${/^https/.test(u)?u:NX+u}" target="_blank" rel="noopener">${n}</a>(${d})`:`${n}(${d})`},mdS=(...k)=>`<p class="tiny mdsrc">근거: ${k.map(mdL).join(' · ')}</p>`;
-{const o=S.md&&typeof S.md==='object'?S.md:{},v=o.v&&typeof o.v==='object'?o.v:{};S.md={w:MD_W.includes(o.w)?o.w:MD_W[0],a:MD_ARM.includes(o.a)?o.a:MD_ARM[0],v:{}};
- for(const [k,u,c] of [['무기',2,1],...MD_AP.map(p=>[p,1,1]),['목걸이',1,1],['반지',1,2]])S.md.v[k]=Array.from({length:c},(_,i)=>{const n=Array.isArray(v[k])?Math.floor(Number(v[k][i])):0;return n>0?Math.min(n,700*u):0})}
-const mdSlots=()=>[['무기',S.md.w,2,1,MD_W],...MD_AP.map(p=>[p,`${S.md.a} ${p}`,1,1,MD_ARM.map(m=>`${m} ${p}`)]),['목걸이','페리도트 네크리스',1,1,['페리도트 네크리스']],['반지','페리도트 링',1,2,['페리도트 링']]];
-const mdNext=(c,u,t)=>{const[a,b,s]=MD_T[t];return c<a*u?a*u:Math.min(b*u,c+s*u)},mdSum=V=>V.reduce((a,b)=>a+b,0);
+{const o=S.md&&typeof S.md==='object'?S.md:{},v=o.v&&typeof o.v==='object'?o.v:{};S.md={w:MD_W.includes(o.w)?o.w:MD_W[0],a:MD_ARM.includes(o.a)?o.a:MD_ARM[0],v:{}};S.md.w3=MD_W3.includes(o.w3)?o.w3:MD_W3[MD_W.indexOf(S.md.w)]||MD_W3[0];S.md.a3=MD_ARM3.includes(o.a3)?o.a3:MD_ARM3[MD_ARM.indexOf(S.md.a)]||MD_ARM3[0];
+ for(const [k,u,c] of [['무기',2,1],...MD_AP.map(p=>[p,1,1]),['목걸이',1,1],['반지',1,2]])S.md.v[k]=Array.from({length:c},(_,i)=>{const n=Array.isArray(v[k])?Math.floor(Number(v[k][i])):0;return n>0?Math.min(n,MD_TT.혹한[1]*u):0})}
+/* 부위: [이름, 배수, 칸 수, 내 장비 이름{s2,s3}, 이력용 후보{s2,s3}] */
+const mdSlots=()=>[['무기',2,1,{s2:S.md.w,s3:S.md.w3},{s2:MD_W,s3:MD_W3}],...MD_AP.map(p=>[p,1,1,{s2:`${S.md.a} ${p}`,s3:`${S.md.a3} ${p}`},{s2:MD_ARM.map(m=>`${m} ${p}`),s3:MD_ARM3.map(m=>`${m} ${p}`)}]),['목걸이',1,1,{s2:'페리도트 네크리스',s3:'티어 가넷 네크리스'},{s2:['페리도트 네크리스'],s3:['티어 가넷 네크리스']}],['반지',1,2,{s2:'페리도트 링',s3:'티어 가넷 링'},{s2:['페리도트 링'],s3:['티어 가넷 링']}]];
+const mdSea=t=>MD_S3[t]?'s3':'s2';
+/* 시즌 2에서 확인한 이력 규칙을 네 종류에 그대로 쓴다(시즌 3은 가정): 새로 얻으면 '그 종류 최솟값'과 '지금 이력+한 단계(그 종류 최댓값까지)' 중 큰 값 */
+const mdNext=(c,u,t)=>{const[a,b,s]=MD_TT[t];return c<a*u?a*u:Math.min(b*u,c+s*u)},mdSum=V=>V.reduce((a,b)=>a+b,0);
 function mdBuy(V,u,t){const n=mdNext(Math.max(...V),u,t),i=V.indexOf(Math.min(...V));if(n>V[i])V[i]=n}
-/* 부위 하나를 두 구간으로 나눈다: 1단계는 모든 칸이 해연 최솟값(420, 무기 840)에 닿을 때까지 잔영만·해연 먼저·해연만 중 가장 싼 경로, 2단계는 해연으로 최댓값까지.
-   P는 이력용 최저가(jc·hc)와 고른 무기·재질 가격(jo·ho). 이력은 부위끼리 공유되므로 단계마다 마지막 1개만 내 장비(성능 개선 재료)로 사고 나머지는 최저가로 산다 */
-function mdPlan(V0,u,P){const lo=420*u,hi=700*u,R={cur:mdSum(V0),max:hi*V0.length,p1:null,p2:null,alt:[]};let V=V0;
- const price=(nH,nJ)=>{const lJ=nJ>0,cJ=lJ?nJ-1:0,cH=lJ?nH:nH-1,last=lJ?P.jo:P.ho;return{ok:last>0&&!(cJ&&!P.jc)&&!(cH&&!P.hc),cost:cJ*P.jc+cH*P.hc+last,cJ,cH,lt:lJ?'잔영':'해연'}};
- if(Math.min(...V0)<lo){const run=(h,id)=>{const W=V0.slice();let nH=0,nJ=0;if(h)while((h>1?Math.min(...W):Math.max(...W))<lo&&nH<3){mdBuy(W,u,'해연');nH++}while(Math.min(...W)<lo&&nJ<40){mdBuy(W,u,'잔영');nJ++}return{id,nH,nJ,W,...price(nH,nJ),gain:mdSum(W)-R.cur}};
-  R.alt=[run(0,'j'),run(1,'h'),run(2,'hh')];const C=R.alt.filter(o=>o.ok).sort((a,b)=>a.cost-b.cost||b.gain-a.gain);R.p1=C[0]||{blk:1};if(C[0])V=C[0].W}
- if(!R.p1||!R.p1.blk){const W=V.slice();let n=0;while(Math.min(...W)<hi&&n<60){mdBuy(W,u,'해연');n++}if(n){const p=price(n,0);R.p2=p.ok?{nH:n,...p,gain:mdSum(W)-mdSum(V)}:{blk:1}}}
+/* 가장 싼 구매 순서(다익스트라). 상태는 칸 값(오름차순), 이력용 구매는 그 종류 최저가 cp, 마지막 1개는 내 장비 op로 사서 모든 칸이 T 이상이 되면 끝 */
+function mdSolve(V0,u,T,cp,op){const key=V=>V.join(','),st=new Map(),H=[];
+ const hp=(c,k)=>{H.push([c,k]);let i=H.length-1;while(i){const p=(i-1)>>1;if(H[p][0]<=H[i][0])break;[H[p],H[i]]=[H[i],H[p]];i=p}};
+ const hpop=()=>{const top=H[0],x=H.pop();if(H.length){H[0]=x;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<H.length&&H[l][0]<H[m][0])m=l;if(r<H.length&&H[r][0]<H[m][0])m=r;if(m===i)break;[H[m],H[i]]=[H[i],H[m]];i=m}}return top};
+ const add=(V,c,from,t)=>{const k=key(V),o=st.get(k);if(o&&o.c<=c)return;st.set(k,{V,c,from,t});hp(c,k)};
+ const k0=key(V0.slice().sort((a,b)=>a-b));add(V0.slice().sort((a,b)=>a-b),0,null,null);let best=null;
+ while(H.length){const[c,k]=hpop(),s=st.get(k);if(s.c<c||s.done)continue;s.done=1;if(best&&c>=best.cost)break;
+  for(const t of MD_TY){const W=s.V.slice();mdBuy(W,u,t);W.sort((a,b)=>a-b);const kw=key(W);
+   /* 마지막 1개(내 장비)는 그 장비 값이 그대로 칸에 들어간다(낮은 장비로 끝내면 높은 이력용 장비 값은 남지 않음) */
+   if(op[t]>0){const F=s.V.slice();F[0]=mdNext(F[F.length-1],u,t);if(Math.min(...F)>=T&&(!best||c+op[t]<best.cost))best={cost:c+op[t],k,lt:t,W:F.sort((a,b)=>a-b)}}
+   if(cp[t]>0&&kw!==k)add(W,c+cp[t],k,t)}}
+ if(!best)return{blk:1};const q=[best.lt];for(let k=best.k;k!==k0;){const s=st.get(k);q.unshift(s.t);k=s.from}const n=Object.fromEntries(MD_TY.map(t=>[t,q.filter(x=>x===t).length]));
+ return{cost:best.cost,n,q,lt:best.lt,W:best.W}}
+/* 부위 하나를 두 구간으로 나눈다: 1단계는 모든 칸이 혹한 최솟값(550, 무기 1,100)에 닿을 때까지, 2단계는 혹한 최댓값(910, 무기 1,820)까지. 두 구간 모두 네 종류 중 가장 싼 조합.
+   혹한의 내 장비 매물이 없으면 2단계는 해연 최댓값(700, 무기 1,400)까지만 계산한다. 이력은 부위끼리 공유되므로 단계마다 마지막 1개만 내 장비(성능 개선 재료)로 산다 */
+function mdPlan(V0,u,P){const lo=MD_TT.혹한[0]*u,fb=!(P.op.혹한>0),hi=(fb?MD_TT.해연[1]:MD_TT.혹한[1])*u,R={cur:mdSum(V0),max:MD_TT.혹한[1]*u*V0.length,hi,fb,p1:null,p2:null,alt:null};let V=V0;
+ if(Math.min(...V0)<lo){const s=mdSolve(V0,u,lo,P.cp,P.op),f=o=>Object.fromEntries(MD_TY.map(t=>[t,MD_S3[t]?0:o[t]]));R.p1=s.blk?s:{...s,gain:mdSum(s.W)-R.cur};R.alt=mdSolve(V0,u,lo,f(P.cp),f(P.op));if(!s.blk)V=s.W}
+ R.end=V;if((!R.p1||!R.p1.blk)&&Math.min(...V)<hi){const s=mdSolve(V,u,hi,P.cp,P.op);R.p2=s.blk?s:{...s,gain:mdSum(s.W)-mdSum(V)}}
  return R}
 const mdPx=(t,n)=>{const x=MK.gear[mkz(`${t}의 ${n}ZZ`)];return x&&!x.is_sold_out&&x.min_price?x.min_price:0};
 const mdMin=(t,L)=>L.map(n=>({n,p:mdPx(t,n)})).filter(o=>o.p).sort((a,b)=>a.p-b.p)[0]||{n:'',p:0};
-const mdBuyTxt=(g,r)=>{const a=[g.cJ?`잔영 ${g.cJ}개 ${esc(r.J.n)}`:'',g.cH?`해연 ${g.cH}개 ${esc(r.H.n)}`:''].filter(Boolean).join(' + ');return `${a?`이력용 ${a} · `:''}마지막 1개 ${g.lt}의 ${esc(r.n)}ZZ`};
-const mdHow=o=>o.nH&&o.nJ?`해연 ${o.nH}개 먼저 + 잔영 ${o.nJ}개`:o.nH?`해연 ${o.nH}개`:`잔영 ${o.nJ}개`,mdRate=(c,g)=>g>0?(c/g).toLocaleString('ko-KR',{maximumFractionDigits:c/g<10?1:0}):'0';
+/* 사는 순서가 결과를 바꾸므로(이력 규칙) 같은 종류가 이어지는 구간으로 묶어 순서대로 보인다 */
+const mdRuns=q=>q.reduce((a,t)=>{const l=a[a.length-1];if(l&&l[0]===t)l[1]++;else a.push([t,1]);return a},[]);
+const mdBuyTxt=(g,r)=>{const a=mdRuns(g.q.slice(0,-1)).map(([t,c])=>`${t} ${c}개 ${esc(r.C[t].n)}`).join(' → ');return `${a?`이력용 ${a} · `:''}마지막 1개 ${g.lt}의 ${esc(r.own[mdSea(g.lt)])}ZZ`};
+const mdHow=o=>mdRuns(o.q).map(([t,c])=>`${t} ${c}개`).join(' → '),md3=o=>o.n&&(o.n.서리||o.n.혹한),mdRate=(c,g)=>g>0?(c/g).toLocaleString('ko-KR',{maximumFractionDigits:c/g<10?1:0}):'0';
 function mdEnter(){mdPaint();if(mkk()&&!MK.bad)mkCraft()}
 function mdPaint(){const el=$('mdres');if(!el)return;
  if(!mkk()){el.innerHTML='<div class="empty">거래소 API 키를 연결하면 부위마다 가장 싼 방법과 순서를 지금 시세로 계산합니다. <button class="linkbtn" data-nav="market">거래소에서 키 연결 →</button></div>';return}
  const c=MK.q.get('g|해연');if(!c||!Object.keys(MK.gear).length){el.innerHTML=MK.err?mkErr():'<div class="empty" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div>';return}
- const R=mdSlots().map(([k,n,u,,L])=>{const J=mdMin('잔영',L),H=mdMin('해연',L),pJ=mdPx('잔영',n),pH=mdPx('해연',n);return{k,n,u,J,H,pJ,pH,...mdPlan(S.md.v[k],u,{jc:J.p,hc:H.p,jo:pJ,ho:pH})}});
+ const R=mdSlots().map(([k,u,,own,L])=>{const C={},O={};for(const t of MD_TY){C[t]=mdMin(t,L[mdSea(t)]);O[t]=mdPx(t,own[mdSea(t)])}return{k,u,own,C,O,...mdPlan(S.md.v[k],u,{cp:Object.fromEntries(MD_TY.map(t=>[t,C[t].p])),op:O})}});
  const G=[],O=[],done=new Set();R.forEach(r=>{if(r.p1&&!r.p1.blk)G.push({r,ph:1,...r.p1});if(r.p2&&!r.p2.blk)G.push({r,ph:2,...r.p2})});
  while(G.length){const av=G.filter(g=>g.ph===1||!r1(g.r)||done.has(g.r.k)),g=av.reduce((a,b)=>b.cost/b.gain<a.cost/a.gain?b:a);G.splice(G.indexOf(g),1);if(g.ph===1)done.add(g.r.k);O.push(g)}
  function r1(r){return r.p1&&!r.p1.blk}
  const cur=mdSum(R.map(r=>r.cur)),max=mdSum(R.map(r=>r.max)),S1=O.filter(g=>g.ph===1),all=mdSum(O.map(g=>g.cost)),one=mdSum(S1.map(g=>g.cost)),blk=R.filter(r=>(r.p1&&r.p1.blk)||(r.p2&&r.p2.blk)).map(r=>r.k);let cum=0;
- const s1=r=>{if(!r.p1)return '<b>완료</b><span class="tiny">이미 해연 최솟값 이상입니다</span>';if(r.p1.blk)return '<b>매물 없음</b><span class="tiny">고른 장비의 잔영·해연 매물이 없어 계산하지 못했습니다</span>';const j=r.alt[0],h=r.alt.filter(o=>o.ok&&o.nH).sort((a,b)=>a.cost-b.cost)[0];return `<b>${mdHow(r.p1)} · ${mkn(r.p1.cost)}</b><span class="tiny">+${mkn(r.p1.gain)} · 잔영만 ${j.ok?mkn(j.cost):'매물 없음'} · 해연 쓰면 ${h?mkn(h.cost):'매물 없음'}</span>`};
- const s2=r=>!r.p2?(r.p1&&r.p1.blk?'<b>계산 안 함</b><span class="tiny">1단계를 계산하지 못했습니다</span>':'<b>최대</b><span class="tiny">더 오르지 않습니다</span>'):r.p2.blk?'<b>해연 매물 없음</b><span class="tiny">고른 장비의 해연 매물이 없어 계산하지 못했습니다</span>':`<b>해연 ${r.p2.nH}개 · ${mkn(r.p2.cost)}</b><span class="tiny">+${mkn(r.p2.gain)} · 마도 저항 1당 ${mdRate(r.p2.cost,r.p2.gain)}</span>`;
+ const s1=r=>{if(!r.p1)return '<b>완료</b><span class="tiny">이미 혹한 최솟값 이상입니다</span>';if(r.p1.blk)return '<b>매물 없음</b><span class="tiny">고른 장비의 매물이 없어 계산하지 못했습니다</span>';return `<b>${mdHow(r.p1)} · ${mkn(r.p1.cost)}</b><span class="tiny">+${mkn(r.p1.gain)} · 잔영·해연만 쓰면 ${r.alt&&!r.alt.blk?mkn(r.alt.cost):'매물 없음'}</span>`};
+ const s2=r=>!r.p2?(r.p1&&r.p1.blk?'<b>계산 안 함</b><span class="tiny">1단계를 계산하지 못했습니다</span>':Math.min(...r.end)<r.max/r.end.length?'<b>혹한 매물 없음</b><span class="tiny">내 장비의 혹한 매물이 없고, 해연으로는 더 오르지 않습니다</span>':'<b>최대</b><span class="tiny">더 오르지 않습니다</span>'):r.p2.blk?`<b>매물 없음</b><span class="tiny">${r.fb?'혹한·해연':'혹한'} 매물이 없어 계산하지 못했습니다</span>`:`<b>${mdHow(r.p2)} · ${mkn(r.p2.cost)}</b><span class="tiny">+${mkn(r.p2.gain)} · 마도 저항 1당 ${mdRate(r.p2.cost,r.p2.gain)}${r.fb?` · 내 장비의 혹한 매물이 없어 ${mkn(r.hi)}까지만`:''}</span>`;
  el.innerHTML=`<div class="mdsum"><div><span class="tiny">장비 마도 저항 지금 → 최대</span><b>${mkn(cur)} → ${mkn(max)}</b></div><div><span class="tiny">1단계만 모두 하면</span><b>${mkn(one)}데카</b></div><div><span class="tiny">최대까지 모두 하면</span><b>${mkn(all)}데카</b></div></div>
- <div class="ch">부위별 계산 · 1단계는 모든 칸을 420(무기 840)까지, 2단계는 해연으로 최대까지</div><div class="mdl">${R.map(r=>`<div class="mdr"><div><b>${r.k}</b><span class="tiny">이력용 최저가 잔영 ${r.J.p?mkn(r.J.p):'매물 없음'} · 해연 ${r.H.p?mkn(r.H.p):'매물 없음'}</span><span class="tiny">${esc(r.n)} 잔영 ${r.pJ?mkn(r.pJ):'매물 없음'} · 해연 ${r.pH?mkn(r.pH):'매물 없음'}</span><span class="tiny">지금 ${S.md.v[r.k].map(mkn).join(' · ')} / 최대 ${mkn(r.max)}</span></div><div>${s1(r)}</div><div>${s2(r)}</div></div>`).join('')}</div>
- <div class="ch">추천 순서 · 마도 저항 1당 데카가 낮은 구간부터</div>${O.length?`<ol class="mdo">${O.map(g=>{cum+=g.cost;return `<li><b>${g.r.k} ${g.ph}단계${g.ph===2?'<span class="mdtag" title="서리·혹한 장비의 단계별 수치가 공개되지 않아 해연과 비교하지 못했습니다. 큰 지출은 비교 뒤에 정하는 편이 안전합니다">서리·혹한 비교 전</span>':''}</b><span class="num">${mkn(g.cost)}</span><span class="tiny">${g.ph===1?mdHow(g):`해연 ${g.nH}개`} → +${mkn(g.gain)} · 마도 저항 1당 ${mdRate(g.cost,g.gain)}데카 · 누적 ${mkn(cum)}데카</span><span class="tiny">${mdBuyTxt(g,g.r)}</span></li>`}).join('')}</ol>`:'<div class="empty">모든 부위가 최대입니다.</div>'}
- <p class="tiny mt10">시세를 불러온 시각 ${mkTime(new Date(c.at).toISOString())} · 시세는 실제보다 10~20분 늦을 수 있습니다 · 단위 데카 · 거래소 최저가 매물만 더한 값입니다(제작비는 <button class="linkbtn" data-act="mdcraft" data-t="잔영">장비 제작비</button>에서 비교). 이력은 부위마다 가장 싼 장비(다른 직업 무기·다른 재질 방어구 포함)로 쌓고, 단계마다 마지막 1개만 고른 무기·재질로 계산했습니다. 두 단계를 한 번에 하면 1단계의 마지막 1개도 가장 싼 장비로 바꿀 수 있습니다. 마지막 1개는 감정 때 정해지는 기본 성능이 본 장비 이상이어야 성능 개선이 됩니다. 룬의 마도 저항은 넣지 않았습니다.${blk.length?` 매물이 없어 빠진 부위: ${blk.join(', ')}.`:''}</p>`}
+ <p class="tiny mdasm">서리·혹한은 모비라이프 계산기 수치(${MD3_DATE})와 '시즌 2와 같은 이력 규칙'을 가정해 계산합니다(게임 확인 전). 이 규칙대로면 해연 700인 칸은 서리로는 오르지 않고, 혹한 첫 장에서 718(무기 1,436)이 됩니다.</p>
+ <div class="ch">부위별 계산 · 1단계는 모든 칸을 ${mkn(MD_TT.혹한[0])}(무기 ${mkn(MD_TT.혹한[0]*2)})까지, 2단계는 최대 ${mkn(MD_TT.혹한[1])}(무기 ${mkn(MD_TT.혹한[1]*2)})까지</div><div class="mdl">${R.map(r=>`<div class="mdr"><div><b>${r.k}</b><span class="tiny">이력용 최저가 ${MD_TY.map(t=>`${t} ${r.C[t].p?mkn(r.C[t].p):'없음'}`).join(' · ')}</span><span class="tiny">${esc(r.own.s2)}·${esc(r.own.s3)} ${MD_TY.map(t=>`${t} ${r.O[t]?mkn(r.O[t]):'없음'}`).join(' · ')}</span><span class="tiny">지금 ${S.md.v[r.k].map(mkn).join(' · ')} / 최대 ${mkn(r.max)}</span></div><div>${s1(r)}</div><div>${s2(r)}</div></div>`).join('')}</div>
+ <div class="ch">추천 순서 · 마도 저항 1당 데카가 낮은 구간부터</div>${O.length?`<ol class="mdo">${O.map(g=>{cum+=g.cost;return `<li><b>${g.r.k} ${g.ph}단계${md3(g)?'<span class="mdtag" title="서리·혹한 단계 수치는 모비라이프 계산기 값이고, 해연 이력이 서리·혹한으로 이어진다는 것은 시즌 2 규칙을 그대로 가정했습니다. 게임 확인 전이라 큰 지출 전에 한 장 먼저 확인하는 편이 안전합니다">커뮤니티 수치·가정</span>':''}</b><span class="num">${mkn(g.cost)}</span><span class="tiny">${mdHow(g)} · +${mkn(g.gain)} · 마도 저항 1당 ${mdRate(g.cost,g.gain)}데카 · 누적 ${mkn(cum)}데카</span><span class="tiny">${mdBuyTxt(g,g.r)}</span></li>`}).join('')}</ol>`:'<div class="empty">모든 부위가 최대입니다.</div>'}
+ <p class="tiny mt10">시세를 불러온 시각 ${mkTime(new Date(c.at).toISOString())} · 시세는 실제보다 10~20분 늦을 수 있습니다 · 단위 데카 · 거래소 최저가 매물만 더한 값입니다(제작비는 <button class="linkbtn" data-act="mdcraft" data-t="잔영">장비 제작비</button>에서 비교). 이력은 부위마다 가장 싼 장비(다른 직업 무기·다른 재질 방어구 포함)로 쌓고, 단계마다 마지막 1개만 고른 무기·재질로 계산했습니다. 두 단계를 한 번에 하면 1단계의 마지막 1개도 가장 싼 장비로 바꿀 수 있습니다. 서리·혹한은 커뮤니티 수치와 시즌 2 이력 규칙을 가정했습니다. 마지막 1개는 감정 때 정해지는 기본 성능이 본 장비 이상이어야 성능 개선이 됩니다. 룬의 마도 저항은 넣지 않았습니다.${blk.length?` 매물이 없어 빠진 부위: ${blk.join(', ')}.`:''}</p>`}
 function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt=MGT.includes(S.mg3t)?S.mg3t:'무기',mgM=L=>L.map(([n,q])=>`${esc(n)} ${q}`).join(' · '),sel=(id,L,v)=>`<select id="${id}">${L.map(x=>`<option ${x===v?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
- const inp=mdSlots().flatMap(([k,,,c])=>Array.from({length:c},(_,i)=>{const l=k+(c>1?' '+(i+1):'');return `<div class="field"><label>${l}</label><input inputmode="numeric" data-mv="${k}" data-mx="${i}" value="${S.md.v[k][i]||''}" placeholder="0" aria-label="${l} 지금까지 얻은 가장 높은 마도 저항"></div>`})).join('');
- return `<div class="mdband"><b>시즌 3 · 서리·혹한</b><span>지금 가장 높은 마도 저항 장비</span></div><div class="panel hl"><div class="ph"><h2>서리·혹한 장비 재료와 얻는 곳</h2><span class="tiny">정리 ${MG3_DATE}</span></div>
- <ul class="mdul hint"><li>가장 높은 마도 저항 장비는 '서리의 장비'와 '혹한의 장비'입니다. 무기 기준 3,983~4,420 단계이고, 잔영·해연처럼 최솟값에서 시작해 같은 장비를 반복해서 얻고 감정할 때마다 최댓값까지 오릅니다.</li>
+ const inp=mdSlots().flatMap(([k,,c])=>Array.from({length:c},(_,i)=>{const l=k+(c>1?' '+(i+1):'');return `<div class="field"><label>${l}</label><input inputmode="numeric" data-mv="${k}" data-mx="${i}" value="${S.md.v[k][i]||''}" placeholder="0" aria-label="${l} 지금까지 얻은 가장 높은 마도 저항"></div>`})).join('');
+ return `<div class="mdband"><b>시즌 3 · 서리·혹한</b><span>시즌 3 새 마도 저항 장비</span></div><div class="panel hl"><div class="ph"><h2>서리·혹한 장비 재료와 얻는 곳</h2><span class="tiny">정리 ${MG3_DATE}</span></div>
+ <ul class="mdul hint"><li>시즌 3에 무기 기준 3,983~4,420 단계의 새 마도 저항 장비 '서리의 장비'와 '혹한의 장비'가 나왔습니다. 잔영·해연처럼 최솟값에서 시작해 같은 장비를 반복해서 얻고 감정할 때마다 최댓값까지 오릅니다.</li>
  <li>서리 장비는 크라테야 어려움, 혹한 장비와 혹한 레시피는 룬다 어비스 신규 구역의 클리어 특별 전리품으로도 나옵니다(12/21부터). 혹한 레시피가 있으면 아래 수량보다 적게 듭니다.</li>
  <li>영혼석은 서리·혹한 모두에, 마력석은 혹한에만 씁니다. 공지에 나온 영혼석·마력석만 적었고, 금속·목재 같은 나머지 재료는 아직 확인하지 못했습니다.</li>
- <li>압력을 넘은 만큼 최종 피해가 늘어나는 규칙(최대 ${MD_CAP}%)은 그대로입니다. 서리·혹한의 단계별 수치는 공개되지 않아 아래 잔영·해연 계산에는 넣지 않았습니다.</li>
+ <li>압력을 넘은 만큼 최종 피해가 늘어나는 규칙(최대 ${MD_CAP}%)은 그대로입니다. 서리·혹한의 단계별 수치는 공식 발표가 없습니다. 아래 단계 표는 커뮤니티 자료이고, 순서 계산에는 이 값과 '시즌 2와 같은 이력 규칙'을 가정해 넣었습니다.</li>
  <li>잔영 무기의 룬다 던전 영혼석은 해연 무기와 같은 종류입니다(12/17 노트).</li><li>장비를 바꿔도 남는 것: 본 장비의 각인 강화 포인트는 성능 개선 결과 장비로 이어지고, 인장은 장비가 아니라 슬롯에 남습니다.</li></ul>
+ <div class="ch">감정할 때마다 붙는 마도 저항 <span class="tiny">다른 의견 · <a href="${MD3_URL}" target="_blank" rel="noopener">모비라이프 마도저항 계산기</a>(${MD3_DATE} 확인)</span></div>
+ <div class="tablewrap"><table><thead><tr><th>구분</th><th class="num">무기</th><th class="num">그 외 부위</th></tr></thead><tbody>${MD3_T.map(([k,n,w,o])=>`<tr><td>${k}<div class="tiny">${n}번 오름</div></td>${[w,o].map(v=>`<td class="num">${mkn(v[0])} → ${mkn(v[1])}<div class="tiny">+${v[2]}씩</div></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <ul class="mdul hint"><li>공식 홈페이지에는 서리·혹한의 단계 수치가 없습니다. 같은 계산기의 잔영·해연 값은 공식 값과 모두 같았습니다. 엠블럼 값은 확인하지 못했고, 게임 확인 전입니다.</li>
+ <li>이 값대로라면 서리 최댓값(550, 무기 1,100)은 해연 최댓값(700, 무기 1,400)보다 낮습니다. 해연을 다 올렸다면 해연보다 높아지는 것은 혹한뿐입니다.</li></ul>
  <div class="tabs mt10">${MGT.map(k=>`<button class="tabbtn ${mt===k?'on':''}" data-mg3t="${k}">${k}</button>`).join('')}</div>
  <div class="tablewrap"><table><thead><tr><th>${mt==='무기'?'클래스 계열':'부위'}</th><th>서리의 장비</th><th>혹한의 장비</th></tr></thead><tbody>${[...new Set(MG3.filter(r=>r[1]===mt).map(r=>r[2]))].map(g=>`<tr><td><b>${esc(g)}</b></td>${['서리','혹한'].map(d=>`<td class="tiny">${mgM(MG3.find(r=>r[1]===mt&&r[2]===g&&r[0]===d)[3])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
  <div class="ch">재료를 얻는 곳</div><div class="tablewrap"><table><thead><tr><th>재료</th><th>얻는 곳</th></tr></thead><tbody>${MG3S.map(s=>`<tr><td>${esc(s[0])}${s[2]?' <span class="pak">신규</span>':''}</td><td class="tiny">${esc(s[3])}${s[4]?' · 12/21부터':''}</td></tr>`).join('')}</tbody></table></div>
@@ -1832,10 +1858,10 @@ function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt
  <li>그래서 이력은 그 부위에서 <b class="b">가장 싼 장비</b>로 쌓고, 마지막 1개만 내 장비로 감정해 본 장비에 성능 개선합니다. 다른 직업 무기는 성능 개선 재료로 쓸 수 없으니 무기의 마지막 1개는 반드시 내 직업 무기여야 합니다.</li>
  <li>방어구는 다른 재질도 재료로 쓸 수 있지만 이름·외형·기본 성능이 그 재질로 바뀝니다. 마지막 1개를 내 재질로 하거나, 나중에 기본 성능이 같거나 높은 내 재질 방어구로 다시 덮으세요. 마도 저항은 높은 값이 남습니다.</li>
  <li>마지막 1개의 기본 성능이 본 장비보다 낮으면 옮겨지지 않습니다(성능 개선 조건). 커뮤니티 설명으로는 잔영이 3205 다이스, 해연이 3594 다이스와 같은 등급이라, 본 장비가 이미 해연 등급이면 잔영으로는 옮기기 어렵습니다.</li></ul>${mdS('usr','a704','a726','a826','a630','a1017','alch','n619','rw718','a820')}</div>
- <div class="panel" id="mdq"><div class="ph"><h2>잔영·해연 부위별 순서 계산</h2><span class="tiny">거래소 최저가 기준</span></div>
- <p class="hint">서리·혹한은 단계별 마도 저항 수치가 공개되면 계산에 넣습니다. 지금은 잔영·해연까지만 계산합니다.</p>
- <p class="hint">내 직업 무기와 방어구 재질을 고르고, 부위마다 지금까지 얻은 장비 중 가장 높은 마도 저항을 넣으세요(처음이면 비워 둡니다). 반지는 장착한 두 반지를 각각 넣습니다.</p>
- <div class="mdsel mt10"><div class="field"><label>내 직업 무기</label>${sel('mdw',MD_W,S.md.w)}</div><div class="field"><label>내 방어구 재질</label>${sel('mda',MD_ARM,S.md.a)}</div></div>
+ <div class="panel" id="mdq"><div class="ph"><h2>부위별 순서 계산</h2><span class="tiny">거래소 최저가 기준</span></div>
+ <p class="hint">잔영·해연·서리·혹한 네 종류 중 부위마다 가장 싼 조합을 찾습니다. 서리·혹한 수치와 이력 규칙은 커뮤니티 자료와 가정이라, 게임에서 확인되면 고칩니다.</p>
+ <p class="hint">내 직업 무기와 방어구 재질(시즌 2·시즌 3)을 고르고, 부위마다 지금까지 얻은 장비 중 가장 높은 마도 저항을 넣으세요(처음이면 비워 둡니다). 반지는 장착한 두 반지를 각각 넣습니다.</p>
+ <div class="mdsel mt10"><div class="field"><label>내 직업 무기</label>${sel('mdw',MD_W,S.md.w)}</div><div class="field"><label>내 방어구 재질</label>${sel('mda',MD_ARM,S.md.a)}</div><div class="field"><label>시즌 3 무기</label>${sel('mdw3',MD_W3,S.md.w3)}</div><div class="field"><label>시즌 3 방어구 재질</label>${sel('mda3',MD_ARM3,S.md.a3)}</div></div>
  <div class="mdg mt10">${inp}</div><div class="mt10" id="mdres"></div></div>
  <div class="mdband"><b>성능 개선</b><span>본 장비로 옮기는 규칙과 준비물</span></div><div class="panel"><div class="ph"><h2>본 장비로 옮기기</h2><span class="tiny"><button class="linkbtn" data-nav="perf">성능 개선 자세히 →</button></span></div>
  <ul class="mdul hint"><li>성능 개선을 하면 재료와 대상 중 더 높은 마도 저항이 결과 장비에 적용됩니다. 룬을 각인하고 강화한 본 장비를 대상으로, 마도 저항이 높은 잔영·해연 장비를 재료로 씁니다.</li>
@@ -2040,7 +2066,7 @@ async function mkBoard(bg){const q=S.mq.trim();if(/[ㄱ-ㅎㅏ-ㅣ]$/.test(q))re
  if(!MK.q.has(key)){MK.view=null;mkPaintRes()}
  try{const d=await mkFetch(key,q?`/market/prices?search=${encodeURIComponent(q)}&limit=40${cat}`:`/market/prices?sort=${S.mr}&min_count=${MK_MINC}&limit=30${cat}`,bg);if(run===MK.run){MK.view=q?mkRank(d,q):d;MK.err=''}}catch(e){if(run===MK.run){MK.err=e.message;if(!MK.view)MK.view=[]}}
  if(run===MK.run)mkPaint()}
-async function mkCraft(bg){try{for(const t of ['잔영','해연']){const d=await mkFetch('g|'+t,`/market/prices?search=${encodeURIComponent(t+'의')}&limit=100`,bg);for(const x of d)MK.gear[mkz(x.name)]=x}MK.err=''}catch(e){MK.err=e.message}mkPaint()}
+async function mkCraft(bg){try{for(const t of MD_TY){const d=await mkFetch('g|'+t,`/market/prices?search=${encodeURIComponent(t+'의')}&limit=100`,bg);for(const x of d)MK.gear[mkz(x.name)]=x}MK.err=''}catch(e){MK.err=e.message}mkPaint()}
 function mkEnter(){if(!mkk())return;mkLoad();if(S.mt==='board')mkBoard();if(S.mt==='craft')mkCraft();if(S.mt==='watch')mkPins().then(mkPaint,e=>{MK.err=e.message;mkPaint()})}
 function mkTick(){if(S.page==='mado'&&!document.hidden&&mkk()&&!MK.bad){const c=MK.q.get('g|해연');if(!c||Date.now()-c.at>=MK_TTL)mkCraft(1);return}
  if(document.hidden||!mkk()||MK.bad||!['market','proc','barter'].includes(S.page))return;mkLoad(false,1);mkLiqRun();if(S.page==='market'&&S.mt==='board'&&!$('mdlg')?.open){const c=MK.q.get(mkViewKey());if(c&&Date.now()-c.at>=MK_TTL)mkBoard(1)}if(S.page==='market'&&S.mt==='craft'&&!$('mdlg')?.open){const c=MK.q.get('g|해연');if(!c||Date.now()-c.at>=MK_TTL)mkCraft(1)}}
@@ -2899,7 +2925,7 @@ document.addEventListener('input',e=>{const el=e.target;if(el.dataset&&el.datase
  if(el.closest('#soulq'))return soulCalc();
  if(el.closest('#lq'))return linkCalc();
  if(el.closest('#gq'))return gearJudge();
- if(el.dataset.mv&&S.md.v[el.dataset.mv]){const k=el.dataset.mv,m=(k==='무기'?2:1)*700,n=Math.min(m,Number(el.value.replace(/\D/g,''))||0);if(n===m&&el.value!==String(m))el.value=m;S.md.v[k][+el.dataset.mx]=n;save();return mdPaint()}});
+ if(el.dataset.mv&&S.md.v[el.dataset.mv]){const k=el.dataset.mv,m=(k==='무기'?2:1)*MD_TT.혹한[1],n=Math.min(m,Number(el.value.replace(/\D/g,''))||0);if(n===m&&el.value!==String(m))el.value=m;S.md.v[k][+el.dataset.mx]=n;save();return mdPaint()}});
 document.addEventListener('change',e=>{const el=e.target;if(el.id==='vgb'||el.id==='vgs'){S[el.id]=el.checked;save();return render()}if(el.dataset&&el.dataset.tdn){const c=S.todo.chars.find(x=>x.id===el.dataset.tdn);if(c){c.name=el.value.trim().slice(0,12)||c.name;el.value=c.name;save()}return}if(el.id==='gmk'){S.gm.k=el.value;save();gmPaint2();return}if(el.id==='gmc'){S.gm.c=el.value;save();render();return}if(el.id==='ca'||el.id==='cb'){S[el.id]=el.value;save();render()}
  if(el.id==='lst'||el.id==='llv'){linkCalc();S.ls=S.lk.st;save();render()}
  if(el.id==='wpet'){S.wpet=+el.value;save();render()}
@@ -2908,7 +2934,7 @@ document.addEventListener('change',e=>{const el=e.target;if(el.id==='vgb'||el.id
  if(el.id==='dgt'){S.dg.t=fbtOf(+el.value)?+el.value:0;save();return dgPaint()}
  if(el.id==='dgp'){S.dg.p=el.value.slice(0,40);save();return dgPaint()}
  if(el.id==='bc'){S.bc=+el.value;save();render()}
- if(el.id==='mdw'&&MD_W.includes(el.value)||el.id==='mda'&&MD_ARM.includes(el.value)){S.md[el.id==='mdw'?'w':'a']=el.value;save();mdPaint()}});
+ {const L={mdw:[MD_W,'w'],mda:[MD_ARM,'a'],mdw3:[MD_W3,'w3'],mda3:[MD_ARM3,'a3']}[el.id];if(L&&L[0].includes(el.value)){S.md[L[1]]=el.value;save();mdPaint()}}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.contains('ccard'))e.target.click();if(e.key==='Enter'&&e.target.id==='mkk')mkConnect();if(e.key==='Enter'&&e.target.id==='hbi'){e.preventDefault();holeSet()}if(e.key==='Enter'&&e.target.id==='hbk'){e.preventDefault();holeTk(false)}if(e.key==='Escape')$('sheet').hidden=true});
 
 /* ===== 시작 ===== */
