@@ -10,7 +10,7 @@
   "dataset": "rune-engraving-rate",
   "title": "룬 각인 성공률(시즌 2)",
   "description": "시즌 2 룬을 장비에 각인할 때의 희귀도별 성공률. 실패하면 장비가 저주받음",
-  "verified_at": "2026-11-04",
+  "verified_at": "2026-12-17",
   "status": {
     "state": "ok",
     "pending": []
@@ -39,9 +39,9 @@
       "type": "official",
       "type_label": "넥슨 공식 공개 글",
       "kind": "NEXON NOW 확률",
-      "title": "NEXON NOW 룬 각인 확률(시즌 2)",
-      "url": "https://now.nexon.com/service/mabinogimobile?page=621f8510-1fe8-4d08-bf6a-a3752746439d",
-      "checked": "2026-11-04",
+      "title": "NEXON NOW 룬 각인 확률(시즌 2~3)",
+      "url": "https://now.nexon.com/service/mabinogimobile?page=9c448142-e50c-407a-9872-aa640358cc0c",
+      "checked": "2026-12-17",
       "monitoring": "manual"
     }
   ],

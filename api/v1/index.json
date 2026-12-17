@@ -117,7 +117,7 @@
       "title": "룬 각인 성공률(시즌 2)",
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/rune-engraving-rate.json",
       "auto": false,
-      "verified_at": "2026-11-04",
+      "verified_at": "2026-12-17",
       "state": "ok",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/rune-engraving-rate/index.json",

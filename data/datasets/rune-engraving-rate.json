@@ -2,7 +2,7 @@
   "id": "rune-engraving-rate",
   "title": "룬 각인 성공률(시즌 2)",
   "description": "시즌 2 룬을 장비에 각인할 때의 희귀도별 성공률. 실패하면 장비가 저주받음",
-  "verified_at": "2026-11-04",
+  "verified_at": "2026-12-17",
   "watch": {
     "keywords": [
       "룬 각인 성공",

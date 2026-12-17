@@ -49,6 +49,16 @@
 출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
 </item>
 <item>
+<title>룬 각인 성공률(시즌 2) · NEXON NOW 룬 각인 확률 재확인: 변경 없음</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/rune-engraving-rate/index.json</link>
+<guid isPermaLink="false">mbng-3c31abdf6adb9033</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+<category>rune-engraving-rate</category>
+<description>시즌 2~3 표(집계 2026-12-17 08:00까지): 무기·방어구·장신구 ★4~5 100%, ★6~7 60%, ★8 40%, ★9·★10(전설·신화) 25%, 엠블럼 100%. 기존 값과 같음
+NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(이전 주소는 오류 페이지)
+출처: NEXON NOW 룬 각인 확률(시즌 2~3) https://now.nexon.com/service/mabinogimobile?page=9c448142-e50c-407a-9872-aa640358cc0c</description>
+</item>
+<item>
 <title>신규 육성 스토리 필수 재료·숙련 연계 각인 룬 보너스·시즌 3 마도 저항 장비(서리·혹한) 제작 재료·마도 저항 초과 피해·점검 일정·시즌 3 적용 일정·소울스트림 생산·주간 구매·불길한 소환의 결계 시간·주간 숙제 · 12/17 점검 실제 종료 08:00 반영, 공지 둘째 쪽 글 8건 재확인</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json</link>
 <guid isPermaLink="false">mbng-1be240d925873c21</guid>
