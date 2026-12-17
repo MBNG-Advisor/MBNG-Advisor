@@ -716,5 +716,20 @@
     "src": [
       "now-rune-engrave"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "at": "2026-12-17T13:17:11Z",
+    "auto": true,
+    "datasets": [
+      "maintenance"
+    ],
+    "summary": "점검 일정: 12/18 임시점검 06:00~11:30 공지",
+    "details": [
+      "12/18(금) 임시점검 안내(06:00 ~ 11:30) (https://mabinogimobile.nexon.com/News/Notice/3607117)"
+    ],
+    "src": [
+      "board-notice"
+    ]
   }
 ]

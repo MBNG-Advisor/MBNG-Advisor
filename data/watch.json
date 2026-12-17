@@ -76,7 +76,8 @@
         "3605159": "12/17(목) 신규 스타터 패키지 안내",
         "3605307": "Google Play Points 6배 적립 프로모션 안내",
         "3605315": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
-        "3607031": "12/17(목) 운영정책 위반 계정 조사 안내"
+        "3607031": "12/17(목) 운영정책 위반 계정 조사 안내",
+        "3607117": "12/18(금) 임시점검 안내(06:00 ~ 11:30)"
       }
     },
     "News/Update": {
@@ -1649,6 +1650,28 @@
       }
     },
     {
+      "key": "notice-3607117",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3607117",
+      "title": "12/18(금) 임시점검 안내(06:00 ~ 11:30)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T13:17:08Z",
+      "datasets": [
+        "leveling-materials",
+        "season3-schedule"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "page-guide-3164452-31c8d49e",
       "kind": "page-changed",
       "page": "guide-3164452",
@@ -1881,6 +1904,13 @@
       "date": "2026-12-17",
       "title": "12/17(목) 운영정책 위반 계정 조사 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3607031",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3607117": {
+      "hash": "7f7287eaf7cb980c2abe1424ec09074341fdec4f0784a9951214eada4433bf89",
+      "date": "2026-12-17",
+      "title": "12/18(금) 임시점검 안내(06:00 ~ 11:30)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
       "checked": "2026-12-17"
     },
     "News/Update/3605161": {
