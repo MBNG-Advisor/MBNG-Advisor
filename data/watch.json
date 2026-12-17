@@ -112,8 +112,8 @@
       "since": "2026-12-11"
     },
     "guide-3164452": {
-      "hash": "046216ae6577d97c3906424368e3b37fda7068ac7597805c8fadb172b855f920",
-      "since": "2026-11-10"
+      "hash": "31c8d49e472b58bcf2eef7e97762ce13ed0bf91904ab2c2db0373d6062d8a561",
+      "since": "2026-12-17"
     },
     "guide-3344477": {
       "hash": "ec4aa662237b3fa617b2cf06f237d156907c1ee5670dcd2111c56744cdd43f7f",
@@ -570,6 +570,19 @@
       }
     },
     {
+      "key": "page-guide-3164452-31c8d49e",
+      "kind": "page-changed",
+      "page": "guide-3164452",
+      "title": "어비스 가이드 본문 변경",
+      "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
+      "date": "2026-12-17",
+      "detected_at": "2026-12-17T00:17:36Z",
+      "datasets": [
+        "weekly"
+      ],
+      "matched": {}
+    },
+    {
       "key": "update-3605161-17ee75",
       "kind": "post-edited",
       "board": "News/Update",
@@ -629,6 +642,69 @@
       "date": "2026-12-17",
       "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
       "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605150": {
+      "hash": "00b0dbaf14569d1d2718a89dfdf76cd9c49e7d573dfef251dc53f6a52892b22d",
+      "date": "2026-12-16",
+      "title": "12/17(목) 신규 모험가 프리미엄 패스 ＆ 클라우드 플라이트 컬렉션 백 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605150",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605151": {
+      "hash": "ea6e473a03698d60f6c383d5f7c3312ec6c97e13efaeb88d68d9e4f937ddbeb3",
+      "date": "2026-12-16",
+      "title": "12/17(목) 신규 연속 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605151",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605152": {
+      "hash": "9ae097c1650a176c687015b2550cbf21a511aca03f40544ecf67cf22f4f4784a",
+      "date": "2026-12-16",
+      "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605153": {
+      "hash": "b8823887c9ced6ab363f0f509b3002a7e23d9b5624b285e0ad542b3c52a4a333",
+      "date": "2026-12-16",
+      "title": "12/17(목) 펫 럭키박스 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605153",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605154": {
+      "hash": "f9d822c6723333dab8f34627bc00066758632eceaef33d9a9dd24834e565e8cc",
+      "date": "2026-12-16",
+      "title": "12/17(목) 패션 럭키박스 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605154",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605156": {
+      "hash": "e6ccf0100dcf8933f69e29b2113e8dbf69ec35cdea1c11164b1f0049e678d288",
+      "date": "2026-12-16",
+      "title": "이스칼드 레아스 토탈 패키지 종합 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605156",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605158": {
+      "hash": "3e8f54cbe194eb48827d2bbf24c677307ea2544f8bd0e535aeb20f14f8d6249a",
+      "date": "2026-12-16",
+      "title": "신규 전설 패션 장비 ‘아스트로캣’ 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605158",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605159": {
+      "hash": "9bf6994a6328c271711ba08fdba962f9c02e055705209727d03dad435d6a1ad7",
+      "date": "2026-12-16",
+      "title": "12/17(목) 신규 스타터 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605159",
+      "checked": "2026-12-17"
+    },
+    "News/Notice/3605307": {
+      "hash": "d216bf4024106c7e8873d299b49490906c2761316aa737692c3e526d591a2899",
+      "date": "2026-12-17",
+      "title": "Google Play Points 6배 적립 프로모션 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605307",
       "checked": "2026-12-17"
     },
     "News/Notice/3605315": {
