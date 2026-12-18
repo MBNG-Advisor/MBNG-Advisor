@@ -128,6 +128,17 @@
         "matched": [
           "소울스트림"
         ]
+      },
+      {
+        "key": "update-3605161-ba6b0a6",
+        "kind": "post-body-changed",
+        "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+        "date": "2026-12-19",
+        "detected_at": "2026-12-18T18:17:52Z",
+        "matched": [
+          "소울스트림"
+        ]
       }
     ]
   },

@@ -3178,6 +3178,59 @@
           "시즌3"
         ]
       }
+    },
+    {
+      "key": "update-3605161-ba6b0a6",
+      "kind": "post-body-changed",
+      "board": "News/Update",
+      "post_id": "3605161",
+      "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+      "date": "2026-12-19",
+      "detected_at": "2026-12-18T18:17:52Z",
+      "datasets": [
+        "leveling-materials",
+        "mado-gear-s3",
+        "mado-resist",
+        "season3-schedule",
+        "soulstream",
+        "weekly"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "mado-gear-s3": [
+          "혹한의 장비",
+          "영혼석",
+          "마력석",
+          "마도 저항 장비"
+        ],
+        "mado-resist": [
+          "마도 저항"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "시즌 3",
+          "크라테야",
+          "화이트 서큐버스",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "soulstream": [
+          "소울스트림"
+        ],
+        "weekly": [
+          "주간 전리품",
+          "주간 미션",
+          "클리어 전리품",
+          "입장 횟수",
+          "신규 레이드",
+          "아르바이트",
+          "길드 미션",
+          "뱅가드 브리치"
+        ]
+      }
     }
   ],
   "posts": {
@@ -3193,168 +3246,168 @@
       "date": "2026-12-16",
       "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3604288": {
       "hash": "efe6f1379d2b7cb1a24bfea763ec7c5a045059a91bf90d8d9bafd4e4bd123711",
       "date": "2026-12-14",
       "title": "넥슨＆삼성 “PlayConnect” 서비스 CBT 예정사항 및 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3604288",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3604750": {
       "hash": "f28d464ae9270bcc441024d18eb40deabeb9d94cbe4eb0fb0ee7b4e9e84dfc0f",
       "date": "2026-12-14",
       "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605121": {
       "hash": "1cfdda607a1ec7bd90f1ac10ba323259acdbfd78cab6c376974528d514e613b7",
       "date": "2026-12-15",
       "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605142": {
       "hash": "ba554ad61159823ef928ea9906aa1fc5e1c0302a81d3e027f5e72c6b08177c12",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 데카 스페셜 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605142",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605145": {
       "hash": "72c7b8c1339a19cd31b05f2df7ed7505046d0ffe17a9feab8b0b4151af17d364",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 선물하기 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605145",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605146": {
       "hash": "04b0ede943109d74a35727c7bc867264bff31f456f37d29cd2f3ebd348111b3b",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 신규 아이템샵 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605146",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605147": {
       "hash": "9ce329a1a05e600396dd06c9ac83f5696428ec1463514ff23d031f8218098924",
       "date": "2026-12-16",
       "title": "12/17(목) NEW 클래스 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605147",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605148": {
       "hash": "da1120c3b5c620f3bc54be6f18f41672cb50c7d4d49da657997af33a8ac02df7",
       "date": "2026-12-16",
       "title": "12/17(목) 깜짝 특가 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605148",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605149": {
       "hash": "de0a009d03391a039701dd0d181dea4d50edca35e9b72a7ccced3e169bfd938b",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 알뜰 상품 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605149",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605150": {
       "hash": "ab5f10dce7dccc42e301349584d869b5b924024b4a0134d75f8e0bbc333b7e35",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 모험가 프리미엄 패스 ＆ 클라우드 플라이트 컬렉션 백 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605150",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605151": {
       "hash": "9359dfa9214dc5f0938a545824a98922f3363b333b47129335c0291b6b2c18bf",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 연속 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605151",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605152": {
       "hash": "f95586be596cc94d27bb5a889fb5dded0a7b80261c195433a61a4fc4e57dc816",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 신규 스페셜 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605153": {
       "hash": "34992cdfdd74b1928d80294f55571fe03930ec24165980b7672a67c4fc0e82e4",
       "date": "2026-12-16",
       "title": "12/17(목) 펫 럭키박스 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605153",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605154": {
       "hash": "4782fcf8229095dd46bdf79aa20a1aa3db482454679b4eb454b3c438c4430046",
       "date": "2026-12-16",
       "title": "12/17(목) 패션 럭키박스 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605154",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605156": {
       "hash": "916086a3cb3cd3a1c240c11abbe0b74659f9dab744c6475310047cd5655813cc",
       "date": "2026-12-16",
       "title": "이스칼드 레아스 토탈 패키지 종합 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605156",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605158": {
       "hash": "12db0553afbfd1c7e18375efa231777f47b88d09810b1a2686931ca019bdcb5f",
       "date": "2026-12-16",
       "title": "신규 전설 패션 장비 ‘아스트로캣’ 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605158",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605159": {
       "hash": "12952e2e8e00034fc982d1764afbd0f46be2a6ebf0354dd452d90e8ed2733d61",
       "date": "2026-12-16",
       "title": "12/17(목) 신규 스타터 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605159",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605307": {
       "hash": "0a74a714d578148ef9e2ffc9ab3b2e8410805fd5180f696d6c552d7ec918c024",
       "date": "2026-12-17",
       "title": "Google Play Points 6배 적립 프로모션 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605307",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3605315": {
       "hash": "8c910990011f6c76298561ab4a420e5fa978cdb684d05cd2ae8f07f5074a2de9",
       "date": "2026-12-17",
       "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3607019": {
       "hash": "9f6e446255608a05abd74e7d9617972aeac17966e3e06b5d707db91ef92f7351",
       "date": "2026-12-18",
       "title": "(수정) 카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3607019",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3607031": {
       "hash": "f4618f5752711827fe21c751a9b25178dad488af631d526e21914a1cbcfd8f0e",
       "date": "2026-12-17",
       "title": "12/17(목) 운영정책 위반 계정 조사 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3607031",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Notice/3607117": {
       "hash": "61bfeb0fba1e1fcafa11c55facc619cd617e8d9011f079cea0f93f9e2f271301",
       "date": "2026-12-17",
       "title": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     },
     "News/Update/3605161": {
-      "hash": "6eed1fed8cad8dd6179fcbadb64da6a4e2ea07cc9796c3e4f3b45f62d1d8f167",
+      "hash": "a6b0a615c6376841e233695492ab5f7e4daba63251517f566329f5c51cd5554b",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     }
   }
 }

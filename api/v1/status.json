@@ -146,6 +146,17 @@
           "matched": [
             "메인 퀘스트"
           ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
         }
       ]
     },
@@ -348,6 +359,20 @@
             "영혼석",
             "마도 저항 장비"
           ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
+          "matched": [
+            "혹한의 장비",
+            "영혼석",
+            "마력석",
+            "마도 저항 장비"
+          ]
         }
       ]
     },
@@ -461,6 +486,17 @@
           "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
           "date": "2026-12-18",
           "detected_at": "2026-12-17T18:17:17Z",
+          "matched": [
+            "마도 저항"
+          ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
           "matched": [
             "마도 저항"
           ]
@@ -1725,6 +1761,22 @@
           "matched": [
             "시즌3"
           ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
+          "matched": [
+            "시즌3",
+            "시즌 3",
+            "크라테야",
+            "화이트 서큐버스",
+            "나이트메어 드릴",
+            "룬다 어비스"
+          ]
         }
       ]
     },
@@ -1843,6 +1895,17 @@
           "url": "https://mabinogimobile.nexon.com/News/Notice/3605152",
           "date": "2026-12-18",
           "detected_at": "2026-12-18T12:17:32Z",
+          "matched": [
+            "소울스트림"
+          ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
           "matched": [
             "소울스트림"
           ]
@@ -2064,6 +2127,24 @@
           "matched": [
             "클리어 전리품",
             "입장 횟수",
+            "길드 미션",
+            "뱅가드 브리치"
+          ]
+        },
+        {
+          "key": "update-3605161-ba6b0a6",
+          "kind": "post-body-changed",
+          "title": "(추가) 12/17(목) 업데이트 노트 (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+          "date": "2026-12-19",
+          "detected_at": "2026-12-18T18:17:52Z",
+          "matched": [
+            "주간 전리품",
+            "주간 미션",
+            "클리어 전리품",
+            "입장 횟수",
+            "신규 레이드",
+            "아르바이트",
             "길드 미션",
             "뱅가드 브리치"
           ]
