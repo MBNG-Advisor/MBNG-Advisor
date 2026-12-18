@@ -18,7 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { OFF, today, nowIso, sleep, get, body, parseList, pager, pageUrl, parseMaint, maintKey, fetchEvents, basisOf, sameExceptBasis, wordDiff } from './official-parse.mjs';
+import { OFF, today, nowIso, sleep, get, body, parseList, pager, pageUrl, parseMaint, maintKey, fetchEvents, basisOf, sameExceptBasis, wordDiff, cutTail } from './official-parse.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BOARDS = ['News/Update', 'News/Notice', 'News/Devnote'];
@@ -110,7 +110,7 @@ for (const board of BOARDS) {
     if (!Object.keys(hit).length) continue;
     const ev = { key: `${short(board)}-${p.id}${edited ? '-' + crypto.createHash('sha1').update(p.title).digest('hex').slice(0, 6) : ''}`, kind: edited ? 'post-edited' : 'post', board, post_id: p.id, title: p.title, url: p.url, date: edited ? today() : p.date, detected_at: nowIso(), datasets: Object.keys(hit).sort(), matched: hit };
     pushEvent(ev);
-    if (edited && POSTS_DIR) notes[ev.key] = oldBody ? (oldBody === t ? [{ ctx: '', del: '', add: '(제목만 바뀌고 본문은 보관본과 같습니다)' }] : wordDiff(oldBody, t)) : null;
+    if (edited && POSTS_DIR) notes[ev.key] = oldBody ? (cutTail(oldBody) === t ? [{ ctx: '', del: '', add: '(제목만 바뀌고 본문은 보관본과 같습니다)' }] : wordDiff(cutTail(oldBody), t)) : null;
   }
   // 오래된 글 기록은 200개까지만
   const ks = Object.keys(B.seen).sort((a, b) => b - a);
@@ -136,11 +136,13 @@ if (POSTS_DIR && ALL_PAGES) {
     if (!t) { console.warn(`본문을 다시 읽지 못함 ${P.url}`); continue }
     if (sha(t) === P.hash) { P.checked = today(); continue }
     const old = keepPost(board, { id, date: P.date, title: P.title, url: P.url }, t);
+    // 예전 보관본에 붙어 있던 게시판 목록만 다르면 본문은 같은 것이라 사건을 만들지 않는다
+    if (old && cutTail(old) === t) { console.log(`보관본 정리(본문 같음): ${P.title}`); continue }
     const hit = match(P.title + '\n' + t);
     if (!Object.keys(hit).length) { console.log(`본문 수정(감시 키워드 없음): ${P.title}`); continue }
     const ev = { key: `${short(board)}-${id}-b${sha(t).slice(0, 6)}`, kind: 'post-body-changed', board, post_id: id, title: `${P.title} (본문 수정)`, url: P.url, date: today(), detected_at: nowIso(), datasets: Object.keys(hit).sort(), matched: hit };
     pushEvent(ev);
-    notes[ev.key] = old ? wordDiff(old, t) : null;
+    notes[ev.key] = old ? wordDiff(cutTail(old), t) : null;
   }
 }
 // 글 해시 기록은 게시일 45일까지만(보관본 파일도 함께 지운다)
@@ -199,6 +201,8 @@ for (const [s, owners] of Object.entries(pageOwners)) {
   const h = crypto.createHash('sha256').update(t).digest('hex'), f = snap(s);
   const old = f && fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
   if (!P) state.pages[s] = { hash: h, since: today() };
+  // 예전 보관본에 붙어 있던 목록·회사 정보만 다르면 본문은 같은 것이라 해시만 새로 적는다
+  else if (P.hash !== h && old && cutTail(old) === t) state.pages[s] = { hash: h, since: P.since };
   else if (P.hash !== h) {
     if (old && sameExceptBasis(old, t)) {
       const a = basisOf(old), b = basisOf(t);

@@ -12,64 +12,8 @@
   "description": "불길한 소환의 결계가 나타나고 시작하는 시각",
   "verified_at": "2026-11-09",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "notice-3605121-b5e0c50",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-17T12:17:18Z",
-        "matched": [
-          "불길한 소환의 결계"
-        ]
-      },
-      {
-        "key": "notice-3605121-b967736",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-17",
-        "detected_at": "2026-12-17T06:17:16Z",
-        "matched": [
-          "불길한 소환의 결계"
-        ]
-      },
-      {
-        "key": "notice-3605121-b1cfdda",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-18",
-        "detected_at": "2026-12-18T12:17:17Z",
-        "matched": [
-          "불길한 소환의 결계"
-        ]
-      },
-      {
-        "key": "notice-3605121-b36cb1b",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-18",
-        "detected_at": "2026-12-18T00:17:16Z",
-        "matched": [
-          "불길한 소환의 결계"
-        ]
-      },
-      {
-        "key": "notice-3605121-b716760",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-18",
-        "detected_at": "2026-12-17T18:17:17Z",
-        "matched": [
-          "불길한 소환의 결계"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "timezone": "Asia/Seoul"

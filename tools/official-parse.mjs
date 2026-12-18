@@ -24,15 +24,21 @@ export async function get(url) {
   return null;
 }
 export const strip = s => s.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
-// 글 본문: view_body_wrap부터 저작권 표시 앞까지
+// 글 본문: view_body_wrap부터 좋아요·공유 버튼(util_button) 앞까지.
+// 그 뒤의 게시판 목록(다른 글 제목·좋아요 수)은 넣지 않는다 — 넣으면 다른 글의 좋아요만 바뀌어도 '본문 수정'으로 잡힌다(2026-12-18 오탐 110건)
 export function body(html) {
   const i = html.indexOf('view_body_wrap');
   if (i < 0) return null;
-  let t = strip(html.slice(html.lastIndexOf('<', i)));
+  let h = html.slice(html.lastIndexOf('<', i));
+  const e = h.search(/class="(util_button|normal_list_wrap)/);
+  if (e > 0) h = h.slice(0, h.lastIndexOf('<', e));
+  let t = strip(h);
   const c = t.search(/©|&copy;|NEXON Korea Corp/);
   if (c > 0) t = t.slice(0, c);
-  return t.replace(/게시글을 차단하여 내용을 가립니다\.?/g, '').trim();
+  return cutTail(t.replace(/게시글을 차단하여 내용을 가립니다\.?/g, '').trim());
 }
+// 예전 방식으로 보관한 본문(뒤에 게시판 목록이나 회사 정보가 붙음)을 지금 방식과 같게 자른다
+export const cutTail = t => { const k = t.search(/\n목록\n(전체|회사소개|최신글순)\n/); return (k > 0 ? t.slice(0, k) : t).trim() };
 export function parseList(html, board) {
   const out = [];
   // 글 앞에 분류 표시(<div class="type"><span>완료</span>)가 붙기도 하므로 제목은 글 링크 안의 span에서 읽는다
