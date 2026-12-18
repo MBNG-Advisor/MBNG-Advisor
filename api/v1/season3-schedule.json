@@ -945,6 +945,17 @@
         ]
       },
       {
+        "key": "notice-3607019",
+        "kind": "post",
+        "title": "카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3607019",
+        "date": "2026-12-18",
+        "detected_at": "2026-12-18T02:17:08Z",
+        "matched": [
+          "시즌3"
+        ]
+      },
+      {
         "key": "notice-3607031-b320f0a",
         "kind": "post-body-changed",
         "title": "12/17(목) 운영정책 위반 계정 조사 안내 (본문 수정)",

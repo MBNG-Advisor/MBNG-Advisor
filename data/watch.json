@@ -76,6 +76,7 @@
         "3605159": "12/17(목) 신규 스타터 패키지 안내",
         "3605307": "Google Play Points 6배 적립 프로모션 안내",
         "3605315": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
+        "3607019": "카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
         "3607031": "12/17(목) 운영정책 위반 계정 조사 안내",
         "3607117": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)"
       }
@@ -2599,6 +2600,24 @@
       }
     },
     {
+      "key": "notice-3607019",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3607019",
+      "title": "카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3607019",
+      "date": "2026-12-18",
+      "detected_at": "2026-12-18T02:17:08Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
       "key": "notice-3607031-b320f0a",
       "kind": "post-body-changed",
       "board": "News/Notice",
@@ -2825,6 +2844,13 @@
       "date": "2026-12-17",
       "title": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605315",
+      "checked": "2026-12-18"
+    },
+    "News/Notice/3607019": {
+      "hash": "b6f70d28ea923ed8afc403014248689fc02f3d5a4d3f8ebb47dc8c0384a4f72c",
+      "date": "2026-12-18",
+      "title": "카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3607019",
       "checked": "2026-12-18"
     },
     "News/Notice/3607031": {
