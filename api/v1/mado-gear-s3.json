@@ -69,6 +69,21 @@
         ]
       },
       {
+        "key": "notice-3604750-b316957",
+        "kind": "post-body-changed",
+        "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내 (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3604750",
+        "date": "2026-12-18",
+        "detected_at": "2026-12-18T00:17:15Z",
+        "matched": [
+          "서리의 장비",
+          "혹한의 장비",
+          "영혼석",
+          "마력석",
+          "마도 저항 장비"
+        ]
+      },
+      {
         "key": "notice-3604750-b3804ce",
         "kind": "post-body-changed",
         "title": "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내 (본문 수정)",
@@ -80,6 +95,18 @@
           "혹한의 장비",
           "영혼석",
           "마력석",
+          "마도 저항 장비"
+        ]
+      },
+      {
+        "key": "notice-3605121-b36cb1b",
+        "kind": "post-body-changed",
+        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+        "date": "2026-12-18",
+        "detected_at": "2026-12-18T00:17:16Z",
+        "matched": [
+          "영혼석",
           "마도 저항 장비"
         ]
       },
