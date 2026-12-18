@@ -6,7 +6,16 @@
 <atom:link href="https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:17:11 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 01:17:11 GMT</lastBuildDate>
+<item>
+<title>점검 일정 · 점검 일정: 12/18 임시점검 06:00~09:30 완료</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-74b8654259de9680</guid>
+<pubDate>Fri, 18 Dec 2026 01:17:11 GMT</pubDate>
+<category>maintenance</category>
+<description>(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30) (https://mabinogimobile.nexon.com/News/Notice/3607117)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>점검 일정 · 점검 일정: 12/18 임시점검 06:00~11:30 공지</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>

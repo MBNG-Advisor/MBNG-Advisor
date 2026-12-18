@@ -106,7 +106,7 @@
       "auto": true,
       "verified_at": "2026-12-18",
       "state": "ok",
-      "revision": 12,
+      "revision": 13,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
         "schedule": 24

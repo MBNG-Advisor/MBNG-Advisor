@@ -9,6 +9,21 @@
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "changes": [
     {
+      "date": "2026-12-18",
+      "at": "2026-12-18T01:17:11Z",
+      "auto": true,
+      "datasets": [
+        "maintenance"
+      ],
+      "summary": "점검 일정: 12/18 임시점검 06:00~09:30 완료",
+      "details": [
+        "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30) (https://mabinogimobile.nexon.com/News/Notice/3607117)"
+      ],
+      "src": [
+        "board-notice"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "at": "2026-12-16T21:17:16Z",
       "auto": true,

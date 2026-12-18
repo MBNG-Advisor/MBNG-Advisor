@@ -731,5 +731,20 @@
     "src": [
       "board-notice"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "at": "2026-12-18T01:17:11Z",
+    "auto": true,
+    "datasets": [
+      "maintenance"
+    ],
+    "summary": "점검 일정: 12/18 임시점검 06:00~09:30 완료",
+    "details": [
+      "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30) (https://mabinogimobile.nexon.com/News/Notice/3607117)"
+    ],
+    "src": [
+      "board-notice"
+    ]
   }
 ]

@@ -70,6 +70,17 @@
         ]
       },
       {
+        "key": "notice-3607117-02fdea",
+        "kind": "post-edited",
+        "title": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
+        "date": "2026-12-18",
+        "detected_at": "2026-12-18T01:17:08Z",
+        "matched": [
+          "메인 퀘스트"
+        ]
+      },
+      {
         "key": "notice-3607117-b40ddc5",
         "kind": "post-body-changed",
         "title": "12/18(금) 임시점검 안내(06:00 ~ 11:30) (본문 수정)",

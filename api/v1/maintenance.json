@@ -445,17 +445,18 @@
         "kind": "임시",
         "date": "2026-12-18",
         "start": "06:00",
-        "end": "11:30",
+        "end": "09:30",
         "start_at": "2026-12-18T06:00:00+09:00",
-        "end_at": "2026-12-18T11:30:00+09:00",
-        "completed": false,
+        "end_at": "2026-12-18T09:30:00+09:00",
+        "completed": true,
         "canceled": false,
-        "title": "12/18(금) 임시점검 안내(06:00 ~ 11:30)",
+        "title": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
         "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
         "posted": "2026-12-17",
         "src": [
           "board-notice"
-        ]
+        ],
+        "planned_end": "11:30"
       }
     ]
   }

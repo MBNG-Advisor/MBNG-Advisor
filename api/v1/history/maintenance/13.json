@@ -1,0 +1,439 @@
+{
+  "api": "MBNG Advisor 데이터 API",
+  "version": "v1",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
+  },
+  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
+  "dataset": "maintenance",
+  "title": "점검 일정",
+  "revision": 13,
+  "date": "2026-12-18",
+  "summary": "점검 일정: 12/18 임시점검 06:00~09:30 완료",
+  "hash": "0d72a8f1928191d0",
+  "params": {
+    "timezone": "Asia/Seoul",
+    "since": "2026-09-01",
+    "update": "감시가 1시간마다 공지사항 첫 쪽을 읽어 바로 반영"
+  },
+  "data": {
+    "schedule": [
+      {
+        "id": "3536489",
+        "kind": "정기",
+        "date": "2026-09-03",
+        "start": "06:00",
+        "end": "08:50",
+        "start_at": "2026-09-03T06:00:00+09:00",
+        "end_at": "2026-09-03T08:50:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 9/3(목) 정기점검 안내 (06:00 ~ 08:50)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3536489",
+        "posted": "2026-09-01",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3539156",
+        "kind": "임시",
+        "date": "2026-09-06",
+        "start": "06:00",
+        "end": "07:45",
+        "start_at": "2026-09-06T06:00:00+09:00",
+        "end_at": "2026-09-06T07:45:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 9/6(일) 임시점검 안내 (06:00 ~ 07:45)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3539156",
+        "posted": "2026-09-05",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3540699",
+        "kind": "정기",
+        "date": "2026-09-10",
+        "start": "06:00",
+        "end": "07:30",
+        "start_at": "2026-09-10T06:00:00+09:00",
+        "end_at": "2026-09-10T07:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 9/10(목) 정기점검 안내 (06:00 ~ 07:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3540699",
+        "posted": "2026-09-08",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3545031",
+        "kind": "정기",
+        "date": "2026-09-17",
+        "start": "06:00",
+        "end": "12:30",
+        "start_at": "2026-09-17T06:00:00+09:00",
+        "end_at": "2026-09-17T12:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 9/17(목) 정기점검 안내 (06:00 ~ 12:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3545031",
+        "posted": "2026-09-15",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3546883",
+        "kind": "임시",
+        "date": "2026-09-17",
+        "start": "16:10",
+        "end": "17:45",
+        "start_at": "2026-09-17T16:10:00+09:00",
+        "end_at": "2026-09-17T17:45:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료)(추가) 9/17(목) 임시점검 안내 (16:10 ~ 17:45)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3546883",
+        "posted": "2026-09-17",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3547082",
+        "kind": "임시",
+        "date": "2026-09-18",
+        "start": "05:55",
+        "end": "08:30",
+        "start_at": "2026-09-18T05:55:00+09:00",
+        "end_at": "2026-09-18T08:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료)(추가) 9/18(금) 임시점검 안내 (05:55 ~ 08:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3547082",
+        "posted": "2026-09-17",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3547821",
+        "kind": "임시",
+        "date": "2026-09-18",
+        "start": "18:40",
+        "end": "20:40",
+        "start_at": "2026-09-18T18:40:00+09:00",
+        "end_at": "2026-09-18T20:40:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) (추가) 9/18(금) 임시점검 안내 (18:40 ~ 20:40)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3547821",
+        "posted": "2026-09-18",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3549901",
+        "kind": "임시",
+        "date": "2026-09-22",
+        "start": "06:00",
+        "end": "08:45",
+        "start_at": "2026-09-22T06:00:00+09:00",
+        "end_at": "2026-09-22T08:45:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 9/22(화) 임시점검 안내 (06:00 ~ 08:45)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3549901",
+        "posted": "2026-09-21",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3550443",
+        "kind": "정기",
+        "date": "2026-09-24",
+        "start": null,
+        "end": null,
+        "start_at": null,
+        "end_at": null,
+        "completed": false,
+        "canceled": true,
+        "title": "9/24(목) 정기점검 미진행 안내",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3550443",
+        "posted": "2026-09-22",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3554482",
+        "kind": "정기",
+        "date": "2026-10-01",
+        "start": "06:00",
+        "end": "10:00",
+        "start_at": "2026-10-01T06:00:00+09:00",
+        "end_at": "2026-10-01T10:00:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 10/1(목) 정기점검 안내 (06:00 ~ 10:00)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3554482",
+        "posted": "2026-09-29",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3556378",
+        "kind": "임시",
+        "date": "2026-10-02",
+        "start": "06:00",
+        "end": "09:00",
+        "start_at": "2026-10-02T06:00:00+09:00",
+        "end_at": "2026-10-02T09:00:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 10/2(금) 임시점검 안내 (06:00 ~ 9:00)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3556378",
+        "posted": "2026-10-01",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3558867",
+        "kind": "정기",
+        "date": "2026-10-08",
+        "start": null,
+        "end": null,
+        "start_at": null,
+        "end_at": null,
+        "completed": false,
+        "canceled": true,
+        "title": "10/8(목) 정기점검 미진행 안내",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3558867",
+        "posted": "2026-10-06",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3562456",
+        "kind": "정기",
+        "date": "2026-10-15",
+        "start": "06:00",
+        "end": "10:10",
+        "start_at": "2026-10-15T06:00:00+09:00",
+        "end_at": "2026-10-15T10:10:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료)(추가) 10/15(목) 정기점검 안내 (06:00 ~ 10:10)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3562456",
+        "posted": "2026-10-13",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3566739",
+        "kind": "정기",
+        "date": "2026-10-22",
+        "start": "06:00",
+        "end": "08:10",
+        "start_at": "2026-10-22T06:00:00+09:00",
+        "end_at": "2026-10-22T08:10:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료)(추가) 10/22(목) 정기점검 안내 (06:00 ~ 08:10)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3566739",
+        "posted": "2026-10-20",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3571370",
+        "kind": "정기",
+        "date": "2026-10-29",
+        "start": "06:00",
+        "end": "08:15",
+        "start_at": "2026-10-29T06:00:00+09:00",
+        "end_at": "2026-10-29T08:15:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 10/29(목) 정기점검 안내 (06:00 ~ 08:15)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3571370",
+        "posted": "2026-10-27",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3574808",
+        "kind": "정기",
+        "date": "2026-11-05",
+        "start": "06:00",
+        "end": "12:30",
+        "start_at": "2026-11-05T06:00:00+09:00",
+        "end_at": "2026-11-05T12:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 11/5(목) 정기점검 안내 (06:00 ~ 12:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3574808",
+        "posted": "2026-11-03",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3576431",
+        "kind": "임시",
+        "date": "2026-11-06",
+        "start": "06:00",
+        "end": "07:30",
+        "start_at": "2026-11-06T06:00:00+09:00",
+        "end_at": "2026-11-06T07:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 11/6(금) 임시점검 안내 (06:00 ~ 07:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3576431",
+        "posted": "2026-11-05",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3578822",
+        "kind": "정기",
+        "date": "2026-11-12",
+        "start": "06:00",
+        "end": "09:30",
+        "start_at": "2026-11-12T06:00:00+09:00",
+        "end_at": "2026-11-12T09:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 11/12(목) 정기점검 안내 (06:00 ~ 09:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3578822",
+        "posted": "2026-11-10",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "11:00"
+      },
+      {
+        "id": "3581864",
+        "kind": "정기",
+        "date": "2026-11-19",
+        "start": "06:00",
+        "end": "08:15",
+        "start_at": "2026-11-19T06:00:00+09:00",
+        "end_at": "2026-11-19T08:15:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 11/19(목) 정기점검 안내 (06:00 ~ 08:15)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3581864",
+        "posted": "2026-11-17",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "10:30"
+      },
+      {
+        "id": "3586172",
+        "kind": "정기",
+        "date": "2026-11-26",
+        "start": "06:00",
+        "end": "08:10",
+        "start_at": "2026-11-26T06:00:00+09:00",
+        "end_at": "2026-11-26T08:10:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 11/26(목) 정기점검 안내 (06:00 ~ 08:10)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3586172",
+        "posted": "2026-11-24",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "10:30"
+      },
+      {
+        "id": "3592471",
+        "kind": "정기",
+        "date": "2026-12-03",
+        "start": "06:00",
+        "end": "07:40",
+        "start_at": "2026-12-03T06:00:00+09:00",
+        "end_at": "2026-12-03T07:40:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 12/3(목) 정기점검 안내 (06:00~07:40)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
+        "posted": "2026-12-01",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "10:00"
+      },
+      {
+        "id": "3598866",
+        "kind": "정기",
+        "date": "2026-12-10",
+        "start": "06:00",
+        "end": "07:30",
+        "start_at": "2026-12-10T06:00:00+09:00",
+        "end_at": "2026-12-10T07:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 12/10(목) 정기점검 안내 (06:00~07:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3598866",
+        "posted": "2026-12-08",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "10:00"
+      },
+      {
+        "id": "3605121",
+        "kind": "정기",
+        "date": "2026-12-17",
+        "start": "00:00",
+        "end": "08:00",
+        "start_at": "2026-12-17T00:00:00+09:00",
+        "end_at": "2026-12-17T08:00:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+        "posted": "2026-12-15",
+        "src": [
+          "board-notice"
+        ]
+      },
+      {
+        "id": "3607117",
+        "kind": "임시",
+        "date": "2026-12-18",
+        "start": "06:00",
+        "end": "09:30",
+        "start_at": "2026-12-18T06:00:00+09:00",
+        "end_at": "2026-12-18T09:30:00+09:00",
+        "completed": true,
+        "canceled": false,
+        "title": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3607117",
+        "posted": "2026-12-17",
+        "src": [
+          "board-notice"
+        ],
+        "planned_end": "11:30"
+      }
+    ]
+  }
+}
