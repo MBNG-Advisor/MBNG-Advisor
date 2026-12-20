@@ -193,7 +193,7 @@ button.mrow:hover{background:rgba(255,255,255,.03)}.mrow.mp{align-items:start}.m
 .mdo{margin:0;padding:0;list-style:none;display:grid;counter-reset:md}.mdo li{counter-increment:md;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:3px 10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}.mdo li:last-child{border-bottom:0}.mdo li::before{content:counter(md);grid-row:1/3;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}.mdo li>b{font-size:13px;font-weight:600;min-width:0}.mdo li>.num{grid-column:3;grid-row:1;font-size:13px;font-weight:600}.mdo li>.tiny{grid-column:2/4}
 .mdfs{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);min-width:0}.mdlgd{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:0 0 10px}
 .mdn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#0b0c0f;font-size:12px;font-weight:800;flex:none}
-.mdsel4{grid-template-columns:repeat(2,minmax(0,1fr))}@container (min-width:900px){.mdsel4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mdsel2{grid-template-columns:repeat(2,minmax(0,1fr))}.mdkind{margin:6px 0 0;font-size:.82rem;color:var(--muted);line-height:1.5}
 .mddt{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--bg2)}.mddt>summary{font-size:13px;font-weight:600;min-height:32px;display:flex;align-items:center}.mddt[open]>summary{margin-bottom:4px}.mddt textarea{width:100%;box-sizing:border-box}
 .mdinv{display:grid;gap:8px;margin-top:8px}.mdir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 72px auto auto auto;gap:6px 12px;align-items:center}.mdir input[inputmode]{width:100%;box-sizing:border-box}
 @container (max-width:620px){.mdir{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 64px;padding-bottom:8px;border-bottom:1px solid var(--line)}.mdir .linkbtn{justify-self:end}}
@@ -1862,7 +1862,7 @@ const CRAFT=[['잔영','숏소드','무기','백금강괴 x3 + 최상급 목재+
    감정 단계 수치(잔영 140→420 +28 11회, 해연 420→700 +14 21회, 무기 2배, 반지 두 칸 공유)는 넥슨 미공개라 아카라이브 2026-09-26 표·2026-07-03 글과 황산갈매기 계산기(2026-10-13 시세 기준 판)가 일치하는 값
    이력은 캐릭터마다 따로, 부위 단위로 공유된다: 무기는 직업과 상관없이, 방어구는 재질과 상관없이 같은 부위끼리(사용자 게임 확인 2026-11-04, 아카라이브 7/4·7/26·8/26·10/17 글 일치)
    다른 직업 무기는 성능 개선 재료로 쓸 수 없다(사용자 확인 2026-11-04). 재료의 기본 성능이 대상보다 낮으면 성능 개선이 안 되고, 같을 때는 보석 슬롯·재질·마도 저항 중 나은 것이 있어야 한다
-   (공식 2025-06-19·2026-10-15 노트, 아카라이브 7/7·8/20·10/17). 그래서 계산은 이력을 부위별 최저가 장비로 쌓고 단계마다 마지막 1개만 고른 무기·재질로 한다
+   (공식 2025-06-19·2026-10-15 노트, 아카라이브 7/7·8/20·10/17). 그래서 계산은 이력을 부위별 최저가 장비로 쌓고 단계마다 마지막 1개만 내 직업 무기·내 종류 방어구로 한다
    해연 레시피 제작: 일부 재료 절반·항상 성공·대성공 없음·미가공 데카 원석 추가(아카라이브 7/14·9/21, 공식 7/16 노트), 장비 자체 차이는 보고 없음. 성능 개선 저주 확률은 NEXON NOW에 항목이 없다(2026-11-04 확인) */
 const MD_DATE='2026-11-04',MD_T={잔영:[140,420,28],해연:[420,700,14]},MD_ARM=['비늘 갑옷','가죽 갑옷','전투복'],MD_AP=['투구','상의','장갑','하의','신발'];
 /*@data:mado-resist*/const MD_CAP=50,MD_FX=[[500,4.1],[1000,7.9],[2000,14.6],[4000,25],[8000,37.5]];
@@ -1894,7 +1894,14 @@ const MD_SRC={n1217:['News/Update/3605161','12/17 업데이트 노트','2026-12-
  b1125:['https://arca.live/b/mabimobile/154934041','아카라이브 부위별 기억 각인 비용 글','2025-11-25'],b704:['https://arca.live/b/mabimobile/175852649','아카라이브 타직업 전설 장신구 룬 글','2026-07-04'],
  yt:['https://youtu.be/Njrn0BP5mGs','황산갈매기 유튜브 마도 저항 정리 영상','2026-12-19'],nw:['https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EB%8A%A5%EB%A0%A5%EC%B9%98','나무위키 마비노기 모바일/능력치','2026-12-18 수정본']};
 const mdL=k=>{const[u,n,d]=MD_SRC[k];return u?`<a href="${/^https/.test(u)?u:NX+u}" target="_blank" rel="noopener">${n}</a>(${d})`:`${n}(${d})`},mdS=(...k)=>`<p class="tiny mdsrc">근거: ${k.map(mdL).join(' · ')}</p>`;
-{const o=S.md&&typeof S.md==='object'?S.md:{},v=o.v&&typeof o.v==='object'?o.v:{};S.md0=o;S.md={w:MD_W.includes(o.w)?o.w:MD_W[0],a:MD_ARM.includes(o.a)?o.a:MD_ARM[0],v:{}};S.md.w3=MD_W3.includes(o.w3)?o.w3:MD_W3[MD_W.indexOf(S.md.w)]||MD_W3[0];S.md.a3=MD_ARM3.includes(o.a3)?o.a3:MD_ARM3[MD_ARM.indexOf(S.md.a)]||MD_ARM3[0];
+/* 직업과 무기는 1:1이다. 나무위키 직업 문서(2026-12-17~19 수정본)의 무기 설명으로 확인: 전사 검과 방패, 검술사 엣지소드, 대검전사 대검, 기사 폴암, 궁수 활, 빙결술사 오브, 화염술사 케인, 사제 스태프, 수도사 쿼터스태프, 음유시인 류트, 악사 하프, 암흑술사 의식용 단검. 나머지는 무기 이름으로 하나씩 남는다. 값은 MD_W·MD_W3의 순번이다. */
+const MD_CLS=['전사','검술사','대검전사','기사','궁수','석궁사수','장궁병','마법사','화염술사','빙결술사','전격술사','힐러','사제','수도사','암흑술사','음유시인','댄서','악사','도적','듀얼블레이드','격투가'];
+const MD_CW={전사:0,대검전사:1,검술사:2,기사:3,궁수:4,장궁병:5,석궁사수:6,마법사:7,빙결술사:8,화염술사:9,전격술사:10,힐러:11,사제:12,수도사:13,암흑술사:14,음유시인:15,악사:16,댄서:17,도적:18,듀얼블레이드:19,격투가:20};
+/* 방어구 종류는 시즌 3 제작표(MG3)의 중갑·경갑·천옷 구분. 재질 이름은 MD_ARM·MD_ARM3과 같은 순번이다. */
+const MD_AT=['중갑','경갑','천옷'];
+const mdKindTxt=()=>`내 장비: 무기 <b>${esc(S.md.w)}</b>(시즌 2) · <b>${esc(S.md.w3)}</b>(시즌 3), 방어구 <b>${esc(S.md.a)}</b> · <b>${esc(S.md.a3)}</b>. 다른 직업 무기·다른 종류 방어구는 이력 쌓기용으로만 씁니다.`;
+function mdKind(){const i=MD_CW[S.md.c],j=MD_AT.indexOf(S.md.at);S.md.w=MD_W[i];S.md.w3=MD_W3[i];S.md.a=MD_ARM[j];S.md.a3=MD_ARM3[j]}
+{const o=S.md&&typeof S.md==='object'?S.md:{},v=o.v&&typeof o.v==='object'?o.v:{};S.md0=o;{const c=MD_CW[o.c]!=null?o.c:MD_CLS.find(k=>MD_W[MD_CW[k]]===o.w)||MD_CLS.find(k=>MD_W3[MD_CW[k]]===o.w3)||MD_CLS[0],t=MD_AT.includes(o.at)?o.at:MD_AT[Math.max(0,MD_ARM.indexOf(o.a))];S.md={c,at:t,v:{}};mdKind()}
  for(const [k,u,c] of [['무기',2,1],...MD_AP.map(p=>[p,1,1]),['목걸이',1,1],['반지',1,2]])S.md.v[k]=Array.from({length:c},(_,i)=>{const n=Array.isArray(v[k])?Math.floor(Number(v[k][i])):0;return n>0?Math.min(n,MD_TT.혹한[1]*u):0})}
 /* 부위: [이름, 배수, 칸 수, 내 장비 이름{s2,s3}, 이력용 후보{s2,s3}] */
 const mdSlots=()=>[['무기',2,1,{s2:S.md.w,s3:S.md.w3},{s2:MD_W,s3:MD_W3}],...MD_AP.map(p=>[p,1,1,{s2:`${S.md.a} ${p}`,s3:`${S.md.a3} ${p}`},{s2:MD_ARM.map(m=>`${m} ${p}`),s3:MD_ARM3.map(m=>`${m} ${p}`)}]),['목걸이',1,1,{s2:'페리도트 네크리스',s3:'티어 가넷 네크리스'},{s2:['페리도트 네크리스'],s3:['티어 가넷 네크리스']}],['반지',1,2,{s2:'페리도트 링',s3:'티어 가넷 링'},{s2:['페리도트 링'],s3:['티어 가넷 링']}]];
@@ -1982,8 +1989,8 @@ function mdDocRead(i){const say=(t,b)=>{MD.msg=(b?'!':'')+t;MD.docOpen=1;const m
  const c=C&&C[i];if(!c)return;let n=0,cl=0;
  for(const q of Array.isArray(c.equipment)?c.equipment:[]){if(!q||q.equipped===false)continue;const s=MD_DSL[q.slot];if(!s)continue;const x=Math.floor(Number(q.arcaneResistance)),nm=String(q.name||'');
   if(Number.isFinite(x)&&x>=0){const mx=MD_TT.혹한[1]*(s[0]==='무기'?2:1);if(x>mx)cl++;S.md.v[s[0]][s[1]]=Math.min(x,mx);n++}
-  if(s[0]==='무기'){const w=MD_W.find(w=>nm.includes(w)),w3=MD_W3.find(w=>nm.includes(w));if(w)S.md.w=w;if(w3)S.md.w3=w3}
-  else if(MD_AP.includes(s[0])){const a=MD_ARM.find(a=>nm.includes(a)),a3=MD_ARM3.find(a=>nm.includes(a));if(a)S.md.a=a;if(a3)S.md.a3=a3}}
+  if(s[0]==='무기'){let i=MD_W.findIndex(w=>nm.includes(w));if(i<0)i=MD_W3.findIndex(w=>nm.includes(w));if(i>=0){S.md.c=MD_CLS.find(k=>MD_CW[k]===i);mdKind()}}
+  else if(MD_AP.includes(s[0])){let j=MD_ARM3.findIndex(a=>nm.includes(a));if(j<0)j=MD_ARM.findIndex(a=>nm.includes(a));if(j>=0){S.md.at=MD_AT[j];mdKind()}}}
  if(!n)return say('착용 장비의 마도 저항(arcaneResistance)을 찾지 못했습니다.',1);
  const st=(Array.isArray(c.stats)?c.stats:[]).find(s=>s&&s.key==='ArcaneResistance');if(st&&Number(st.value)>0)S.md.tot=Math.min(99999999,Math.floor(Number(st.value)));
  MD.msg=`${esc(String(c.name||'캐릭터').slice(0,30))}의 ${n}칸을 채웠습니다${st?' (프로필 합계 포함)':''}. 문서의 장비 값에 룬 몫이 섞였는지는 아직 확인하지 못했습니다. 게임의 장비 정보와 다르면 고쳐 주세요.${cl?` ${cl}칸은 최댓값을 넘어 최댓값으로 맞췄습니다(룬 몫이 섞였을 수 있습니다).`:''}`;MD.docOpen=1;save();render()}
@@ -2019,18 +2026,18 @@ function mdPaint(){const el=$('mdres');if(!el)return;const live=t=>{const l=$('m
  const tgt=`<div class="ch">목표별 비용 <span class="tiny">지금 시세로 가장 싼 조합</span></div><div class="tablewrap"><table><thead><tr><th>목표</th><th class="num">합계</th><th class="num">더 필요</th><th class="num">데카</th><th class="num">최종 피해</th></tr></thead><tbody>${TG.map(([n,v])=>{const d=Math.max(0,v-X.cur),cost=d===0?0:d<=X.D.Gm?X.D.best[d]:Infinity;return `<tr><td>${esc(n)}</td><td class="num">${mkn(v)}</td><td class="num">${d?'+'+mkn(d):'달성'}</td><td class="num">${cost===Infinity?'닿지 않음':mkn(cost)}</td><td class="num">${mdPct(mdFd(v,P[7]))}</td></tr>`}).join('')}</tbody></table></div>`;
  const blk=X.R.filter(r=>MD_TY.every(t=>!r.op[t])).map(r=>r.k);
  el.innerHTML=`${cards}${head}${plan?`<div class="ch">무엇을 살까 · 1당 데카가 낮은 칸부터</div>${plan}`:''}${idleTx}${cart}<div class="ch">계단으로 보기</div>${mdStairs(X.R,after)}${tgt}
- <p class="tiny mt10">시세를 불러온 시각 ${mkTime(new Date(c.at).toISOString())} · 시세는 실제보다 10~20분 늦을 수 있습니다 · 단위 데카 · 같은 장비의 등급별 매물 중 최저가만 썼습니다(두 번째 가격은 API에 없음)${S.md.cr?' · 잔영·해연은 재료가 모두 거래소에 있을 때 제작비와 비교했습니다(제작 실패·시간은 넣지 않음)':''}. 이력은 부위마다 가장 싼 장비(다른 직업 무기·다른 재질 방어구 포함)로 쌓고, 마지막 1개만 고른 무기·재질로 계산했습니다. 서리·혹한 단계 수치와 '종류를 바꿔도 이력이 이어진다'는 규칙은 커뮤니티 자료이고 게임 확인 전입니다. 마지막 1개는 감정 때 정해지는 기본 성능이 본 장비 이상이어야 성능 개선이 됩니다. 최종 피해는 나무위키 식(공식 예시 5개와 일치)으로 계산했습니다.${blk.length?` 내 장비 매물이 없어 마지막 1개를 살 수 없는 부위: ${blk.join(', ')}.`:''}</p>`;
+ <p class="tiny mt10">시세를 불러온 시각 ${mkTime(new Date(c.at).toISOString())} · 시세는 실제보다 10~20분 늦을 수 있습니다 · 단위 데카 · 같은 장비의 등급별 매물 중 최저가만 썼습니다(두 번째 가격은 API에 없음)${S.md.cr?' · 잔영·해연은 재료가 모두 거래소에 있을 때 제작비와 비교했습니다(제작 실패·시간은 넣지 않음)':''}. 이력은 부위마다 가장 싼 장비(다른 직업 무기·다른 재질 방어구 포함)로 쌓고, 마지막 1개만 내 직업 무기·내 종류 방어구로 계산했습니다. 서리·혹한 단계 수치와 '종류를 바꿔도 이력이 이어진다'는 규칙은 커뮤니티 자료이고 게임 확인 전입니다. 마지막 1개는 감정 때 정해지는 기본 성능이 본 장비 이상이어야 성능 개선이 됩니다. 최종 피해는 나무위키 식(공식 예시 5개와 일치)으로 계산했습니다.${blk.length?` 내 장비 매물이 없어 마지막 1개를 살 수 없는 부위: ${blk.join(', ')}.`:''}</p>`;
  live(X.gs==null?'목표에 닿지 않습니다.':`필요한 데카 ${mkn(X.cost)}, 마도 저항 ${mkn(X.cur)}에서 ${mkn(aft)}로.`)}
 const mdRate=(c,g)=>g>0?(c/g).toLocaleString('ko-KR',{maximumFractionDigits:c/g<10?1:0}):'0';
 function mdEnter(){mdPaint();if(mkk()&&!MK.bad){mkCraft();if(S.md.cr)mkLoad()}}
 function mdCalcHtml(inp,sel){return `<div class="mdband"><b>마도 저항 계산기</b><span>지금 거래소 가격으로 가장 싸게 올리는 순서</span></div><div class="panel hl" id="mdq"><div class="ph"><h2>얼마나, 무엇부터 살까</h2><span class="tiny">거래소 최저가 기준</span></div>
  <p class="hint">① 내 장비를 넣고 ② 목표를 고르면, ③ 잔영·서리·해연·혹한 네 종류 중 가장 싼 조합과 사는 순서를 찾습니다. 입력은 이 브라우저에만 저장됩니다.</p>
  <section class="mdfs" aria-labelledby="mdh1"><h3 class="mdlgd" id="mdh1"><span class="mdn" aria-hidden="true">1</span>내 장비</h3>
- <div class="mdsel mdsel4"><div class="field"><label for="mdw">내 직업 무기 (시즌 2)</label>${sel('mdw',MD_W,S.md.w)}</div><div class="field"><label for="mdw3">내 직업 무기 (시즌 3)</label>${sel('mdw3',MD_W3,S.md.w3)}</div><div class="field"><label for="mda">방어구 재질 (시즌 2)</label>${sel('mda',MD_ARM,S.md.a)}</div><div class="field"><label for="mda3">방어구 재질 (시즌 3)</label>${sel('mda3',MD_ARM3,S.md.a3)}</div></div>
+ <div class="mdsel mdsel2"><div class="field"><label for="mdc">직업</label>${sel('mdc',MD_CLS,S.md.c)}</div><div class="field"><label for="mdat">방어구 종류</label>${sel('mdat',MD_AT,S.md.at)}</div></div><p class="mdkind" id="mdkind">${mdKindTxt()}</p>
  <div class="mdg mt10">${inp}</div>
  <p class="tiny">부위마다 지금 장비의 마도 저항을 넣습니다(룬 몫 제외). 더 높게 감정해 둔 장비가 있으면 그 값을 넣고, 처음이면 비워 둡니다. 반지는 두 칸을 각각 넣습니다.</p>
  <details class="mddt" ${MD.docOpen?'open':''}><summary>캐릭터 문서로 자동 채우기</summary><p class="tiny">모비라이프 표준 캐릭터 문서를 붙여넣으면 착용 장비의 마도 저항, 무기·재질, 프로필 합계를 채웁니다. 문서는 이 브라우저 안에서만 읽고 저장하거나 보내지 않습니다.</p><textarea id="mddoc" rows="3" spellcheck="false" autocomplete="off" aria-label="캐릭터 문서 JSON" placeholder='{"kind":"mabinogi-mobile-character-detail","schemaVersion":1,"characters":[…]}'></textarea><div class="mt10"><button class="btn" data-act="mddoc">문서로 채우기</button></div><p id="mddm" class="tiny${MD.msg[0]==='!'?' mneg':''}" role="status">${MD.msg.replace(/^!/,'')}</p></details>
- <details class="mddt" ${S.md.inv.length?'open':''}><summary>가진 미감정 장비${S.md.inv.length?` (${S.md.inv.length})`:''}</summary><p class="tiny">던전에서 얻은 장비처럼 이미 가진 것을 넣으면 0데카(거래 불가) 또는 팔면 받는 금액(거래 가능, 그 부위 최저가의 85%)으로 계산해, 언제 감정할지와 팔지를 함께 알려 줍니다. '내 장비'는 내 직업 무기·내 재질 방어구라 마지막 1개로 쓸 수 있는 것입니다.</p><div id="mdinv">${mdInvHtml()}</div></details>
+ <details class="mddt" ${S.md.inv.length?'open':''}><summary>가진 미감정 장비${S.md.inv.length?` (${S.md.inv.length})`:''}</summary><p class="tiny">던전에서 얻은 장비처럼 이미 가진 것을 넣으면 0데카(거래 불가) 또는 팔면 받는 금액(거래 가능, 그 부위 최저가의 85%)으로 계산해, 언제 감정할지와 팔지를 함께 알려 줍니다. '내 장비'는 내 직업 무기·내 종류 방어구라 마지막 1개로 쓸 수 있는 것입니다.</p><div id="mdinv">${mdInvHtml()}</div></details>
  <details class="mddt"><summary>계산 설정</summary><div class="mdsel mt10"><div class="field"><label for="mdlm">마지막 1개 등급</label><select id="mdlm">${MD_LMS.map(([v,l])=>`<option value="${v}" ${v===S.md.lm?'selected':''}>${l}</option>`).join('')}</select></div><label class="mdck mdck2"><input type="checkbox" id="mdcr" ${S.md.cr?'checked':''}>잔영·해연은 제작이 더 싸면 제작비로 계산</label></div><p class="tiny">마지막 1개(성능 개선 재료)는 기본 성능이 본 장비 이상이어야 옮겨집니다. 본 장비가 엘리트라면 '엘리트 이상'을 고르세요(등급 값이 있는 매물만 거릅니다). 제작비 비교는 거래소 재료 시세를 3회 더 부릅니다.</p></details></section>
  <section class="mdfs" aria-labelledby="mdh2"><h3 class="mdlgd" id="mdh2"><span class="mdn" aria-hidden="true">2</span>목표</h3><div id="mdgoal">${mdGoalHtml()}</div></section>
  <section class="mdfs" aria-labelledby="mdh3"><h3 class="mdlgd" id="mdh3"><span class="mdn" aria-hidden="true">3</span>결과</h3><p id="mdlive" class="sr-only" aria-live="polite"></p><div id="mdres"></div></section></div>
@@ -3180,7 +3187,7 @@ document.addEventListener('change',e=>{const el=e.target;if(el.id==='vgb'||el.id
  if(el.id==='mdlm'){const v=+el.value;S.md.lm=MD_LMS.some(x=>x[0]===v)?v:0;save();return mdPaint()}
  if(el.id==='mdcr'){S.md.cr=el.checked?1:0;save();if(S.md.cr)mkLoad();return mdPaint()}
  if(el.dataset&&el.dataset.mdi){const[i,f]=el.dataset.mdi.split('.'),r=S.md.inv[+i];if(!r)return;if(f==='p'&&MD_PN.includes(el.value))r.p=el.value;if(f==='t'&&MD_TY.includes(el.value))r.t=el.value;if(f==='tr')r.tr=el.checked?1:0;if(f==='o')r.o=el.checked?1:0;save();if(f==='p'){$('mdinv').innerHTML=mdInvHtml();document.querySelector(`[data-mdi="${i}.p"]`)?.focus()}return mdPaint()}
- {const L={mdw:[MD_W,'w'],mda:[MD_ARM,'a'],mdw3:[MD_W3,'w3'],mda3:[MD_ARM3,'a3']}[el.id];if(L&&L[0].includes(el.value)){S.md[L[1]]=el.value;save();mdPaint()}}});
+ {const L={mdc:[MD_CLS,'c'],mdat:[MD_AT,'at']}[el.id];if(L&&L[0].includes(el.value)){S.md[L[1]]=el.value;mdKind();save();const k=document.getElementById('mdkind');if(k)k.innerHTML=mdKindTxt();mdPaint()}}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.contains('ccard'))e.target.click();if(e.key==='Enter'&&e.target.id==='mkk')mkConnect();if(e.key==='Enter'&&e.target.id==='hbi'){e.preventDefault();holeSet()}if(e.key==='Enter'&&e.target.id==='hbk'){e.preventDefault();holeTk(false)}if(e.key==='Escape')$('sheet').hidden=true});
 
 /* ===== 시작 ===== */
