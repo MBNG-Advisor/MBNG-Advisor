@@ -408,6 +408,15 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 .mdrg .tiny{margin:0}
 .tpk .lvb{display:inline-grid;place-items:center;flex:none;width:22px;height:25px;min-width:0;padding:0;border:0;border-radius:0;background:color-mix(in srgb,var(--gold) 20%,var(--bg3));color:var(--gold);font-size:10.5px;font-weight:750;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 @media (max-width:620px){.pvr,.pagz{grid-template-columns:78px minmax(0,1fr) 56px;gap:8px;font-size:12px}.mdrr{grid-template-columns:52px minmax(0,1fr) 66px;gap:8px}.pasl{display:none}}
+/* 3단계 디자인: 표 중심 탭 공통 머리·배지 */
+.ph>h2::before{content:'';display:inline-block;width:10px;height:11px;margin-right:9px;vertical-align:0;background:var(--accent);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);box-shadow:0 0 6px var(--accent)}
+thead th{border-bottom:1px solid color-mix(in srgb,var(--accent) 30%,var(--line2));letter-spacing:.02em}
+.prow .lvb,.brow .lvb{display:grid;place-items:center;min-width:52px;width:max-content;max-width:100%;height:24px;padding:0 12px;border:0;border-radius:0;background:color-mix(in srgb,var(--accent) 12%,var(--bg3));color:var(--accent);font-size:11px;font-weight:700;clip-path:polygon(7px 0,calc(100% - 7px) 0,100% 50%,calc(100% - 7px) 100%,7px 100%,0 50%);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brow .lvb{color:var(--txt);background:var(--bg3);font-weight:600}
+.brk .rvk{flex:none}
+.wkh{display:flex;align-items:center;gap:14px}.wkhx{position:relative;flex:none;width:84px;height:84px;display:grid;place-items:center}.wkhx .big{position:relative;font-size:20px}
+.ph>span.wseg{display:flex;align-items:center;justify-content:flex-end;gap:8px}.wseg i{display:inline-flex;gap:3px}.wseg s{width:9px;height:10px;background:var(--bg3);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.wseg s.on{background:var(--accent)}
+@media (max-width:620px){.wkhx{width:68px;height:68px}.wkhx .big{font-size:17px}.wseg i{display:none}}
 </style>
 </head>
 <body>
@@ -1546,7 +1555,7 @@ const BBEST=[['셰이머스','뛰어난 붕대',0,'영상에는 없지만 시세
 ['델렌','최상급 가죽+',1,'하위 재료부터 가공하지 않고 고단계 재료를 얻습니다']];
 /* 받는 것을 첫 레시피로 끝까지 가공할 때의 가공 횟수 */
 const bRuns=(n,q,s=[])=>{const p=PRUN[n];if(!p||s.includes(n))return 0;const t=q/p[1];return t+PROC[p[2]][3].split(' + ').reduce((a,m)=>a+bRuns(pname(m).replace(/\(.+\)$/,''),+(m.match(/ x(\d+)$/)||[,1])[1]*t,[...s,n]),0)};
-const bBestRow=(x,i)=>{const b=x.b,run=bRuns(b.o[0],b.o[1]);return `<div class="brow p"><div><div class="brk"><span class="lvb">${i+1}</span>${btrade(b)}</div><div class="tiny mt6">${esc(b.npc)} · ${esc(b.reg)} · ${blimB(b.l)}${run?` · 직접 가공 ${r1(run)}회`:''}${x.v?'':' · 영상 외'}</div><div class="tiny">${esc(x.t)}${(x.r?x.r<1:x.i>=BBEST_LOSS)?' · 시세로는 요리를 파는 쪽이 유리합니다. 재료가 당장 필요할 때만 바꾸세요':''}</div></div><div class="bget">${x.r?`<b class="${x.g>=0?'mpos':'mneg'}">${x.r.toFixed(1)}배</b><span class="tiny">1회 ${mksg(x.g)}${(s=>s?` · 판매 ${mkLiqLab(s)[0]}`:'')(mkLiqOf(mkFind(b.o[0])))}</span>`:`<b>${bamt(b)}</b><span class="tiny">${S.bc}명 기준</span>`}</div></div>`};
+const bBestRow=(x,i)=>{const b=x.b,run=bRuns(b.o[0],b.o[1]);return `<div class="brow p"><div><div class="brk"><span class="rvk${i<3?' k'+(i+1):''}">${i+1}</span>${btrade(b)}</div><div class="tiny mt6">${esc(b.npc)} · ${esc(b.reg)} · ${blimB(b.l)}${run?` · 직접 가공 ${r1(run)}회`:''}${x.v?'':' · 영상 외'}</div><div class="tiny">${esc(x.t)}${(x.r?x.r<1:x.i>=BBEST_LOSS)?' · 시세로는 요리를 파는 쪽이 유리합니다. 재료가 당장 필요할 때만 바꾸세요':''}</div></div><div class="bget">${x.r?`<b class="${x.g>=0?'mpos':'mneg'}">${x.r.toFixed(1)}배</b><span class="tiny">1회 ${mksg(x.g)}${(s=>s?` · 판매 ${mkLiqLab(s)[0]}`:'')(mkLiqOf(mkFind(b.o[0])))}</span>`:`<b>${bamt(b)}</b><span class="tiny">${S.bc}명 기준</span>`}</div></div>`};
 function bBestData(){const on=mkk()&&MK.list.length;return BBEST.map(([n,o,v,t],i)=>{const b=BX.find(x=>x.npc===n&&x.o[0]===o),po=on&&mkFind(b.o[0]),pi=on&&mkFind(b.i[0]),k=po&&pi&&po.min_price&&pi.min_price,sell=k?b.o[1]*po.min_price*(1-MK_FEE):0,cost=k?b.i[1]*pi.min_price:0;return {b,v,t,i,r:k?sell/cost:0,g:sell-cost}}).sort((a,b)=>b.r-a.r||a.i-b.i)}
 function bBest(){const on=mkk()&&MK.list.length,L=bBestData();
  return `<div class="ph"><h2>가성비 순위</h2><span class="tiny">${on?'지금 시세 기준':BBEST_DATE+' 시세 기준'}</span></div>
@@ -1802,11 +1811,11 @@ function wrow(w){const done=wdone(w);
 const WK_MID=[['2026-12-17T08:00:00+09:00',['bh','summon'],'12/17 점검으로 검은 구멍·불길한 소환의 결계 주간 횟수가 초기화됐습니다(그 주 검은 구멍 전체 11회, 결계 7회).','News/Notice/3605121']];
 const wkMid=()=>{const n=Date.now(),ws=weekStart(n),dn=Array.isArray(S.wk.mr)?S.wk.mr:[];return WK_MID.filter(m=>{const t=Date.parse(m[0]);return t<=n&&t>ws&&!dn.includes(m[0])&&m[1].some(id=>Object.keys(S.wk.c).some(k=>k.split('.')[0]===id&&S.wk.c[k]>0))})};
 function pgWeek(){const L=WEEKLY.filter(won),p=L.length?Math.round(L.reduce((s,w)=>{const[n,t]=wsum([w]);return s+n/t},0)/L.length*100):0;
- return `<div class="panel hl"><div class="between"><div><div class="tiny">이번 주 진행 · ${S.wk.key}(월) 시작</div><div class="big">${p}%</div></div><div class="wtime"><div class="tiny">초기화까지</div><b id="wcd">${wcd()}</b><div class="tiny">다음 초기화 ${wnext()}</div></div></div>
+ return `<div class="panel hl"><div class="between"><div class="wkh"><span class="wkhx">${tdHex(p,p===100)}<b class="big">${p}%</b></span><div><div class="tiny">이번 주 진행</div><div class="tiny">${S.wk.key}(월) 시작</div></div></div><div class="wtime"><div class="tiny">초기화까지</div><b id="wcd">${wcd()}</b><div class="tiny">다음 초기화 ${wnext()}</div></div></div>
  <div class="bar wbar"><i style="width:${p}%"></i></div>
 ${wkMid().map(m=>`<div class="notice sm mt10"><span>${esc(m[2])} 점검 전에 한 체크가 남아 있다면 지워 주세요. <a href="${NX}${m[3]}" target="_blank" rel="noopener">공지</a></span><span class="row"><button class="btn sm" data-wmid="${m[0]}" data-d="clear">체크 지우기</button><button class="btn sm" data-wmid="${m[0]}" data-d="keep">그대로 두기</button></span></div>`).join('')}
  <div class="between mt10"><span class="hint">${L.filter(wdone).length}/${L.length} 항목 완료 · 진행률은 항목별 달성 비율의 평균</span><span class="row"><button class="btn sm" data-act="wedit">${S.wedit?'편집 완료':'목록 편집'}</button><button class="btn sm" data-act="wreset">${wArm?'한 번 더 누르면 해제':'전체 해제'}</button></span></div></div>
- ${WGRP.map(g=>{const G=WEEKLY.filter(w=>w[1]===g&&(S.wedit||won(w))),V=G.filter(won);return G.length?`<div class="panel"><div class="ph"><h2>${g}</h2><span class="tiny">${V.filter(wdone).length}/${V.length} 완료</span></div>${G.map(wrow).join('')}</div>`:''}).join('')}
+ ${WGRP.map(g=>{const G=WEEKLY.filter(w=>w[1]===g&&(S.wedit||won(w))),V=G.filter(won);return G.length?`<div class="panel"><div class="ph"><h2>${g}</h2><span class="tiny wseg"><i aria-hidden="true">${V.map(w=>`<s${wdone(w)?' class="on"':''}></s>`).join('')}</i>${V.filter(wdone).length}/${V.length} 완료</span></div>${G.map(wrow).join('')}</div>`:''}).join('')}
  ${weekInfo()}
  <p class="tiny">${S.wedit?'숨긴 항목은 진행률에서 빠지고 다음 주에도 숨겨집니다. ':''}매주 월요일 06:00(한국 시간)에 자동으로 초기화되며, 체크는 이 브라우저에만 저장됩니다. 항목과 횟수는 공식 에린 가이드·업데이트 노트 기준(확인 ${WK_DATE}), 레이드 보스 목록 기준 ${RAID_DATE}.</p>`}
 
