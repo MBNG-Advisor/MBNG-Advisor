@@ -6,7 +6,16 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:17:11 GMT</lastBuildDate>
+<item>
+<title>점검 일정 · 점검 일정: 12/23 정기점검 06:00~11:30 공지</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-513287e8b7259275</guid>
+<pubDate>Mon, 21 Dec 2026 09:17:11 GMT</pubDate>
+<category>maintenance</category>
+<description>12/23(수) 정기점검 안내 (06:00 ~ 11:30) (https://mabinogimobile.nexon.com/News/Notice/3609746)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>신규 육성 스토리 필수 재료·숙련 연계 각인 룬 보너스·시즌 3 마도 저항 장비(서리·혹한) 제작 재료·마도 저항 초과 피해·시즌 3 적용 일정·소울스트림 생산·주간 구매·불길한 소환의 결계 시간·주간 숙제 · 공식 글 감시 재확인 처리: 값 변경 없음</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json</link>
