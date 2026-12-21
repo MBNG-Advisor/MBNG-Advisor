@@ -3315,6 +3315,49 @@
       }
     },
     {
+      "key": "notice-3605121-b9d78d6",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3605121",
+      "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+      "date": "2026-12-21",
+      "detected_at": "2026-12-21T12:17:17Z",
+      "datasets": [
+        "mado-gear-s3",
+        "mado-resist",
+        "season3-schedule",
+        "summon-barrier",
+        "weekly"
+      ],
+      "matched": {
+        "mado-gear-s3": [
+          "영혼석",
+          "마도 저항 장비"
+        ],
+        "mado-resist": [
+          "마도 저항"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "크라테야",
+          "화이트 서큐버스",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "summon-barrier": [
+          "불길한 소환의 결계"
+        ],
+        "weekly": [
+          "클리어 전리품",
+          "입장 횟수",
+          "신규 레이드",
+          "길드 미션",
+          "뱅가드 브리치"
+        ]
+      }
+    },
+    {
       "key": "page-guide-2751102-5fb51785",
       "kind": "page-changed",
       "page": "guide-2751102",
@@ -3391,7 +3434,7 @@
       "checked": "2026-12-21"
     },
     "News/Notice/3605121": {
-      "hash": "699fb1fe4e0bdc74f68a389a44e9fda704cda0289fb856cadf877b6b8c92e93c",
+      "hash": "9d78d62795095d336c688d791512f0d063bc1dbc3c96f90f8a77cf759090c177",
       "date": "2026-12-15",
       "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",

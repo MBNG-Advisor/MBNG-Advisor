@@ -30,6 +30,21 @@
         ]
       },
       {
+        "key": "notice-3605121-b9d78d6",
+        "kind": "post-body-changed",
+        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+        "date": "2026-12-21",
+        "detected_at": "2026-12-21T12:17:17Z",
+        "matched": [
+          "클리어 전리품",
+          "입장 횟수",
+          "신규 레이드",
+          "길드 미션",
+          "뱅가드 브리치"
+        ]
+      },
+      {
         "key": "page-guide-2751102-5fb51785",
         "kind": "page-changed",
         "title": "필드 보스 가이드 본문 변경",

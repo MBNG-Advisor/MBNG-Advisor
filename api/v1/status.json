@@ -93,6 +93,18 @@
             "영혼석",
             "마도 저항 장비"
           ]
+        },
+        {
+          "key": "notice-3605121-b9d78d6",
+          "kind": "post-body-changed",
+          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+          "date": "2026-12-21",
+          "detected_at": "2026-12-21T12:17:17Z",
+          "matched": [
+            "영혼석",
+            "마도 저항 장비"
+          ]
         }
       ]
     },
@@ -118,6 +130,17 @@
           "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
           "date": "2026-12-21",
           "detected_at": "2026-12-21T06:17:17Z",
+          "matched": [
+            "마도 저항"
+          ]
+        },
+        {
+          "key": "notice-3605121-b9d78d6",
+          "kind": "post-body-changed",
+          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+          "date": "2026-12-21",
+          "detected_at": "2026-12-21T12:17:17Z",
           "matched": [
             "마도 저항"
           ]
@@ -165,6 +188,21 @@
             "나이트메어 드릴",
             "룬다 어비스"
           ]
+        },
+        {
+          "key": "notice-3605121-b9d78d6",
+          "kind": "post-body-changed",
+          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+          "date": "2026-12-21",
+          "detected_at": "2026-12-21T12:17:17Z",
+          "matched": [
+            "시즌3",
+            "크라테야",
+            "화이트 서큐버스",
+            "나이트메어 드릴",
+            "룬다 어비스"
+          ]
         }
       ]
     },
@@ -200,6 +238,17 @@
           "matched": [
             "불길한 소환의 결계"
           ]
+        },
+        {
+          "key": "notice-3605121-b9d78d6",
+          "kind": "post-body-changed",
+          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+          "date": "2026-12-21",
+          "detected_at": "2026-12-21T12:17:17Z",
+          "matched": [
+            "불길한 소환의 결계"
+          ]
         }
       ]
     },
@@ -214,6 +263,21 @@
           "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
           "date": "2026-12-21",
           "detected_at": "2026-12-21T06:17:17Z",
+          "matched": [
+            "클리어 전리품",
+            "입장 횟수",
+            "신규 레이드",
+            "길드 미션",
+            "뱅가드 브리치"
+          ]
+        },
+        {
+          "key": "notice-3605121-b9d78d6",
+          "kind": "post-body-changed",
+          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+          "date": "2026-12-21",
+          "detected_at": "2026-12-21T12:17:17Z",
           "matched": [
             "클리어 전리품",
             "입장 횟수",
