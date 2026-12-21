@@ -5,7 +5,7 @@
    - 다음 쪽: ?pageno=N&blockStartNo=..&blockStartKey=.. (목록의 div.pagination 값, 총 개수 data-totalcount)
    - 점검 공지 제목: 'MM/DD(요일) 정기점검 안내 (06:00 ~ 11:00)'. 끝나면 앞에 '(완료)'가 붙고 시간이 실제 종료 시각으로 바뀐다(2026-11-05·11-06 공지) */
 export const OFF = 'https://mabinogimobile.nexon.com/';
-export const UA = 'MBNG-Advisor-watch/1.0 (+https://github.com/WonJeong-Dev/MBNG-Advisor)';
+export const UA = 'MBNG-Advisor-watch/1.0 (+https://github.com/mbng-advisor/MBNG-Advisor)';
 export const KST = 9 * 3600e3;
 export const today = () => new Date(Date.now() + KST).toISOString().slice(0, 10);
 export const nowIso = () => new Date().toISOString().replace(/\.\d+Z$/, 'Z');

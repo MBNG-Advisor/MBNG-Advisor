@@ -30,7 +30,7 @@ function Toast($title, $body, $file) {
 }
 $src = Split-Path -Parent $PSScriptRoot
 try {
-  if (-not (Test-Path (Join-Path $dir ".git"))) { git -c core.autocrlf=false clone --quiet https://github.com/WonJeong-Dev/MBNG-Advisor.git $dir 2>&1 | ForEach-Object { W $_ } }
+  if (-not (Test-Path (Join-Path $dir ".git"))) { git -c core.autocrlf=false clone --quiet https://github.com/mbng-advisor/MBNG-Advisor.git $dir 2>&1 | ForEach-Object { W $_ } }
   Set-Location $dir
   # 저장소에 있는 그대로(줄바꿈 변환 없이) 받고, 커밋 작성자는 작업 폴더 설정을 따른다
   git config core.autocrlf false

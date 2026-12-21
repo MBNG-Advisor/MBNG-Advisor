@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "weekly",
   "title": "주간 숙제",
@@ -15,28 +15,28 @@
       "date": "2026-12-17",
       "hash": "96a213a83c51f49e",
       "summary": "시즌 3: 레이드 목록 날짜 전환(화이트 서큐버스 12/21 종료, 크라테야 12/21 추가), 필드 보스 아에라칸",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/4.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/4.json"
     },
     {
       "revision": 3,
       "date": "2026-11-27",
       "hash": "5fcd32a13f9f95e4",
       "summary": "재확인: 변경 없음 (레이드 가이드 기준일 갱신, 카브락 매우 어려움 추가)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/3.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/3.json"
     },
     {
       "revision": 2,
       "date": "2026-11-10",
       "hash": "a29fe7e93fe059da",
       "summary": "API 첫 공개 · 뱅가드 브리치 주간 전리품 주 3회 → 주 1회, 레이드에 적월의 스카스 추가",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/2.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/2.json"
     },
     {
       "revision": 1,
       "date": "2026-10-27",
       "hash": "ec426d2ccee6fc97",
       "summary": "API 공개 전 앱 판본(확인일 2026-10-27)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/1.json"
     }
   ]
 }

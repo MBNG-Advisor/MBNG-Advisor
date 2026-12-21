@@ -5,11 +5,11 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "updated_at": "2026-12-21",
-  "docs": "https://wonjeong-dev.github.io/MBNG-Advisor/api/",
-  "openapi": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/openapi.json",
+  "docs": "https://mbng-advisor.github.io/MBNG-Advisor/api/",
+  "openapi": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/openapi.json",
   "principles": [
     "출처는 넥슨 공식 공개 글과 게임 화면 직접 확인 두 가지만 쓴다",
     "값마다 출처 id(src)를 붙이고 데이터마다 확인일(verified_at)을 둔다",
@@ -21,12 +21,12 @@
     {
       "id": "abyss-hole",
       "title": "어비스 구멍 주기",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/abyss-hole.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/abyss-hole.json",
       "auto": false,
       "verified_at": "2026-11-10",
       "state": "ok",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/abyss-hole/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/abyss-hole/index.json",
       "tables": {
         "cycle": 1
       }
@@ -34,12 +34,12 @@
     {
       "id": "events",
       "title": "진행 중 이벤트",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/events.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/events.json",
       "auto": true,
       "verified_at": "2026-12-21",
       "state": "ok",
       "revision": 18,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
         "events": 30
       }
@@ -47,12 +47,12 @@
     {
       "id": "leveling-materials",
       "title": "신규 육성 스토리 필수 재료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
       "auto": false,
       "verified_at": "2026-11-08",
       "state": "check_needed",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
       "tables": {
         "steps": 22,
         "recipes": 2
@@ -61,12 +61,12 @@
     {
       "id": "link-bonus",
       "title": "숙련 연계 각인 룬 보너스",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/link-bonus.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/link-bonus.json",
       "auto": false,
       "verified_at": "2026-10-27",
       "state": "check_needed",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json",
       "tables": {
         "values": 220
       }
@@ -74,12 +74,12 @@
     {
       "id": "mado-gear-s3",
       "title": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/mado-gear-s3.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/mado-gear-s3.json",
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "check_needed",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json",
       "tables": {
         "recipes": 40,
         "stones": 11
@@ -88,12 +88,12 @@
     {
       "id": "mado-resist",
       "title": "마도 저항 초과 피해",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/mado-resist.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/mado-resist.json",
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "check_needed",
       "revision": 2,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-resist/index.json",
       "tables": {
         "examples": 5,
         "content_pressure": 4
@@ -102,12 +102,12 @@
     {
       "id": "maintenance",
       "title": "점검 일정",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/maintenance.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/maintenance.json",
       "auto": true,
       "verified_at": "2026-12-21",
       "state": "ok",
       "revision": 13,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
         "schedule": 24
       }
@@ -115,12 +115,12 @@
     {
       "id": "rune-engraving-rate",
       "title": "룬 각인 성공률(시즌 2)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/rune-engraving-rate.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/rune-engraving-rate.json",
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "ok",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/rune-engraving-rate/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/rune-engraving-rate/index.json",
       "tables": {
         "rates": 6
       }
@@ -128,12 +128,12 @@
     {
       "id": "season3-schedule",
       "title": "시즌 3 적용 일정",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "check_needed",
       "revision": 3,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
       "tables": {
         "changes": 19
       }
@@ -141,12 +141,12 @@
     {
       "id": "soulstream",
       "title": "소울스트림 생산·주간 구매",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/soulstream.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/soulstream.json",
       "auto": false,
       "verified_at": "2026-11-10",
       "state": "check_needed",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
       "tables": {
         "production": 15,
         "purchase": 4
@@ -155,12 +155,12 @@
     {
       "id": "summon-barrier",
       "title": "불길한 소환의 결계 시간",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
       "auto": false,
       "verified_at": "2026-11-09",
       "state": "check_needed",
       "revision": 1,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
       "tables": {
         "schedule": 1
       }
@@ -168,22 +168,22 @@
     {
       "id": "weekly",
       "title": "주간 숙제",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/weekly.json",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/weekly.json",
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "check_needed",
       "revision": 4,
-      "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
+      "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {
         "items": 13
       }
     }
   ],
   "endpoints": {
-    "status": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/status.json",
-    "changes": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/changes.json",
-    "feed": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml",
-    "sources": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/sources.json",
-    "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/{dataset}/index.json"
+    "status": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/status.json",
+    "changes": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/changes.json",
+    "feed": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml",
+    "sources": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/sources.json",
+    "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/{dataset}/index.json"
   }
 }

@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "mado-gear-s3",
   "title": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
@@ -15,7 +15,7 @@
       "date": "2026-12-17",
       "hash": "59b6cd7ed84dde7e",
       "summary": "새 데이터: 시즌 3 서리·혹한 장비의 영혼석·마력석 수량과 획득 지역",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/1.json"
     }
   ]
 }

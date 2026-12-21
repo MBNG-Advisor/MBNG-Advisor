@@ -28,7 +28,7 @@ if (stamp && !FORCE && fs.existsSync(stamp) && fs.readFileSync(stamp, 'utf8').tr
 let html;
 if (arg('--file')) html = fs.readFileSync(arg('--file'), 'utf8');
 else {
-  const r = await fetch(URL, { headers: { 'User-Agent': 'MBNG-Advisor-watch (+https://wonjeong-dev.github.io/MBNG-Advisor/)' } }).catch(() => null);
+  const r = await fetch(URL, { headers: { 'User-Agent': 'MBNG-Advisor-watch (+https://mbng-advisor.github.io/MBNG-Advisor/)' } }).catch(() => null);
   if (!r || !r.ok) warn(`대시보드를 읽지 못함 (${r ? r.status : '연결 실패'})`);
   html = await r.text();
 }

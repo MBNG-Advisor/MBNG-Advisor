@@ -82,8 +82,8 @@
 42. ✅ 마도 저항 탭 이동 (2026-12-21) → '마도 저항 로드맵'을 '마도 저항'으로 이름 바꾸고 정보 묶음에서 도구 묶음 맨 앞으로 옮김
 
 운영 (2026-10-27~): 이름을 ERIN HUB → MBNG Advisor로 변경(파일 `MBNG Advisor.html`, 저장 키 `mbng_advisor_v3`, 기존 키 자동 이전).
-저장소 https://github.com/WonJeong-Dev/MBNG-Advisor (공개 — 무료 계정은 비공개 저장소에 Pages를 쓸 수 없어 사용자가 공개 전환 선택, 2026-10-27).
-배포 주소 https://wonjeong-dev.github.io/MBNG-Advisor/ (검색 노출 차단 noindex). 변경은 사용자 요청 → Claude가 커밋·푸시(=배포).
+저장소 https://github.com/mbng-advisor/MBNG-Advisor (공개 — 무료 계정은 비공개 저장소에 Pages를 쓸 수 없어 사용자가 공개 전환 선택, 2026-10-27).
+배포 주소 https://mbng-advisor.github.io/MBNG-Advisor/ (검색 노출 차단 noindex). 변경은 사용자 요청 → Claude가 커밋·푸시(=배포).
 패치 확인은 수동(사용자 요청 시 검증표 → 승인 → 반영). 클라우드 주간 예약은 계정 공용 환경 설정을 바꿔야 해서 2026-10-27 삭제.
 
 이전 버전 v2.2 참고: `legacy/erin-hub-v2.2.html` (ERIN HUB 시절 파일명, 이 폴더에는 없음)

@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "maintenance",
   "title": "점검 일정",
@@ -15,91 +15,91 @@
       "date": "2026-12-18",
       "hash": "0d72a8f1928191d0",
       "summary": "점검 일정: 12/18 임시점검 06:00~09:30 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/13.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/13.json"
     },
     {
       "revision": 12,
       "date": "2026-12-17",
       "hash": "3d0de59fcf401fa7",
       "summary": "점검 일정: 12/18 임시점검 06:00~11:30 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/12.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/12.json"
     },
     {
       "revision": 11,
       "date": "2026-12-17",
       "hash": "1ea9fd372e35328d",
       "summary": "점검 일정: 12/17 정기점검 00:00~08:00 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/11.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/11.json"
     },
     {
       "revision": 10,
       "date": "2026-12-10",
       "hash": "54251bcdbb9a3692",
       "summary": "점검 일정: 12/10 정기점검 06:00~07:30 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/10.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/10.json"
     },
     {
       "revision": 9,
       "date": "2026-12-09",
       "hash": "77609c368dc6809e",
       "summary": "점검 일정: 12/10 정기점검 06:00~10:00 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/9.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/9.json"
     },
     {
       "revision": 8,
       "date": "2026-12-03",
       "hash": "0c4599904cfb90af",
       "summary": "점검 일정: 12/03 정기점검 06:00~07:40 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/8.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/8.json"
     },
     {
       "revision": 7,
       "date": "2026-12-01",
       "hash": "423b42c50936f383",
       "summary": "점검 일정: 12/03 정기점검 06:00~10:00 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/7.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/7.json"
     },
     {
       "revision": 6,
       "date": "2026-11-26",
       "hash": "978a8273f8a52469",
       "summary": "점검 일정: 11/26 정기점검 06:00~08:10 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/6.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/6.json"
     },
     {
       "revision": 5,
       "date": "2026-11-24",
       "hash": "1d2f2869a39b4b69",
       "summary": "점검 일정: 11/26 정기점검 06:00~10:30 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/5.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/5.json"
     },
     {
       "revision": 4,
       "date": "2026-11-19",
       "hash": "d2bee3940ffc6551",
       "summary": "점검 일정: 11/19 정기점검 06:00~08:15 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/4.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/4.json"
     },
     {
       "revision": 3,
       "date": "2026-11-17",
       "hash": "7261b934acdb6717",
       "summary": "점검 일정: 11/19 정기점검 06:00~10:30 공지",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/3.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/3.json"
     },
     {
       "revision": 2,
       "date": "2026-11-12",
       "hash": "049342c2f335ab1d",
       "summary": "점검 일정: 11/12 정기점검 06:00~09:30 완료",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/2.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/2.json"
     },
     {
       "revision": 1,
       "date": "2026-11-11",
       "hash": "a4b61454d879c1a2",
       "summary": "점검 일정·진행 중 이벤트 공개(감시가 자동 갱신)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/1.json"
     }
   ]
 }

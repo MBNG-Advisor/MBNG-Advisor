@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "events",
   "title": "진행 중 이벤트",
@@ -15,126 +15,126 @@
       "date": "2026-12-17",
       "hash": "b1d0bec12990c600",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/18.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/18.json"
     },
     {
       "revision": 17,
       "date": "2026-12-17",
       "hash": "ab188528a76a879c",
       "summary": "진행 중 이벤트: 종료 15건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/17.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/17.json"
     },
     {
       "revision": 16,
       "date": "2026-12-16",
       "hash": "a0980c4559d2fdd3",
       "summary": "진행 중 이벤트: 추가 17건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/16.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/16.json"
     },
     {
       "revision": 15,
       "date": "2026-12-11",
       "hash": "b6cfca016c706c4f",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/15.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/15.json"
     },
     {
       "revision": 14,
       "date": "2026-12-11",
       "hash": "7eca49443da44735",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/14.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/14.json"
     },
     {
       "revision": 13,
       "date": "2026-12-09",
       "hash": "79547ed3c7558c4a",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/13.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/13.json"
     },
     {
       "revision": 12,
       "date": "2026-12-03",
       "hash": "e2d47c6f5a36d11b",
       "summary": "진행 중 이벤트: 추가 3건, 종료 5건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/12.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/12.json"
     },
     {
       "revision": 11,
       "date": "2026-12-02",
       "hash": "ae17d99770ded0a0",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/11.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/11.json"
     },
     {
       "revision": 10,
       "date": "2026-12-01",
       "hash": "9dd9773a0e7cc183",
       "summary": "진행 중 이벤트: 종료 3건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/10.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/10.json"
     },
     {
       "revision": 9,
       "date": "2026-11-30",
       "hash": "c455d2b1db5746b5",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/9.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/9.json"
     },
     {
       "revision": 8,
       "date": "2026-11-27",
       "hash": "576cd27f2afc79b0",
       "summary": "진행 중 이벤트: 변경 1건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/8.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/8.json"
     },
     {
       "revision": 7,
       "date": "2026-11-26",
       "hash": "5ae6c2d48c11eff1",
       "summary": "값 변경",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/7.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/7.json"
     },
     {
       "revision": 6,
       "date": "2026-11-25",
       "hash": "a7402f38de4ac500",
       "summary": "진행 중 이벤트: 추가 1건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/6.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/6.json"
     },
     {
       "revision": 5,
       "date": "2026-11-19",
       "hash": "51f8a35ce3c3fe9c",
       "summary": "진행 중 이벤트: 변경 3건, 종료 2건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/5.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/5.json"
     },
     {
       "revision": 4,
       "date": "2026-11-18",
       "hash": "762d097aa71ab041",
       "summary": "진행 중 이벤트: 추가 3건, 변경 2건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/4.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/4.json"
     },
     {
       "revision": 3,
       "date": "2026-11-16",
       "hash": "79f7f74ffeb4c201",
       "summary": "진행 중 이벤트: 종료 1건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/3.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/3.json"
     },
     {
       "revision": 2,
       "date": "2026-11-12",
       "hash": "47507f936b07c893",
       "summary": "진행 중 이벤트: 추가 4건, 종료 1건",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/2.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/2.json"
     },
     {
       "revision": 1,
       "date": "2026-11-11",
       "hash": "09b2acdcb2776383",
       "summary": "점검 일정·진행 중 이벤트 공개(감시가 자동 갱신)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/1.json"
     }
   ]
 }

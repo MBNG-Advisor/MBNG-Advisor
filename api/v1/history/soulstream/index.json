@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "soulstream",
   "title": "소울스트림 생산·주간 구매",
@@ -15,7 +15,7 @@
       "date": "2026-11-10",
       "hash": "3c8d5e7b5f6668bb",
       "summary": "API 첫 공개(앱에 쓰던 값과 같음)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/soulstream/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/soulstream/1.json"
     }
   ]
 }

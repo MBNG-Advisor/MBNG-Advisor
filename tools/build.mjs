@@ -16,10 +16,10 @@ const CHECK = process.argv.includes('--check');
 const rd = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const rj = (p, d) => fs.existsSync(path.join(ROOT, p)) ? JSON.parse(rd(p)) : d;
 const APP = 'MBNG Advisor.html';
-const BASE = 'https://wonjeong-dev.github.io/MBNG-Advisor/api';
+const BASE = 'https://mbng-advisor.github.io/MBNG-Advisor/api';
 const OFF = 'https://mabinogimobile.nexon.com/';
 const LICENSE = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.ko' };
-const ATTR = 'MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)';
+const ATTR = 'MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)';
 const DISCLAIMER = '넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.';
 const SOURCE_TYPES = { official: '넥슨 공식 공개 글', ingame: '게임 화면 직접 확인' };
 

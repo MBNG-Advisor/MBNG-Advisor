@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "season3-schedule",
   "title": "시즌 3 적용 일정",
@@ -15,21 +15,21 @@
       "date": "2026-12-17",
       "hash": "4f0b2ee6d6e72842",
       "summary": "12/17 점검 실제 종료 08:00 반영, 공지 둘째 쪽 글 8건 재확인",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/3.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/3.json"
     },
     {
       "revision": 2,
       "date": "2026-12-17",
       "hash": "34df56d63ebf74e8",
       "summary": "시즌 3 점검 뒤 재확인: 값 변경 없음",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/2.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/2.json"
     },
     {
       "revision": 1,
       "date": "2026-12-17",
       "hash": "71253f832885c129",
       "summary": "새 데이터: 시즌 3 적용 일정(12/16~2027-01-14)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/season3-schedule/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/1.json"
     }
   ]
 }

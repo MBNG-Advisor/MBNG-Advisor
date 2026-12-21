@@ -5,7 +5,7 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
   },
-  "attribution": "MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)",
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "dataset": "mado-resist",
   "title": "마도 저항 초과 피해",
@@ -15,14 +15,14 @@
       "date": "2026-12-17",
       "hash": "33c9228a91873d38",
       "summary": "시즌 3 신규 콘텐츠(크라테야, 룬다 어비스 신규 구역)의 필요 마도 저항·마도 압력 추가",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/2.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-resist/2.json"
     },
     {
       "revision": 1,
       "date": "2026-11-10",
       "hash": "7b70c2acef3aaeae",
       "summary": "API 첫 공개(앱에 쓰던 값과 같음)",
-      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/mado-resist/1.json"
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-resist/1.json"
     }
   ]
 }

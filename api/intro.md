@@ -25,7 +25,7 @@ NEXON NOW는 로봇 접근을 막아 두어 자동 감시하지 않고 사람이
 ## 사용 예
 
 ```js
-const r = await fetch('https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/weekly.json');
+const r = await fetch('https://mbng-advisor.github.io/MBNG-Advisor/api/v1/weekly.json');
 const { status, data } = await r.json();
 if (status.state === 'check_needed') console.warn('공식 변경 재확인 중', status.pending);
 console.log(data.items.map(i => `${i.name} 주 ${i.counts.map(c => c.max).join('/')}회`));
@@ -33,21 +33,21 @@ console.log(data.items.map(i => `${i.name} 주 ${i.counts.map(c => c.max).join('
 
 ```js
 // 다음 점검(한국 시간)
-const m = await (await fetch('https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/maintenance.json')).json();
+const m = await (await fetch('https://mbng-advisor.github.io/MBNG-Advisor/api/v1/maintenance.json')).json();
 const next = m.data.schedule.find(s => !s.canceled && Date.parse(s.end_at) > Date.now());
 console.log(next ? `${next.date} ${next.start}~${next.end} ${next.kind}점검` : '공지된 점검 없음');
 ```
 
 ```python
 import requests
-d = requests.get('https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/link-bonus.json', timeout=10).json()
+d = requests.get('https://mbng-advisor.github.io/MBNG-Advisor/api/v1/link-bonus.json', timeout=10).json()
 v = next(x for x in d['data']['values'] if x['star'] == 10 and x['level'] == 20)
 print(v['value'], v['heal_value'])
 ```
 
 ## 이용 조건
 
-- 데이터 정리·구조는 **CC BY 4.0**입니다. 출처를 `MBNG Advisor (https://wonjeong-dev.github.io/MBNG-Advisor/)`로 표기하면 상업 이용을 포함해 자유롭게 쓸 수 있습니다.
+- 데이터 정리·구조는 **CC BY 4.0**입니다. 출처를 `MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)`로 표기하면 상업 이용을 포함해 자유롭게 쓸 수 있습니다.
 - 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다. 게임 이미지는 제공하지 않습니다.
 - `v1` 안에서는 필드를 추가만 합니다. 필드 이름을 바꾸거나 지울 일이 생기면 `v2`로 새 주소를 엽니다.
 - GitHub Pages가 약 10분 동안 캐시합니다. 상태 확인은 `status.json` 하나로 충분합니다.
