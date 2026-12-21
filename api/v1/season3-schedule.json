@@ -12,8 +12,22 @@
   "description": "시즌 3 '용의 피' 업데이트로 콘텐츠가 열리거나 끝나거나 바뀌는 시각",
   "verified_at": "2026-12-17",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "devnote-3608127",
+        "kind": "post",
+        "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
+        "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
+        "date": "2026-12-21",
+        "detected_at": "2026-12-21T05:57:51Z",
+        "matched": [
+          "시즌3",
+          "크라테야",
+          "룬다 어비스"
+        ]
+      }
+    ]
   },
   "params": {
     "timezone": "Asia/Seoul",

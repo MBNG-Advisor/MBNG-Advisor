@@ -12,8 +12,21 @@
   "description": "소울별 서버 내 캐릭터 능력치 합 구간과 시간당 생산 범위, 소울 주간 구매 가격",
   "verified_at": "2026-11-10",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "devnote-3608127",
+        "kind": "post",
+        "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
+        "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
+        "date": "2026-12-21",
+        "detected_at": "2026-12-21T05:57:51Z",
+        "matched": [
+          "소울스트림",
+          "소울 구매"
+        ]
+      }
+    ]
   },
   "params": {
     "weekly_purchase_limit": 30,
