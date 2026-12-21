@@ -10,68 +10,10 @@
   "dataset": "weekly",
   "title": "주간 숙제",
   "description": "매주 월요일 06:00(한국 시간)에 초기화되는 주간 횟수 제한 콘텐츠와 주간 최대 횟수",
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-22",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "notice-3605121-b699fb1",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T06:17:17Z",
-        "matched": [
-          "클리어 전리품",
-          "입장 횟수",
-          "신규 레이드",
-          "길드 미션",
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "notice-3605121-b9d78d6",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T12:17:17Z",
-        "matched": [
-          "클리어 전리품",
-          "입장 횟수",
-          "신규 레이드",
-          "길드 미션",
-          "뱅가드 브리치"
-        ]
-      },
-      {
-        "key": "page-guide-2751102-5fb51785",
-        "kind": "page-changed",
-        "title": "필드 보스 가이드 본문 변경",
-        "url": "https://mabinogimobile.nexon.com/Info/Guide/2751102",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T06:18:05Z",
-        "matched": []
-      },
-      {
-        "key": "page-guide-2839865-42bb9ffc",
-        "kind": "page-changed",
-        "title": "레이드 가이드 본문 변경",
-        "url": "https://mabinogimobile.nexon.com/Info/Guide/2839865",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T06:18:03Z",
-        "matched": []
-      },
-      {
-        "key": "page-guide-3164452-1adf5e74",
-        "kind": "page-changed",
-        "title": "어비스 가이드 본문 변경",
-        "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T06:18:02Z",
-        "matched": []
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "reset": "매주 월요일 06:00 (Asia/Seoul)",
@@ -137,8 +79,8 @@
       "kind": "가이드",
       "title": "필드 보스 가이드",
       "url": "https://mabinogimobile.nexon.com/Info/Guide/2751102",
-      "basis": "2026-06-29",
-      "checked": "2026-11-10"
+      "basis": "2026-12-21",
+      "checked": "2026-12-22"
     },
     {
       "id": "guide-2751103",
@@ -157,8 +99,8 @@
       "kind": "가이드",
       "title": "레이드 가이드",
       "url": "https://mabinogimobile.nexon.com/Info/Guide/2839865",
-      "basis": "2026-11-23",
-      "checked": "2026-11-27"
+      "basis": "2026-12-21",
+      "checked": "2026-12-22"
     },
     {
       "id": "guide-3164452",
@@ -167,8 +109,8 @@
       "kind": "가이드",
       "title": "어비스 가이드",
       "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-      "basis": "2026-12-17",
-      "checked": "2026-12-17"
+      "basis": "2026-12-21",
+      "checked": "2026-12-22"
     },
     {
       "id": "guide-3344477",
@@ -209,6 +151,16 @@
       "url": "https://mabinogimobile.nexon.com/Info/Guide/3558754",
       "basis": "2026-10-15",
       "checked": "2026-11-10"
+    },
+    {
+      "id": "notice-3605121",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "공지",
+      "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
+      "basis": "2026-12-21",
+      "checked": "2026-12-22"
     },
     {
       "id": "ntc-3599459",
@@ -348,11 +300,12 @@
             "from": "2026-12-21T06:00:00+09:00"
           }
         ],
-        "description": "보스별 주 1회, 난이도와 관계없이 공유",
+        "description": "보스별 주 1회, 난이도와 관계없이 공유. 시즌 3 기준 전리품은 크라테야만, 스카스·카브락·에이렐은 시즌 2 기준",
         "src": [
           "guide-2839865",
           "upd-3605161",
-          "ntc-3599459"
+          "ntc-3599459",
+          "notice-3605121"
         ]
       },
       {
@@ -365,11 +318,12 @@
             "max": 1
           }
         ],
-        "description": "주 1회(1회 획득 후 다른 필드 보스도 미지급). 12/21 06시부터 거인의 무덤 필드 보스 아에라칸 추가",
+        "description": "주 1회(1회 획득 후 다른 필드 보스도 미지급). 거인의 무덤 아에라칸(12/21~)은 '혹한의 감시자'를 먼저 처치해야 입장. 시즌 3 기준 전리품은 아에라칸만, 기존 6종은 시즌 2 기준",
         "src": [
           "guide-2751102",
           "upd-3480721",
-          "upd-3605161"
+          "upd-3605161",
+          "notice-3605121"
         ]
       },
       {

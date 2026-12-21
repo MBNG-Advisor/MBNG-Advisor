@@ -12,42 +12,8 @@
   "description": "마도 저항이 콘텐츠의 압력을 넘은 만큼 늘어나는 최종 피해의 최대치와 공식 예시, 시즌 3 신규 콘텐츠의 필요 마도 저항·압력",
   "verified_at": "2026-12-17",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "devnote-3608127",
-        "kind": "post",
-        "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-        "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T05:57:51Z",
-        "matched": [
-          "마도 저항"
-        ]
-      },
-      {
-        "key": "notice-3605121-b699fb1",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T06:17:17Z",
-        "matched": [
-          "마도 저항"
-        ]
-      },
-      {
-        "key": "notice-3605121-b9d78d6",
-        "kind": "post-body-changed",
-        "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-        "date": "2026-12-21",
-        "detected_at": "2026-12-21T12:17:17Z",
-        "matched": [
-          "마도 저항"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "cap_pct": 50

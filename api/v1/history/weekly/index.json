@@ -11,6 +11,13 @@
   "title": "주간 숙제",
   "versions": [
     {
+      "revision": 5,
+      "date": "2026-12-22",
+      "hash": "37141754846d0fc0",
+      "summary": "12/21 공식 글 수정 반영: 기존 레이드·필드 보스 전리품은 시즌 2 기준 유지, 검은 구멍·결계 시즌 3 전리품은 정찰 보너스 조건",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/5.json"
+    },
+    {
       "revision": 4,
       "date": "2026-12-17",
       "hash": "96a213a83c51f49e",

@@ -46,106 +46,23 @@
     },
     "leveling-materials": {
       "verified_at": "2026-11-08",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "devnote-3608127",
-          "kind": "post",
-          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-          "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T05:57:51Z",
-          "matched": [
-            "메인 퀘스트"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "link-bonus": {
       "verified_at": "2026-10-27",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "devnote-3608127",
-          "kind": "post",
-          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-          "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T05:57:51Z",
-          "matched": [
-            "숙련 연계"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "mado-gear-s3": {
       "verified_at": "2026-12-17",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3605121-b699fb1",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:17:17Z",
-          "matched": [
-            "영혼석",
-            "마도 저항 장비"
-          ]
-        },
-        {
-          "key": "notice-3605121-b9d78d6",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T12:17:17Z",
-          "matched": [
-            "영혼석",
-            "마도 저항 장비"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "mado-resist": {
       "verified_at": "2026-12-17",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "devnote-3608127",
-          "kind": "post",
-          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-          "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T05:57:51Z",
-          "matched": [
-            "마도 저항"
-          ]
-        },
-        {
-          "key": "notice-3605121-b699fb1",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:17:17Z",
-          "matched": [
-            "마도 저항"
-          ]
-        },
-        {
-          "key": "notice-3605121-b9d78d6",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T12:17:17Z",
-          "matched": [
-            "마도 저항"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "maintenance": {
       "verified_at": "2026-12-22",
@@ -158,162 +75,24 @@
       "pending": []
     },
     "season3-schedule": {
-      "verified_at": "2026-12-17",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "devnote-3608127",
-          "kind": "post",
-          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-          "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T05:57:51Z",
-          "matched": [
-            "시즌3",
-            "크라테야",
-            "룬다 어비스"
-          ]
-        },
-        {
-          "key": "notice-3605121-b699fb1",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:17:17Z",
-          "matched": [
-            "시즌3",
-            "크라테야",
-            "화이트 서큐버스",
-            "나이트메어 드릴",
-            "룬다 어비스"
-          ]
-        },
-        {
-          "key": "notice-3605121-b9d78d6",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T12:17:17Z",
-          "matched": [
-            "시즌3",
-            "크라테야",
-            "화이트 서큐버스",
-            "나이트메어 드릴",
-            "룬다 어비스"
-          ]
-        }
-      ]
+      "verified_at": "2026-12-22",
+      "state": "ok",
+      "pending": []
     },
     "soulstream": {
       "verified_at": "2026-11-10",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "devnote-3608127",
-          "kind": "post",
-          "title": "[시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 2탄",
-          "url": "https://mabinogimobile.nexon.com/News/Devnote/3608127",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T05:57:51Z",
-          "matched": [
-            "소울스트림",
-            "소울 구매"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "summon-barrier": {
       "verified_at": "2026-11-09",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3605121-b699fb1",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:17:17Z",
-          "matched": [
-            "불길한 소환의 결계"
-          ]
-        },
-        {
-          "key": "notice-3605121-b9d78d6",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T12:17:17Z",
-          "matched": [
-            "불길한 소환의 결계"
-          ]
-        }
-      ]
+      "state": "ok",
+      "pending": []
     },
     "weekly": {
-      "verified_at": "2026-12-17",
-      "state": "check_needed",
-      "pending": [
-        {
-          "key": "notice-3605121-b699fb1",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:17:17Z",
-          "matched": [
-            "클리어 전리품",
-            "입장 횟수",
-            "신규 레이드",
-            "길드 미션",
-            "뱅가드 브리치"
-          ]
-        },
-        {
-          "key": "notice-3605121-b9d78d6",
-          "kind": "post-body-changed",
-          "title": "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00) (본문 수정)",
-          "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T12:17:17Z",
-          "matched": [
-            "클리어 전리품",
-            "입장 횟수",
-            "신규 레이드",
-            "길드 미션",
-            "뱅가드 브리치"
-          ]
-        },
-        {
-          "key": "page-guide-2751102-5fb51785",
-          "kind": "page-changed",
-          "title": "필드 보스 가이드 본문 변경",
-          "url": "https://mabinogimobile.nexon.com/Info/Guide/2751102",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:18:05Z",
-          "matched": []
-        },
-        {
-          "key": "page-guide-2839865-42bb9ffc",
-          "kind": "page-changed",
-          "title": "레이드 가이드 본문 변경",
-          "url": "https://mabinogimobile.nexon.com/Info/Guide/2839865",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:18:03Z",
-          "matched": []
-        },
-        {
-          "key": "page-guide-3164452-1adf5e74",
-          "kind": "page-changed",
-          "title": "어비스 가이드 본문 변경",
-          "url": "https://mabinogimobile.nexon.com/Info/Guide/3164452",
-          "date": "2026-12-21",
-          "detected_at": "2026-12-21T06:18:02Z",
-          "matched": []
-        }
-      ]
+      "verified_at": "2026-12-22",
+      "state": "ok",
+      "pending": []
     }
   }
 }

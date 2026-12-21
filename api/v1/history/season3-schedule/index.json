@@ -11,6 +11,13 @@
   "title": "시즌 3 적용 일정",
   "versions": [
     {
+      "revision": 4,
+      "date": "2026-12-22",
+      "hash": "3180954743e6f67f",
+      "summary": "12/21 공식 글 수정 반영: 기존 레이드·필드 보스 전리품은 시즌 2 기준 유지, 검은 구멍·결계 시즌 3 전리품은 정찰 보너스 조건",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/4.json"
+    },
+    {
       "revision": 3,
       "date": "2026-12-17",
       "hash": "4f0b2ee6d6e72842",
