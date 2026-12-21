@@ -193,7 +193,7 @@ button.mrow:hover{background:rgba(255,255,255,.03)}.mrow.mp{align-items:start}.m
 @container (max-width:560px){.mdr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mdr>div:first-child{grid-column:1/-1}}
 .mdo{margin:0;padding:0;list-style:none;display:grid;counter-reset:md}.mdo li{counter-increment:md;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:3px 10px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}.mdo li:last-child{border-bottom:0}.mdo li::before{content:counter(md);grid-row:1/3;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}.mdo li>b{font-size:13px;font-weight:600;min-width:0}.mdo li>.num{grid-column:3;grid-row:1;font-size:13px;font-weight:600}.mdo li>.tiny{grid-column:2/4}
 .mdfs{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);min-width:0}.mdlgd{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:0 0 10px}
-.mdn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#0b0c0f;font-size:12px;font-weight:800;flex:none}
+.mdsn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#0b0c0f;font-size:12px;font-weight:800;flex:none}
 .mdsel2{grid-template-columns:repeat(2,minmax(0,1fr))}.mdkind{margin:6px 0 0;font-size:.82rem;color:var(--muted);line-height:1.5}
 .mddt{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--bg2)}.mddt>summary{font-size:13px;font-weight:600;min-height:32px;display:flex;align-items:center}.mddt[open]>summary{margin-bottom:4px}.mddt textarea{width:100%;box-sizing:border-box}
 .mdinv{display:grid;gap:8px;margin-top:8px}.mdir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 72px auto auto auto;gap:6px 12px;align-items:center}.mdir input[inputmode]{width:100%;box-sizing:border-box}
@@ -397,7 +397,7 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 .mdtb{position:relative;height:14px;background:rgba(255,255,255,.05);clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}.mdtb s{position:absolute;top:0;bottom:0;left:0}
 .mdtb .n{background:linear-gradient(90deg,rgba(124,196,232,.25),#7cc4e8)}.mdtb .f{background:repeating-linear-gradient(-45deg,rgba(180,140,240,.75) 0 4px,rgba(180,140,240,.35) 4px 8px)}
 .mdtk{position:absolute;top:0;display:grid;justify-items:center;transform:translateX(-50%);pointer-events:none}.mdtk i{width:2px;height:26px;background:currentColor}
-.mdtk em{font-style:normal;font-size:11px;font-weight:650;white-space:nowrap;margin-top:1px}.mdtk.s6{color:var(--gold)}.mdtk.tg{color:var(--txt)}.mdtk.tg em{position:relative;top:-46px}
+.mdtk em{font-style:normal;font-size:11px;font-weight:650;white-space:nowrap;margin-top:1px}.mdtk.s6{color:var(--gold)}.mdtk.mdgl{color:var(--txt)}.mdtk.mdgl em{position:relative;top:-46px}
 .mdtk.s6 em{transform:translateX(calc(-50% + 1px))}
 .mdrg{display:grid;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);margin-bottom:4px}
 .mdrr{display:grid;grid-template-columns:64px minmax(0,1fr) 78px;align-items:center;gap:10px;font-size:12.5px}.mdrr span{white-space:nowrap}
@@ -1322,7 +1322,7 @@ function cmpHero(A,B,cs){const top=(c,pk)=>RUNES[c[0]][pk].slice(0,3).map(r=>r.n
 /* 2단계 디자인: 육각 점수줄·범위 자·슬롯 띠 */
 const hxDots=(a,b,n)=>{const r=4.2,dx=9.6,w=Math.ceil(dx*(n-1)+r*2+2);let o='';for(let i=0;i<n;i++)o+=`<polygon points="${hxPts(r+1+i*dx,6,r)}" class="${i<a?'a':i<a+b?'b':''}"/>`;return `<svg class="hxd" viewBox="0 0 ${w} 12" width="${w}" height="12" aria-hidden="true">${o}</svg>`};
 const mdTrack=(cur,aft,T)=>{const mx=Math.max(MD_S6,aft,T||0)*1.04,P=v=>Math.min(100,v/mx*100).toFixed(2)+'%',mk=(v,l,c)=>`<span class="mdtk ${c}" style="left:${P(v)}"><i></i><em>${l}</em></span>`;
- return `<div class="mdtr" role="img" aria-label="마도 저항 ${mkn(cur)}${aft>cur?', 계획 후 '+mkn(aft):''}, 6번 칸 최대 ${mkn(MD_S6)}"><div class="mdtb"><s class="n" style="width:${P(cur)}"></s>${aft>cur?`<s class="f" style="left:${P(cur)};width:calc(${P(aft)} - ${P(cur)})"></s>`:''}</div>${mk(MD_S6,'6번 칸 최대 '+mkn(MD_S6),'s6')}${T?mk(T,'목표 '+mkn(T),'tg'):''}</div>`};
+ return `<div class="mdtr" role="img" aria-label="마도 저항 ${mkn(cur)}${aft>cur?', 계획 후 '+mkn(aft):''}, 6번 칸 최대 ${mkn(MD_S6)}"><div class="mdtb"><s class="n" style="width:${P(cur)}"></s>${aft>cur?`<s class="f" style="left:${P(cur)};width:calc(${P(aft)} - ${P(cur)})"></s>`:''}</div>${mk(MD_S6,'6번 칸 최대 '+mkn(MD_S6),'s6')}${T?mk(T,'목표 '+mkn(T),'mdgl'):''}</div>`};
 const paSlots=f5=>{const C=PA_CORE.map(n=>PA_COL[paOf(n)[1]][1]),F5=f5.map(n=>PA_COL[paOf(n)[1]][1]);let o='',x=11;
  C.forEach(c=>{o+=`<polygon points="${hxPts(x,13,9)}" style="--pc:${c}" class="c"/>`;x+=17});x+=4;
  F5.forEach((c,i)=>{o+=`<polygon points="${hxPts(x,13,11.5)}" style="--pc:${c}" class="f${i?' alt':''}"/>`;x+=21});
@@ -2656,15 +2656,15 @@ const mdRate=(c,g)=>g>0?(c/g).toLocaleString('ko-KR',{maximumFractionDigits:c/g<
 function mdEnter(){mdPaint();if(mkk()&&!MK.bad)mkCraft()}
 function mdCalcHtml(inp,sel){return `<div class="mdband"><b>마도 저항 계산기</b><span>지금 거래소 가격으로 가장 싸게 올리는 순서</span></div><div class="panel hl" id="mdq"><div class="ph"><h2>얼마나, 무엇부터 살까</h2><span class="tiny">거래소 최저가 기준</span></div>
  <p class="hint">① 내 장비를 넣고 ② 목표 마도 저항을 넣으면, ③ 잔영·서리·해연·혹한 네 종류 중 가장 싼 조합과 사는 순서를 찾습니다. 입력은 이 브라우저에만 저장됩니다.</p>
- <section class="mdfs" aria-labelledby="mdh1"><h3 class="mdlgd" id="mdh1"><span class="mdn" aria-hidden="true">1</span>내 장비</h3>
+ <section class="mdfs" aria-labelledby="mdh1"><h3 class="mdlgd" id="mdh1"><span class="mdsn" aria-hidden="true">1</span>내 장비</h3>
  <div class="field mdgn"><label for="mdc">직업</label>${sel('mdc',MD_CLS,S.md.c)}</div><p class="mdkind" id="mdkind">${mdKindTxt()}</p>
  <div class="mdg mt10">${inp}</div>
  <div class="field mt10 mdgn"><label for="mdtot">프로필 마도 저항 합계 (선택)</label><input id="mdtot" inputmode="numeric" value="${S.md.tot||''}" placeholder="룬까지 합친 값" aria-describedby="mdtoth"></div><p class="tiny" id="mdtoth">게임 프로필의 합계를 넣으면 장비 칸을 뺀 나머지를 룬·기타 몫으로 보고 목표에 함께 셉니다.</p>
  <p class="tiny">부위마다 지금 장비의 마도 저항을 넣습니다(룬 몫 제외). 처음이면 비워 둡니다.</p>${xMore('md-in','<p class="tiny">더 높게 감정해 둔 장비가 있으면 그 값을 넣습니다. 반지는 두 칸을 각각 넣습니다.</p>')}
  <details class="mddt" ${S.md.inv.length?'open':''}><summary>가진 미감정 장비${S.md.inv.length?` (${S.md.inv.length})`:''}</summary><p class="tiny">던전에서 얻은 장비처럼 이미 가진 것을 넣으면 0데카(거래 불가) 또는 팔면 받는 금액(거래 가능, 그 부위 최저가의 85%)으로 계산해, 언제 감정할지와 팔지를 함께 알려 줍니다. '내 장비'는 내 직업 무기·내 재질 방어구라 마지막 1개로 쓸 수 있는 것입니다.</p><div id="mdinv">${mdInvHtml()}</div></details>
 </section>
- <section class="mdfs" aria-labelledby="mdh2"><h3 class="mdlgd" id="mdh2"><span class="mdn" aria-hidden="true">2</span>목표</h3><div id="mdgoal">${mdGoalHtml()}</div></section>
- <section class="mdfs" aria-labelledby="mdh3"><h3 class="mdlgd" id="mdh3"><span class="mdn" aria-hidden="true">3</span>결과</h3><p id="mdlive" class="sr-only" aria-live="polite"></p><div id="mdres"></div></section></div>`}
+ <section class="mdfs" aria-labelledby="mdh2"><h3 class="mdlgd" id="mdh2"><span class="mdsn" aria-hidden="true">2</span>목표</h3><div id="mdgoal">${mdGoalHtml()}</div></section>
+ <section class="mdfs" aria-labelledby="mdh3"><h3 class="mdlgd" id="mdh3"><span class="mdsn" aria-hidden="true">3</span>결과</h3><p id="mdlive" class="sr-only" aria-live="polite"></p><div id="mdres"></div></section></div>`}
 function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt=MGT.includes(S.mg3t)?S.mg3t:'무기',mgM=L=>L.map(([n,q])=>`${esc(n)} ${q}`).join(' · '),sel=(id,L,v)=>`<select id="${id}">${L.map(x=>`<option ${x===v?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
  const inp=mdSlots().flatMap(([k,,c])=>Array.from({length:c},(_,i)=>{const l=k+(c>1?' '+(i+1):'');return `<div class="field"><label>${l}</label><input inputmode="numeric" data-mv="${k}" data-mx="${i}" value="${S.md.v[k][i]||''}" placeholder="0" aria-label="${l} 지금까지 얻은 가장 높은 마도 저항"></div>`})).join('');
  return `${mdCalcHtml(inp,sel)}<div class="mdband"><b>마도 저항 장비 4종</b><span>잔영 · 서리 · 해연 · 혹한</span></div><div class="panel hl"><div class="ph"><h2>종류별 감정 단계</h2><span class="tiny">감정할 때마다 붙는 마도 저항</span></div>
