@@ -6,7 +6,19 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:57:59 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 4건</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-5bd052bb61241e1f</guid>
+<pubDate>Tue, 22 Dec 2026 09:57:59 GMT</pubDate>
+<category>events</category>
+<description>추가: [겨울 축제] 의상 제작 원데이 클래스 이벤트 안내 (2026.12.24(목) 오전 6시 ~ 2027.1.7(목) 오전 5시 59분까지)
+추가: [겨울 축제] 눈꽃 온타임 이벤트 안내 (2026.12.24(목) 오전 6시 ~ 2026.12.27(일) 오후 11시 59분까지)
+추가: 포근한 붉은 양털 모으기 이벤트 안내 (2026.12.28(월) 오전 6시 ~ 2027.1.14(목) 오전 5시 59분까지)
+추가: 언덕 위의 불빛 이벤트 안내 (2026.12.28(월) 오전 6시 ~ 2027.1.14(목) 오전 5시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>시즌 3 적용 일정·주간 숙제·시즌 3 마도 저항 장비(서리·혹한) 제작 재료·마도 저항 초과 피해·불길한 소환의 결계 시간·신규 육성 스토리 필수 재료·숙련 연계 각인 룬 보너스·소울스트림 생산·주간 구매 · 12/21 공식 글 수정 반영: 기존 레이드·필드 보스 전리품은 시즌 2 기준 유지, 검은 구멍·결계 시즌 3 전리품은 정찰 보너스 조건</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json</link>

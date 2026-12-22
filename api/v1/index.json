@@ -38,10 +38,10 @@
       "auto": true,
       "verified_at": "2026-12-22",
       "state": "ok",
-      "revision": 18,
+      "revision": 19,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 30
+        "events": 34
       }
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
       "auto": false,
       "verified_at": "2026-11-08",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
       "tables": {
@@ -131,7 +131,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
       "auto": false,
       "verified_at": "2026-12-22",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 4,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
       "tables": {
@@ -171,7 +171,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/weekly.json",
       "auto": false,
       "verified_at": "2026-12-22",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 5,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {

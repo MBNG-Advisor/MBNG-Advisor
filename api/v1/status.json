@@ -46,8 +46,20 @@
     },
     "leveling-materials": {
       "verified_at": "2026-11-08",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3609839",
+          "kind": "post",
+          "title": "12/23(수) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+          "date": "2026-12-22",
+          "detected_at": "2026-12-22T09:57:44Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
+        }
+      ]
     },
     "link-bonus": {
       "verified_at": "2026-10-27",
@@ -76,8 +88,23 @@
     },
     "season3-schedule": {
       "verified_at": "2026-12-22",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3609839",
+          "kind": "post",
+          "title": "12/23(수) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+          "date": "2026-12-22",
+          "detected_at": "2026-12-22T09:57:44Z",
+          "matched": [
+            "시즌3",
+            "시즌 3",
+            "나이트메어 드릴",
+            "룬다 어비스"
+          ]
+        }
+      ]
     },
     "soulstream": {
       "verified_at": "2026-11-10",
@@ -91,8 +118,20 @@
     },
     "weekly": {
       "verified_at": "2026-12-22",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3609839",
+          "kind": "post",
+          "title": "12/23(수) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+          "date": "2026-12-22",
+          "detected_at": "2026-12-22T09:57:44Z",
+          "matched": [
+            "클리어 전리품"
+          ]
+        }
+      ]
     }
   }
 }

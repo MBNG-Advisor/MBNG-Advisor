@@ -80,7 +80,8 @@
         "3607019": "(수정) 카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
         "3607031": "12/17(목) 운영정책 위반 계정 조사 안내",
         "3607117": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
-        "3609746": "12/23(수) 정기점검 안내 (06:00 ~ 11:30)"
+        "3609746": "12/23(수) 정기점검 안내 (06:00 ~ 11:30)",
+        "3609856": "12/23(수) 신규 스페셜 패키지 안내"
       }
     },
     "News/Update": {
@@ -99,7 +100,8 @@
         "3582627": "(수정) 11/19(목) 업데이트 노트",
         "3586879": "11/26(목) 업데이트 노트",
         "3592472": "12/3(목) 업데이트 노트",
-        "3605161": "(추가) 12/17(목) 업데이트 노트"
+        "3605161": "(추가) 12/17(목) 업데이트 노트",
+        "3609839": "12/23(수) 업데이트 노트"
       }
     }
   },
@@ -3395,6 +3397,35 @@
         "weekly"
       ],
       "matched": {}
+    },
+    {
+      "key": "update-3609839",
+      "kind": "post",
+      "board": "News/Update",
+      "post_id": "3609839",
+      "title": "12/23(수) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+      "date": "2026-12-22",
+      "detected_at": "2026-12-22T09:57:44Z",
+      "datasets": [
+        "leveling-materials",
+        "season3-schedule",
+        "weekly"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "시즌 3",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "weekly": [
+          "클리어 전리품"
+        ]
+      }
     }
   ],
   "posts": {
@@ -3580,11 +3611,25 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3609746",
       "checked": "2026-12-22"
     },
+    "News/Notice/3609856": {
+      "hash": "3184a018301c90f89ae5bc32eb0503b732bd504957b32447f28ec9addcc18848",
+      "date": "2026-12-22",
+      "title": "12/23(수) 신규 스페셜 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3609856",
+      "checked": "2026-12-22"
+    },
     "News/Update/3605161": {
       "hash": "ca7cb7558b018126aa2a28b953aa8d73025f8f01dbcea50a601494f1e00785a2",
       "date": "2026-12-16",
       "title": "(추가) 12/17(목) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
+      "checked": "2026-12-22"
+    },
+    "News/Update/3609839": {
+      "hash": "34ab772d26e9f930e748ae73843f63a0271ea00cf43d4474f79fca092728f2c3",
+      "date": "2026-12-22",
+      "title": "12/23(수) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
       "checked": "2026-12-22"
     }
   }

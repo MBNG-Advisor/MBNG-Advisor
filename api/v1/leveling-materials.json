@@ -12,8 +12,20 @@
   "description": "100레벨까지 스토리를 진행할 때 퀘스트가 요구하는 재료와 수량, 직접 만들어야 하는 요리의 재료",
   "verified_at": "2026-11-08",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "update-3609839",
+        "kind": "post",
+        "title": "12/23(수) 업데이트 노트",
+        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+        "date": "2026-12-22",
+        "detected_at": "2026-12-22T09:57:44Z",
+        "matched": [
+          "메인 퀘스트"
+        ]
+      }
+    ]
   },
   "params": {
     "list_received": "2026-11-02"
