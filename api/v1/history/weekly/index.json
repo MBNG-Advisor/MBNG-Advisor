@@ -11,6 +11,13 @@
   "title": "주간 숙제",
   "versions": [
     {
+      "revision": 6,
+      "date": "2026-12-24",
+      "hash": "6bd5233ffe322c88",
+      "summary": "값 변경",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/6.json"
+    },
+    {
       "revision": 5,
       "date": "2026-12-22",
       "hash": "37141754846d0fc0",

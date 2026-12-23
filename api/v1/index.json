@@ -173,7 +173,7 @@
       "auto": false,
       "verified_at": "2026-12-22",
       "state": "check_needed",
-      "revision": 5,
+      "revision": 6,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {
         "items": 13

@@ -68,9 +68,6 @@ tr.cur,tr.cur:hover{background:var(--accent-w);box-shadow:inset 3px 0 0 var(--ac
 .toast{position:fixed;right:20px;bottom:20px;border:1px solid var(--line2);border-radius:3px;background:var(--bg3);color:var(--txt);padding:11px 16px 11px 34px;z-index:60;font-size:13px;box-shadow:0 18px 44px -14px rgba(0,0,0,.75)}
 .toast::before{content:"";position:absolute;left:15px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--accent)}.toast[hidden]{display:none}
 .footer{font-size:11.5px;color:var(--subtle);margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-.ccard{background:var(--bg1);border:1px solid var(--line);border-radius:3px;padding:14px 15px 14px 18px;cursor:pointer;display:grid;gap:9px;min-width:0;box-shadow:inset 3px 0 0 var(--fc);transition:border-color .15s,background-color .15s,transform .15s,box-shadow .15s}
-.ccard:hover{border-color:var(--line2);background:var(--bg2);transform:translateY(-1px)}.ccard.on{border-color:var(--accent-l);box-shadow:inset 3px 0 0 var(--fc),0 0 0 3px var(--accent-w)}
 .cdet{position:sticky;top:20px}.big{font-size:clamp(22px,3vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.3}.ch{font-size:12px;color:var(--muted);margin:22px 0 10px;font-weight:600}
 .sk{font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:3px;display:inline-block;white-space:nowrap}
 .sk-r{background:rgba(242,147,140,.14);color:#f6aaa4}.sk-g{background:rgba(111,227,160,.13);color:#8ce8b4}.sk-y{background:rgba(230,197,107,.14);color:#ecd28a}.sk-p{background:rgba(239,159,198,.14);color:#f3b4d3}.sk-s{background:rgba(159,179,200,.14);color:#b7c6d6}.sk-b{background:rgba(143,186,245,.14);color:#a9c9f8}.sk-v{background:rgba(173,159,242,.15);color:#c2b7f6}.sk-o{background:rgba(243,172,112,.14);color:#f6be8d}.sk-x{background:rgba(255,255,255,.07);color:var(--muted)}
@@ -93,13 +90,12 @@ tr.cur,tr.cur:hover{background:var(--accent-w);box-shadow:inset 3px 0 0 var(--ac
 .tg-d{color:#f6aaa4;border-color:rgba(242,147,140,.4);background:rgba(242,147,140,.1)}.tg-l{color:#ecd28a;border-color:rgba(230,197,107,.4);background:rgba(230,197,107,.1)}.tg-a{color:#c2b7f6;border-color:rgba(173,159,242,.4);background:rgba(173,159,242,.1)}
 .sp{color:var(--orange)}
 .st{font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:3px;border:1px solid;color:var(--sc);background:rgba(255,255,255,.04);background:color-mix(in srgb,var(--sc) 12%,transparent);border-color:color-mix(in srgb,var(--sc) 45%,transparent);white-space:nowrap;display:inline-block}.st.sub{border-style:dashed;font-weight:500}.st.none{--sc:var(--subtle)}
-.sgh{display:flex;align-items:center;gap:8px;margin:24px 0 10px;font-weight:600}.sgh:first-child{margin-top:0}
 .lt th,.lt td{padding:8px 9px;font-size:12px}.lt td.hc{background:var(--accent-w);color:var(--accent);font-weight:700}
 .vdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--vc);margin-right:5px;vertical-align:1px}
 .ph>h2{flex:none;max-width:100%}.ph>span.tiny{flex:1 1 0;min-width:38%;text-align:right}
 .bx{display:grid;grid-template-columns:minmax(0,max-content) auto minmax(0,max-content);justify-content:start;align-items:center;gap:6px}
-.chead{display:grid;gap:7px}.chead .ct{display:flex;justify-content:space-between;align-items:baseline;gap:8px;min-width:0}.chead .ct b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chead .ct .tiny{flex:none}.cst{display:flex;gap:6px}.ccard{container-type:inline-size}.ccard .mini{display:grid;justify-items:start}
-.ccrafts{display:grid;grid-template-columns:repeat(2,max-content);gap:4px}@container (min-width:280px){.ccrafts{grid-template-columns:repeat(4,max-content)}}.bx .arr{color:var(--subtle);font-size:12px}.mt6{margin-top:6px}
+
+.bx .arr{color:var(--subtle);font-size:12px}.mt6{margin-top:6px}
 .blim{font-size:12px;color:var(--muted);white-space:nowrap;text-align:right}.bget{text-align:right;white-space:nowrap}.bget b{display:block;font-size:13px;font-weight:600}.bget .tiny{display:block}
 .blim .tiny{display:block}
 .srv{display:inline-block;font-size:10.5px;font-weight:600;padding:1px 6px;border-radius:2px;background:rgba(173,159,242,.14);color:#c9bdf7;margin-right:5px}
@@ -423,11 +419,8 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 @media(min-width:1200px){.cx.cbw{grid-template-columns:minmax(0,1fr) 400px}.cbpk{grid-area:2/1}.cbm{grid-area:2/2;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin}.cbup{display:none}}
 @media(max-width:1199px){.cbpk{margin-top:16px;scroll-margin-top:12px}}
 @media(max-width:760px){.cbpk{scroll-margin-top:62px}.cbbar{top:57px;margin:-16px -16px 0;padding:12px 16px}}
-/* 1단계 디자인: 벌집·육각 문장·대칭 비교·육각 게이지 */
-.hxem{flex:none;overflow:visible}.hxem .o{fill:color-mix(in srgb,var(--c) 12%,transparent);stroke:var(--c);stroke-width:1.6;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 45%,transparent))}
-.hxem .i{fill:none;stroke:var(--c);stroke-width:.8;opacity:.45;stroke-dasharray:2 3}.hxem text{fill:var(--txt);font-size:15px;font-weight:750;text-anchor:middle;dominant-baseline:middle;font-variant-numeric:tabular-nums}
-.hclg{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 2px 12px;font-size:11.5px;color:var(--muted)}.hclg span{display:inline-flex;align-items:center;gap:5px}
-#cxlist{scroll-margin-top:84px}#clist .cxhc{margin:0 auto}.hcl .hcs{font-size:10.5px;font-weight:600;color:var(--c);opacity:.9;white-space:nowrap}.hcl b{font-size:12.5px}
+/* 1단계 디자인: 룬 직업별 사용률 */
+#cxlist{scroll-margin-top:84px}
 .rvl{display:grid;gap:4px}.rvr{display:grid;grid-template-columns:26px minmax(64px,auto) minmax(0,1fr) 46px;align-items:center;gap:10px;width:100%;padding:5px 8px 5px 4px;border:0;border-radius:3px;background:none;color:var(--txt);text-align:left;font-size:12.5px;cursor:pointer}
 .rvr:hover{background:var(--bg2)}.rvr b{color:var(--fc);font-weight:650;white-space:nowrap}.rvr em{font-style:normal;text-align:right;font-weight:650;color:var(--gold);font-variant-numeric:tabular-nums}
 .rvr i{height:8px;background:rgba(255,255,255,.05);clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}.rvr s{display:block;height:100%;background:linear-gradient(90deg,color-mix(in srgb,var(--fc) 30%,transparent),var(--fc));clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
@@ -594,7 +587,10 @@ body[data-g=홈]{--gc:#8fdcf2}body[data-g=도구]{--gc:#c3b2f7}body[data-g=생�
 .gbs>div{display:grid;grid-template-columns:20px minmax(84px,auto) minmax(0,1fr) 104px;gap:10px;align-items:center;min-height:42px;border-bottom:1px solid var(--line)}.gbs>div.nb{border-top:1px solid var(--line3)}.gbs u{font-size:16px;font-weight:750;text-decoration:none;color:var(--gc)}.gbs b{font-size:13.5px;width:104px}.gbs b small{margin-left:6px;font-size:11px;font-weight:500;color:var(--gold)}.gbs em{font-style:normal;font-size:12.5px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}.gb,.gb0{display:block;height:9px;background:var(--bg3);clip-path:polygon(3px 0,100% 0,calc(100% - 3px) 100%,0 100%)}.gb0{visibility:hidden}.gb{background:linear-gradient(90deg,color-mix(in srgb,var(--gc) 70%,var(--bg1)) var(--a),color-mix(in srgb,var(--gc) 35%,var(--bg1)) var(--a) var(--b),var(--bg3) var(--b))}.gb.op{background:linear-gradient(90deg,color-mix(in srgb,var(--gc) 70%,var(--bg1)) var(--a),var(--bg3) 100%)}.gbs>.gbx{min-height:24px;border:0;padding:0 114px 0 144px;display:flex;justify-content:space-between}.gbx s{text-decoration:none;font-size:11px;color:var(--subtle)}
 .pll{padding:16px 40px 0 0}.pll .ply{right:-40px}.stpn,.tiny,.hint,.sech>span{word-break:keep-all}.stsec .tiny .linkbtn{color:var(--gc)}.pll:has(.plm){padding-top:54px}.pll .plb{height:150px}.fg3{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:10px;margin-top:14px}.fg3 b{display:block;font-size:26px;line-height:1.2;letter-spacing:-.03em}.fg3 small{font-size:13px;color:var(--muted)}.fg3 span{font-size:12px;color:var(--muted)}.rvx{margin:8px 0 0;font-size:13.5px;line-height:1.65;color:var(--muted)}.rvx b{color:var(--txt)}
 /* 직업 정보 */
-.cltp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-bottom:8px}.cltp input{flex:1 1 260px;height:44px;font-size:15px}.cl2{margin-top:12px}.cdh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.cdh em{font-style:normal;font-size:12.5px;font-weight:600}.panel .cdh h2{margin:0;font-size:26px;letter-spacing:-.03em;line-height:1.3}.cdh span{font-size:13px;color:var(--muted)}.cdh span b{color:var(--txt)}.cdh>div:last-child{display:flex;gap:6px;padding-right:12px}.cdts{margin:14px 0 18px;gap:20px;border-bottom:1px solid var(--line2)}.cdts .tabbtn{height:42px;font-size:14.5px}.cdn{margin:8px 0}.panel .sech .linkbtn,.kvs .linkbtn{color:var(--gc)}.cll{display:flex;flex-wrap:wrap;gap:2px 16px}.cll .linkbtn{min-height:28px}
+.cltp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-bottom:8px}.cltp input{flex:1 1 260px;height:44px;font-size:15px}.cl2{margin-top:12px}.tbv{grid-template-columns:minmax(0,1fr)}.clt{min-width:880px}.clt th,.clt td{padding:8px 5px;font-size:12.5px}.clt td:first-child{white-space:nowrap}#cdet{scroll-margin-top:76px}.tabbtn[style]::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;background:var(--fc);clip-path:polygon(2px 0,100% 0,calc(100% - 2px) 100%,0 100%)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:0 18px;border-top:1px solid var(--line3)}.ccard{display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:5px 4px;align-items:baseline;min-width:0;padding:11px 4px 11px 12px;border:0;border-bottom:1px solid var(--line);background:linear-gradient(var(--fc),var(--fc)) 0 14px/3px 15px no-repeat;color:var(--txt);text-align:left}.ccard b{font-size:14px;letter-spacing:-.03em;white-space:nowrap}.ccard em{font-style:normal;font-size:11.5px;letter-spacing:-.04em;color:var(--muted);white-space:nowrap}.ccard small{grid-column:1/-1;width:0;min-width:100%;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ccard:hover b{color:var(--fc)}.ccard[aria-pressed=true]{background:linear-gradient(90deg,color-mix(in srgb,var(--fc) 26%,transparent),transparent);box-shadow:inset 3px 0 var(--fc)}.cgs{grid-column:1/-1;display:flex;width:0;min-width:calc(100% - 4px);margin-right:4px}.cgs .sk{flex:1 1 0;min-width:0;margin-right:-4px;padding:0;height:21px;line-height:21px;border:0;border-radius:0;text-align:center;font-size:11.5px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.stg{display:grid;grid-template-columns:52px repeat(var(--n),minmax(0,1fr));border-top:1px solid var(--line3)}.stg>div{padding:8px 0;border-bottom:1px solid var(--line2);min-width:0}.stg .h{padding:7px 10px;font-size:13.5px;font-weight:700}.stg .m{padding:16px 0;font-size:16px;font-weight:700}.stg small{margin-right:5px;font-size:11.5px;font-weight:500;color:var(--muted)}.stg .m small{display:block}.stg>div>span{display:block;padding:10px;color:var(--subtle)}.stg button{display:block;width:100%;min-height:40px;padding:0 6px 0 11px;border:0;background:linear-gradient(var(--fc),var(--fc)) 0 50%/3px 14px no-repeat;color:var(--txt);text-align:left;font-size:13.5px;font-weight:600;white-space:nowrap}.stg button:hover{color:var(--fc)}.stg button[aria-pressed=true]{background:linear-gradient(90deg,color-mix(in srgb,var(--fc) 28%,transparent),transparent);box-shadow:inset 3px 0 var(--fc)}
+@media(max-width:620px){.stg{grid-template-columns:34px repeat(var(--n),minmax(0,1fr))}.stg button{font-size:12.5px;letter-spacing:-.04em;padding-left:8px}.stg .h{padding-left:8px}.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}}.cdh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.cdh em{font-style:normal;font-size:12.5px;font-weight:600}.panel .cdh h2{margin:0;font-size:26px;letter-spacing:-.03em;line-height:1.3}.cdh span{font-size:13px;color:var(--muted)}.cdh span b{color:var(--txt)}.cdh>div:last-child{display:flex;gap:6px;padding-right:12px}.cdts{margin:14px 0 18px;gap:20px;border-bottom:1px solid var(--line2)}.cdts .tabbtn{height:42px;font-size:14.5px}.cdn{margin:8px 0}.panel .sech .linkbtn,.kvs .linkbtn{color:var(--gc)}.cll{display:flex;flex-wrap:wrap;gap:2px 16px}.cll .linkbtn{min-height:28px}
 .rgr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px;margin-top:14px}.rgr h3{margin:0;font-size:14px}.rgr h3 small{margin-left:7px;font-size:12px;font-weight:500;color:var(--muted)}.rgr .rl{gap:0}.rgr .rl li{grid-template-columns:22px minmax(0,1fr) auto;gap:3px 9px;padding:7px 0 8px;font-size:13.5px;border-bottom:1px solid var(--line)}.rgr .bar{grid-column:2/-1;grid-row:2}.rgr .rl b{grid-column:3;grid-row:1}.rgr .rl li.cut{border-bottom:1.5px solid var(--gc)}.rgr .bar{height:5px;border-radius:0;clip-path:polygon(3px 0,100% 0,calc(100% - 3px) 100%,0 100%)}.rgr .bar i{border-radius:0;background:color-mix(in srgb,var(--gc) 70%,var(--bg1))}.rgr .rl b{font-size:12.5px;color:var(--txt)}
 /* 룬 역검색 */
 .rvtb{margin-bottom:12px}.rvtb .tabbtn{font-size:15px;height:40px}.rvw{display:grid;grid-template-columns:minmax(0,1fr) 44px 190px 26px 40px;gap:12px;align-items:center;width:100%;min-height:44px;padding:0 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--txt);text-align:left}.rvw>span:first-child{display:flex;align-items:center;gap:7px;min-width:0}.rvw b{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rvw small{font-size:12px;color:var(--muted)}.rvw em{font-style:normal;font-size:15px;font-weight:750;text-align:right;font-variant-numeric:tabular-nums}.rvw em.p{font-size:12.5px;font-weight:500;color:var(--muted)}button.rvw:hover{background:rgba(255,255,255,.04)}.rvw[aria-pressed=true]{background:linear-gradient(90deg,color-mix(in srgb,var(--gc) 26%,transparent),transparent 60%);box-shadow:inset 3px 0 var(--gc)}.mx .rvw:focus-visible{outline-offset:-2px}.rvs{display:block;width:100%;height:14px;background:repeating-linear-gradient(90deg,var(--bg2) 0 4.095%,transparent 4.095% 4.762%)}.rvhd{min-height:30px;border-color:var(--line3)}.rvhd *{font-size:12px!important;font-weight:500!important;color:var(--muted)}.rvfm{display:flex}.rvfm i{font-style:normal;font-size:11.5px!important;color:inherit}.rvlo{margin-left:-14px}
@@ -691,21 +687,21 @@ const BLD=[
 ['검술사','일도양단+평정+일섬','기본·오토','456','강타>이동>보조','rrr',[1588982,1593178,1582293],'','금지된 계약(궁극기 30레벨 고정)이 있으면 개조 145·146.'],
 ['검술사','일도양단+평정+맹렬','수동','456','강타>이동>보조','rtr',[1582293],'개조: 일섬 조합과 바뀌는 룬이 같은 5번 스킬의 룬뿐이라 같은 개조를 적용했습니다.','금지된 계약이 있으면 개조 145·146.'],
 ['대검전사','봉쇄+대지 파괴자+무자비','기본','145','강타>보조>방해','rrr',[1589613,1594151,1593724],'','브레이크 피해가 큰 빌드면 개조 156. 강타 재사용 대기 세공을 먼저 맞추자는 의견도 있습니다.'],
-['대검전사','광전사+탄력+절단','기존 룬 유지','145','강타>보조>방해','rrt',[1584344],'세공: 신규 룬 조합과 개조하는 스킬이 같아 같은 순위를 적용했습니다.',''],
-['기사','끝없는 공세+지진+용기','기본','156','강타=보조>소환=생존','rrt',[1593608],'세공: 1·3번과 궁극기가 모두 강타·보조입니다. 12/23에 궁극기 피해가 156% 올라, 궁극기에 있는 소환을 3번의 생존과 같은 순위로 뒀습니다. 1번 돌격은 바뀌기 전 찌르기의 태그(강타·보조)로 가정했습니다.','시즌 레벨 110 뒤에는 개조 145라는 예상이 있습니다.'],
+['대검전사','광전사+탄력+절단','★10 룬 없이','145','강타>보조>방해','rrt',[1584344],'세공: ★10 룬 조합과 개조하는 스킬이 같아 같은 순위를 적용했습니다.',''],
+['기사','끝없는 공세+지진+용기','기본','156','강타=보조>소환=생존','rrt',[1593608],'세공: 1·3번과 궁극기가 모두 강타·보조입니다. 궁극기 피해 비중이 커서, 궁극기에 있는 소환을 3번의 생존과 같은 순위로 뒀습니다. 1번 돌격은 바뀌기 전 찌르기의 태그(강타·보조)로 가정했습니다.','시즌 레벨 110 뒤에는 개조 145라는 예상이 있습니다.'],
 ['힐러','가호+물결+광륜','기본','345','보조>연타>소환=강타','rrt',[1588860],'세공: 보조는 개조하는 3·4·5번과 궁극기에 모두 있고, 연타는 4번만 빼고 있습니다. 소환은 5번, 강타는 4번에만 있습니다.','광륜 대신 영광을 넣은 가호+영광+광륜은 개조 245.'],
-['힐러','가호+영광+물결','신규 룬','235','보조>연타>소환=강타=방해','rrt',[1588860],'세공: 보조·연타는 3·5번과 궁극기에 모두 있고, 소환은 5번에만 있습니다. 2번 래디언트 오브는 바뀌기 전 팬텀 페인의 태그(강타·방해)로 가정했습니다.','시즌 레벨 110 뒤에 이 조합으로 옮긴다는 예상이 있습니다.'],
+['힐러','가호+영광+물결','★10 룬','235','보조>연타>소환=강타=방해','rrt',[1588860],'세공: 보조·연타는 3·5번과 궁극기에 모두 있고, 소환은 5번에만 있습니다. 2번 래디언트 오브는 바뀌기 전 팬텀 페인의 태그(강타·방해)로 가정했습니다.','시즌 레벨 110 뒤에 이 조합으로 옮긴다는 예상이 있습니다.'],
 ['사제','집행+심판+빛나는 손길','파티 지원','235','강타>보조>방해=생존','rrr',[1592196],'','2번 스킬에 힘을 주면 방해 대신 생존(강타·생존·보조).'],
 ['사제','집행+심판+성전','딜·오토','345/135','강타>보조>방해=생존','rrr',[1592196],'',''],
 ['수도사','인과+염원+등불','기본','123','보조>연타>이동','rtt',[1593700,1583162],'개조: 인과(1번)가 피해의 절반 가까이라는 글이 있고, 2·3번은 신성력을 소모해 시즌 스킬 해방의 피해 증가도 받습니다. 세공: 보조는 1·2·3번, 연타는 1·3번에 있고 이동은 비중이 큰 1번에 있습니다.','염원 대신 뇌정을 쓰는 비율이 49%로 염원(50%)과 비슷합니다.'],
 ['암흑술사','텅 빈 제단+구속+광기','고정된 보스','235','방해=소환>보조=연타','rrr',[1593465,1583961],'','2번 스킬 재사용 대기가 길어 보스가 움직이면 손해입니다. 개조 245 의견도 있습니다.'],
-['암흑술사','절제+구속+광기','움직이는 보스','135','방해=소환>보조=연타','rrt',[1593465,1590078],'세공: 1번 스킬이 연타·보조·방해, 3번이 강타·방해·소환이라 신규 룬 조합과 같은 순위를 적용했습니다.',''],
+['암흑술사','절제+구속+광기','움직이는 보스','135','방해=소환>보조=연타','rrt',[1593465,1590078],'세공: 1번 스킬이 연타·보조·방해, 3번이 강타·방해·소환이라 ★10 룬 조합과 같은 순위를 적용했습니다.',''],
 ['마법사','우레+종말+빙창','기본','123','원소=방해>강타>연타','rtr',[1585663,1593438,1587205],'개조: 룬이 바꾸는 스킬이 1·2·3번이고, 1.02억 기록 글도 3·2·1번을 반복합니다. 종말(2번)이 피해의 절반을 넘는다는 글이 있습니다.','산사태+종말+빙창으로 바꾸고 개조 234를 쓰자는 의견이 있습니다.'],
 ['마법사','우레+종말+서리가시','사냥터','123','원소>방해=연타','ttt',[],'룬: 서리가시 사용률이 40%로 빙창(56%) 다음입니다. 개조: 바꾸는 스킬이 1·2·3번입니다. 세공: 원소는 세 스킬에 모두 있고, 방해는 1번, 연타는 3번에 있습니다.',''],
 ['화염술사','폭격+청염+불타는 별','단일·광역 겸용','135','원소=강타>방해','rrr',[1590740,1593948,1580917],'','시즌 레벨 110 뒤 개조가 바뀔 수 있다는 의견이 있습니다.'],
 ['화염술사','폭격+잿더미+불타는 별','단일','135/156','원소=연타=강타','rrr',[1580917],'','개조 156은 궁극기로 버닝 재진입 구간을 넘길 때 씁니다.'],
 ['빙결술사','빙하+설원+얼어붙은 바람','기본','245/456','원소=소환>생존>강타','rrr',[1590875,1590039,1583020],'','금지된 계약이 있으면 개조 245 쪽이 낫습니다.'],
-['빙결술사','빙하+북풍+설원','혼자 하는 레이드','456','원소=소환>생존>강타','rrt',[1590875,1590039],'세공: 신규 룬 조합과 4·5번 스킬이 같아 같은 순위를 적용했습니다.',''],
+['빙결술사','빙하+북풍+설원','혼자 하는 레이드','456','원소=소환>생존>강타','rrt',[1590875,1590039],'세공: ★10 룬 조합과 4·5번 스킬이 같아 같은 순위를 적용했습니다.',''],
 ['전격술사','무한한 힘+섬광+폭풍우','기본','345','원소>강타>보조','rrr',[1587380],'','개조 235 의견도 있습니다.'],
 ['궁수','잔상+매+닻','기본·편의','136','연타>강타>방해=이동>보조','rrr',[1584860,1593359,1592564],'','개조 135 의견도 여럿 있습니다.'],
 ['궁수','몰아침+잔상+매','브레이크 집중','136','연타>강타>방해=이동>보조','rrr',[1584860,1593359,1592564],'','개조 135 의견도 여럿 있습니다.'],
@@ -713,13 +709,13 @@ const BLD=[
 ['석궁사수','고압+꿰뚫음+산탄','고압 사용','134','강타>원소>연타>이동','rtt',[1592550,1591554],'개조: 134는 고압+연쇄+산탄 글의 값입니다. 연쇄 사용률은 3%, 꿰뚫음은 96%라 꿰뚫음 조합에 옮겨 적용했습니다. 세공: 1번 썬더 샷은 바뀌기 전 버스터 샷의 태그(강타·이동)로 가정했습니다. 강타는 1·4·5번과 궁극기, 원소는 4·5번, 연타는 3·4번과 궁극기에 있습니다. 주력인 4·5번에 모두 있는 원소를 연타보다 앞에 뒀습니다.','태그 2줄이면 강타를 연타로 바꾸는 편이 낫다는 의견이 있습니다.'],
 ['장궁병','비연+유도+돌개','보스','356','강타=방해>연타','rrr',[1590949,1584339],'','금지된 계약이 있으면 개조 345.'],
 ['장궁병','초음파+호응+돌개','잡몹','236','방해>강타=연타','rtt',[1590949],'개조: 넓게 때리는 2·3번 룬과 궁극기를 골랐습니다. 세공: 방해는 2·3·4번에 모두 있고, 강타는 3·4번, 연타는 2번에 있습니다.',''],
-['악사','조율+순환+절정','브레이크 집중','345','강타=보조>방해=연타','rtr',[1592594,1593270,1593115],'개조: 순환(3번), 크레센도(4번), 절정(5번)이 브레이크 때 몰아 쓰는 스킬입니다. 12/23에 오른 소나타·매혹은 이 조합에 들어가지 않습니다.','지속 피해로 가면 세공은 방해·연타·보조, 룬은 절정 대신 종장이나 매혹.'],
+['악사','조율+순환+절정','브레이크 집중','345','강타=보조>방해=연타','rtr',[1592594,1593270,1593115],'개조: 순환(3번), 크레센도(4번), 절정(5번)이 브레이크 때 몰아 쓰는 스킬입니다.','지속 피해로 가면 세공은 방해·연타·보조, 룬은 절정 대신 종장이나 매혹.'],
 ['음유시인','무아+합주+환희','기본','234','방해>보조>강타=연타','rrt',[1594379,1591484],'세공: 방해는 2·3·4번에 모두 있습니다. 보조는 3·4번, 강타는 2번과 전설의 무곡, 연타는 3번에 있습니다.','무아 대신 즉흥을 쓰기도 합니다. 개조 245·246 의견도 있습니다.'],
 ['댄서','전환+발걸음+환호','기본·오토','135','이동>연타=강타','rrt',[1594492,1585510],'세공: 이동은 1·3·5번에 모두 있고, 연타는 1·5번, 강타는 3·5번에 있습니다.',''],
 ['댄서','전환+가벼운 몸놀림+환호','어비스 기록','256','강타=연타>이동>방해=보조','rrt',[1580882,1585510],'세공: 2번 프론트 플립은 바뀌기 전 윈드밀의 태그(연타·방해)로 가정했습니다. 개조하는 스킬 중 강타는 5번과 궁극기, 연타는 2·5번에 있어 같은 순위입니다. 이동은 5번, 방해는 2번, 보조는 궁극기에 있습니다.','개조 256은 글쓴이가 계산으로 낸 값입니다. 레이드에는 맞지 않는다는 의견이 있습니다.'],
 ['도적','찰나+폭발+덫','기본','234','방해>강타>이동','rrr',[1589403,1591353],'','함선(허수아비)만 치면 이동 대신 연타가 조금 높습니다.'],
 ['듀얼블레이드','천침+교차+강습','기본','125/245','연타>이동>강타','rrr',[1591027,1594503],'','개조 245는 시즌 레벨 110 뒤에 씁니다.'],
-['듀얼블레이드','천침+교차+강화','기존 룬 유지','145','연타>보조>이동','rrr',[1591027,1594503],'',''],
+['듀얼블레이드','천침+교차+강화','★10 룬 없이','145','연타>보조>이동','rrr',[1591027,1594503],'',''],
 ['격투가','투혼+승천+열혈','기본','456','강타>이동>보조','rrr',[1586891],'','금지된 계약이 있으면 개조 245·345.']];
 
 /* ===== 데이터: 직업 주·부 스탯 (나무위키 각 직업 문서 상단 정보 상자 'main'·'sub', 2026-10-27 확인 · 문서 수정 2026-08-20~10-25) =====
@@ -727,7 +723,6 @@ const BLD=[
 const STAT_SRC='나무위키 직업 문서 정보 상자',STAT_DATE='2026-10-27';
 const STAT={전사:'힘',대검전사:'힘',검술사:'힘',기사:'힘',궁수:'솜씨',석궁사수:'솜씨',장궁병:'솜씨',마법사:'지력',화염술사:'지력',빙결술사:'지력',전격술사:'지력',힐러:'지력',사제:'지력',수도사:'지력',암흑술사:'지력',음유시인:'솜씨',댄서:'솜씨',악사:'솜씨',도적:'솜씨',격투가:'솜씨',듀얼블레이드:'솜씨'};
 const SUB={전사:'없음',대검전사:'의지',검술사:'행운',기사:'의지',궁수:'없음',석궁사수:'행운',장궁병:'의지',마법사:'없음',화염술사:'행운',빙결술사:'의지',전격술사:'행운',힐러:'없음',사제:'의지',수도사:'의지',암흑술사:'행운',음유시인:'없음',댄서:'행운',악사:'의지',도적:'없음',격투가:'의지',듀얼블레이드:'행운'};
-const STC={힘:'#f2938c',솜씨:'#6fe3c1',지력:'#8fbaf5',의지:'#ad9ff2',행운:'#e6c56b'};
 /* ===== 데이터: 보조 능력치 우선순위 (2026-11-16 정리) =====
    인챈트 보너스·룬 부가 옵션(각인 재설정)·인챈트 증폭에 함께 쓰는 직업별 1~3순위. 모두 커뮤니티 자료이며 넥슨 공식 자료는 없음
    순서: 자료에 적힌 순서를 씀 — n: 나무위키 직업 문서 '각인 재설정'(룬 능력치 우선순위 표 또는 '1순위·최우선' 문장, 날짜 = 최근 수정) · c: 컨닝페이퍼 11.10 정리·제보
@@ -748,7 +743,7 @@ const STP=[['전사','스킬 위력',[['치명타','9,000~'],['추가타','7,000
 ['마법사','빠른 스킬',[['치명타','8,000'],['빠른 스킬','5,000'],['스킬 위력','4,000']],'n','나무위키: 치명타 1순위, 빠른 스킬 2순위(시즌 스킬 5,000) · 3순위와 수치는 세팅 제보','빠른 스킬 3,000 필수 제보 · 나무위키: 추가타는 장비보다 룬(쇄빙 등)으로 올리는 게 효율적','08-20'],
 ['빙결술사','스킬 위력',[['치명타','9,000~'],['추가타','7,000~'],['브레이크','5,000']],'r','컨닝페이퍼 정리의 목표 수치(순서 없음) — 시즌 스킬 딜 지분이 낮아 스킬 위력을 빼는 추세','나무위키(10-07)는 스킬 위력 5,000 1순위, 추가타 2,000~4,000 · 스킬이 추가타로 맞으면 검은서리·동결 스택이 2배(컨닝페이퍼)','10-07'],
 ['화염술사','스킬 위력',[['치명타','8,000'],['스킬 위력','5,000'],['강타 강화','5,000']],'n','나무위키: 치명타 1순위, 스킬 위력 2순위(5,000), 강타 강화는 그다음 · 수치는 컨닝페이퍼','해방 세팅이면 강타 대신 연타 강화(컨닝페이퍼) · 컨닝페이퍼 정리는 추가타 4,500+도 챙기지만 나무위키·반론은 추가타 투자 안 함','11-01'],
-['전격술사','강타 강화',[['치명타','최우선'],['강타 강화','5,000'],['추가타','1,000~2,000']],'n','나무위키: 치명타 최우선, 추가타 1,000~2,000 · 강타 강화 5,000은 컨닝페이퍼 제보(프록 확률 상승)','나무위키: 강타 비율이 높아야 패시브 보정에 유리, 빠른 스킬 1,000~2,000은 취향 · 10/15부터 전하 충전의 추가타 확률 10% → 15%(공식 노트)','11-08'],
+['전격술사','강타 강화',[['치명타','최우선'],['강타 강화','5,000'],['추가타','1,000~2,000']],'n','나무위키: 치명타 최우선, 추가타 1,000~2,000 · 강타 강화 5,000은 컨닝페이퍼 제보(프록 확률 상승)','나무위키: 강타 비율이 높아야 패시브 보정에 유리, 빠른 스킬 1,000~2,000은 취향 · 전하 충전의 추가타 확률 15%(공식 노트)','11-08'],
 ['궁수','연타 강화',[['추가타','8,000~8,500'],['브레이크','5,000'],['치명타','7,000']],'c','컨닝페이퍼 정리: 추가타 → 브레이크 → 치명타 순으로 맞추기 · 나무위키도 치명타 3순위','빠른 스킬 4,000~5,000도 목표(컨닝페이퍼·나무위키) · 다른 제보: 기갱 위주면 연타 강화를 버리고 브레이크 5,000+','11-01'],
 ['석궁사수','스킬 위력',[['치명타','9,000~'],['추가타','7,000~'],['스킬 위력','5,000']],'r','컨닝페이퍼 정리의 목표 수치(순서 없음) · 나무위키 문단은 비어 있음','시즌 2 석궁사수 공략 2건(07-15·08-02): 치명타 8,000+ 다음 연타 강화','11-01'],
 ['장궁병','강타 강화',[['강타 강화','5,000 이상'],['치명타','나머지'],['스킬 위력','뜨면 챙김']],'n','나무위키: 강타 강화 5,000 이상이 1순위, 남은 스탯은 치명타, 스킬 위력은 옵션에 뜨면 챙기는 정도','나무위키: 강타 강화는 패시브 2개 덕분에 시즌과 무관하게도 효율이 좋음 · 추가타·연타 강화는 비추천, 궁극기는 800 정도(850을 넘으면 과투자)','10-01'],
@@ -757,7 +752,7 @@ const STP=[['전사','스킬 위력',[['치명타','9,000~'],['추가타','7,000
 ['댄서','연타 강화',[['치명타','최우선'],['연타 강화','5,000 이상'],['강타 강화','세팅 후']],'n','나무위키: 치명타 가장 우선, 연타 강화 효율 높음(연타 비율 99%+), 강타 강화는 세팅되면 연타만큼','아카라이브 댄서 세팅 가이드(09-17): 연타 강화 5,000+ 필수 · 나무위키: 추가타는 우선도가 낮음','09-21'],
 ['도적','연타 강화',[['연타 강화','5,000'],['치명타','8,000~10,000'],['추가타','치명타 뒤']],'n','나무위키 룬 능력치 우선순위 표','나무위키: 4순위 강타 강화·브레이크, 고점 파티일수록 브레이크','09-19'],
 ['듀얼블레이드','연타 강화',[['연타 강화','5,000'],['치명타','10,000'],['추가타','7,000']],'n','나무위키 룬 능력치 우선순위 표 · 수치는 세팅 제보','나무위키: 4순위 빠른 스킬','10-23'],
-['격투가','강타 강화',[['강타 강화','5,000'],['치명타','8,000~10,000'],['추가타','6,500']],'n','나무위키 룬 능력치 우선순위 표 · 추가타 수치는 컨닝페이퍼 측정 최고 조합','강타 강화는 거의 모든 스킬에 터지고 10/15부터 데들리 임팩트 치명타 피해와도 연동(나무위키·공식 노트) · 컨닝페이퍼 측정 최고: 치명타 7,500 · 추가타 6,500 · 강타 강화 5,000 · 빠른 스킬 3,500','11-14']];
+['격투가','강타 강화',[['강타 강화','5,000'],['치명타','8,000~10,000'],['추가타','6,500']],'n','나무위키 룬 능력치 우선순위 표 · 추가타 수치는 컨닝페이퍼 측정 최고 조합','강타 강화는 거의 모든 스킬에 터지고 데들리 임팩트 치명타 피해와도 연동(나무위키·공식 노트) · 컨닝페이퍼 측정 최고: 치명타 7,500 · 추가타 6,500 · 강타 강화 5,000 · 빠른 스킬 3,500','11-14']];
 const stpOf=n=>STP.find(r=>r[0]===n),stpNamu=n=>'https://namu.wiki/w/'+encodeURIComponent(n==='대검전사'||n==='암흑술사'?n:n+'(마비노기 모바일)');
 
 /* ===== 데이터: 룬 사용 순위 (황산갈매기 자료실 대시보드 주간 채용률, 2026-12-17부터 tools/rune-stats.mjs가 자동 갱신) =====
@@ -1399,8 +1394,8 @@ const WEEKLY=[
 ['abyss','전투','어비스 클리어 전리품',[['',3]],'클리어 전리품 주 3회. 입장은 제한 없음',[['Info/Guide/3164452','어비스 가이드']]],
 ['abyssw','전투','어비스 주간 전리품 수령',[['',1]],'주간 초기화 후 수령. 전주에 못 한 레이드·결계·검은 구멍 정산 포함',[['Info/Guide/3164452','어비스 가이드'],['Info/Guide/2839865','레이드 가이드']]],
 ['raid','전투','레이드 클리어 전리품',[['카브락',1],['화이트 서큐버스',1,'','2026-12-21T06:00:00+09:00'],['에이렐',1],['적월의 스카스',1],['크라테야',1,'2026-12-21T06:00:00+09:00','']],'보스별 주 1회, 난이도와 관계없이 공유. 시즌 3 기준 전리품은 크라테야만, 스카스·카브락·에이렐은 시즌 2 기준',[['Info/Guide/2839865','레이드 가이드'],['News/Update/3605161','12/17 업데이트 노트'],['News/Notice/3599459','시즌3 콘텐츠 변경 안내'],['News/Notice/3605121','12/17 정기점검 공지']]],
-['fboss','전투','필드 보스 토벌 전리품',[['',1]],'주 1회(1회 획득 후 다른 필드 보스도 미지급). 거인의 무덤 아에라칸(12/21~)은 \'혹한의 감시자\'를 먼저 처치해야 입장. 시즌 3 기준 전리품은 아에라칸만, 기존 6종은 시즌 2 기준',[['Info/Guide/2751102','필드 보스 가이드'],['News/Update/3480721','6/25 업데이트 노트'],['News/Update/3605161','12/17 업데이트 노트'],['News/Notice/3605121','12/17 정기점검 공지']]],
-['vanguard','전투','뱅가드 브리치 주간 전리품',[['',1]],'주간 전리품 주 1회(2026-11-09 06시부터, 그 전에는 주 3회)',[['Info/Guide/3344477','뱅가드 브리치 가이드'],['News/Update/3575034','11/5 업데이트 노트']]],
+['fboss','전투','필드 보스 토벌 전리품',[['',1]],'주 1회(1회 획득 후 다른 필드 보스도 미지급). 거인의 무덤 아에라칸은 \'혹한의 감시자\'를 먼저 처치해야 입장. 시즌 3 기준 전리품은 아에라칸만, 나머지 6종은 시즌 2 기준',[['Info/Guide/2751102','필드 보스 가이드'],['News/Update/3480721','6/25 업데이트 노트'],['News/Update/3605161','12/17 업데이트 노트'],['News/Notice/3605121','12/17 정기점검 공지']]],
+['vanguard','전투','뱅가드 브리치 주간 전리품',[['',1]],'주간 전리품 주 1회',[['Info/Guide/3344477','뱅가드 브리치 가이드'],['News/Update/3575034','11/5 업데이트 노트']]],
 ['guild','미션','길드 미션',[['',6]],'매주 6개',[['Info/Guide/2751033','길드 가이드']]],
 ['coop','미션','협동 미션 주간 선물',[['',1]],'주간 선물 주 1회',[['Info/Guide/3481541','협동 미션 가이드']]],
 ['wmission','미션','주간 미션 진행 보상',[['',4]],'4단계 진행 보상',[['News/Update/3480721','6/25 업데이트 노트']]],
@@ -1425,7 +1420,7 @@ const CHARM=[['face','얼굴 장식 선택','외모 바꾸기에서 얼굴 장�
 /* ===== 상태 ===== */
 let S={page:'class',sel:'석궁사수',fam:'all',q:'',view:'card',fav:[],all:false,rp:'all',rpa:0,rq:'',rsel:'',ca:'석궁사수',cb:'궁수',ls:8,lall:false,lh:0,lk:{},pq:'',pf:'all',pl:0,gq:'',gs:'all',wk:{},wedit:false,soul:{},charm:[],bq:'',bm:'all',br:'all',bp:'all',bc:1,bt:'x',bcur:'all',tf:'all',ptf:'all',mt:'board',mr:'pct_change_24h_desc',mc:'all',mq:'',mpf:'all',mb:'buy',mw:[],mrg:30,mgt:'잔영',mgp:'all',mgm:'use',mgs:0,mgr:0,mgx:0,rcf:'all',hb:0,vf:'all',vgg:'all',vgb:false,vgs:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||localStorage.getItem(OLD_KEY)||'{}'))}catch(e){}
-if(S.viewv!==2){S.view='hex';S.viewv=2}
+if(!['card','stat','table'].includes(S.view))S.view='card';delete S.viewv;
 if(!Array.isArray(S.fav))S.fav=[];S.todo=Object.assign({chars:[{id:'c1',name:'내 캐릭터'}],cur:'c1',hide:false,edit:false,k:{d:'',w:'',e:''},c:{d:{},w:{},e:{}},sig:''},S.todo&&typeof S.todo==='object'?S.todo:{});if(!Array.isArray(S.todo.chars)||!S.todo.chars.length)S.todo.chars=[{id:'c1',name:'내 캐릭터'}];if(!S.todo.chars.some(c=>c.id===S.todo.cur))S.todo.cur=S.todo.chars[0].id;if(!S.todo.k||typeof S.todo.k!=='object')S.todo.k={d:'',w:'',e:''};if(!S.todo.c||typeof S.todo.c!=='object')S.todo.c={};for(const p of ['d','w','e'])if(!S.todo.c[p]||typeof S.todo.c[p]!=='object')S.todo.c[p]={};S.todo.edit=false;{const w=S.todo.c.w;for(const k of Object.keys(w))if(k.endsWith(':w5')&&!k.startsWith('S:')){w['S:w5']=1;delete w[k]}}S.page='todo';S.pa=Object.assign({T:480,nb:2,bl:20,dn:3,c:4000,a:4000,pl:30,f:'',sh:45,col:'all'},S.pa&&typeof S.pa==='object'?S.pa:{});if(!['all','g','r','b','n','s','w'].includes(S.pa.col))S.pa.col='all';if(!['8','9','10'].includes(S.pa.st))S.pa.st='8';S.gm=Object.assign({t:'3',p:'',n:20,k:'d3',l:10,c:''},S.gm&&typeof S.gm==='object'?S.gm:{});if(!['3','2a','2b'].includes(S.gm.t))S.gm.t='3';if(!['d3','d2c1'].includes(S.gm.k))S.gm.k='d3';S.gm.n=Math.min(40,Math.max(1,+S.gm.n||20));S.gm.l=Math.min(9999,Math.max(0,+S.gm.l||0));if(!RUNES[S.sel])S.sel='석궁사수';
 S.lk=Object.assign({b1:0,r1:0,b2:0,r2:0,st:8,lv:15},S.lk&&typeof S.lk==='object'?S.lk:{});if(!LK[S.lk.st])S.lk.st=8;if(!LK[0][S.lk.lv-1])S.lk.lv=15;if(!LK[S.ls])S.ls=8;
 if(S.pf!=='all'&&!PFAC.includes(S.pf))S.pf='all';if(!(S.pl>=0&&S.pl<=6))S.pl=0;if(typeof S.pq!=='string')S.pq='';
@@ -1461,12 +1456,11 @@ const rname=r=>`<span class="rname ${r.t==='특'?'sp':''}">${esc(r.n)}</span>`;
 function runeList(cls,pk,limit){const L=RUNES[cls][pk].slice(0,limit);
  return `<ol class="rl">${L.map((r,i)=>`<li class="${i===RC_N[pk]-1?'cut':''}" title="${esc(r.n)} · 사용률 ${r.p}%"><span class="rk ${r.rk<=3?'rk'+r.rk:''}">${r.rk}</span>${rname(r)}<span class="bar"><i style="width:${r.p}%"></i></span><b>${r.p}%</b></li>`).join('')}</ol>`}
 const topR=(n,pk)=>RUNES[n][pk][0];
-const stChip=(s,sub)=>s==='없음'?'<span class="st sub none">없음</span>':`<span class="st${sub?' sub':''}" style="--sc:${STC[s]}">${esc(s)}</span>`;
-const stat=n=>stChip(STAT[n])+(SUB[n]==='없음'?'':stChip(SUB[n],1));
+const statT=n=>STAT[n]+(SUB[n]==='없음'?'':' · '+SUB[n]);
 const combo=n=>STAT[n]+'/'+SUB[n];
 const sameCombo=n=>CLS.filter(c=>c[0]!==n&&combo(c[0])===combo(n)).map(c=>c[0]);
 const sameMain=n=>CLS.filter(c=>c[0]!==n&&STAT[c[0]]===STAT[n]&&SUB[c[0]]!==SUB[n]).map(c=>c[0]);
-const ORD=['힘','솜씨','지력','의지','행운','없음'],COMBOS=[...new Set(CLS.map(c=>combo(c[0])))].sort((a,b)=>{const[a1,a2]=a.split('/'),[b1,b2]=b.split('/');return ORD.indexOf(a1)-ORD.indexOf(b1)||ORD.indexOf(a2)-ORD.indexOf(b2)});
+const ORD=['힘','솜씨','지력','의지','행운','없음'];
 const famTabs=()=>[['all','전체'],...Object.entries(CF).map(([k,v])=>[k,v[0]]),['fav','★ 즐겨찾기']];
 function cText(n){const c=findC(n),R=RUNES[n],t3=pk=>R[pk].slice(0,3).map(r=>r.n).join(', ');
  return [`[${n}] ${CF[c[1]][0]}`,`스탯: 주 ${STAT[n]} / 부 ${SUB[n]}`,...(stpOf(n)?[`보조 능력치: ${stpOf(n)[2].map((x,i)=>`${i+1} ${x[0]}(${x[1]})`).join(' > ')}`]:[]),...bldOf(n).map(b=>`빌드(${b[2]}): ${b[1]} | 개조 ${b[3]} | 세공 ${gemTxt(b[4])} | 개조 ${b[5][1]==='t'?'이론':'연구'}·세공 ${b[5][2]==='t'?'이론':'연구'}`),`무기 룬 TOP3: ${t3('w')}`,`엠블럼 룬 TOP3: ${t3('e')}`,`장신구 룬 TOP3: ${t3('a')}`,`방어구 룬 TOP3: ${t3('r')}`,`(룬 통계 mabimobi.life · ${DATA_DATE})`].join('\n')}
@@ -1474,22 +1468,25 @@ function cText(n){const c=findC(n),R=RUNES[n],t3=pk=>R[pk].slice(0,3).map(r=>r.n
 /* ===== 페이지: 직업 정보 ===== */
 function filtered(){const q=(S.q||'').trim().toLowerCase();return CLS.filter(c=>(S.fam==='all'||(S.fam==='fav'?S.fav.includes(c[0]):c[1]===S.fam))&&(!q||[c[0],CF[c[1]][0],STAT[c[0]],SUB[c[0]],...(stpOf(c[0])?.[2]||[]).map(x=>x[0]),...bldOf(c[0]).flatMap(b=>[b[1],bldAbbr(b[1]),b[2],b[4]]),...PARTS.flatMap(([pk])=>RUNES[c[0]][pk].slice(0,3).map(r=>r.n))].join(' ').toLowerCase().includes(q)))}
 function classList(){const arr=filtered();if(!arr.length)return '<div class="empty">조건에 맞는 직업이 없습니다.</div>';
- if(S.view==='hex')return `<div class="panel hcp">${clComb(arr)}</div>`;
- if(S.view==='table')return `<div class="panel"><div class="tablewrap"><table style="min-width:1100px"><thead><tr><th>직업</th><th>주 스탯</th><th>부 스탯</th><th>개조 (첫 빌드)</th><th>세공 (첫 빌드)</th><th>무기 1위</th><th>엠블럼 1위</th><th>장신구 TOP3</th><th>방어구 TOP3</th></tr></thead><tbody>${arr.map(c=>{const n=c[0],b=bldOf(n)[0];return `<tr class="click ${n===S.sel?'cur':''}" data-cls="${esc(n)}"><td><b style="color:${CF[c[1]][1]}">${S.fav.includes(n)?'★ ':''}${esc(n)}</b></td><td>${stChip(STAT[n])}</td><td>${stChip(SUB[n],1)}</td><td><span class="bdmt">${bdMini(b[3])}${esc(b[3])}</span></td><td><div class="row" style="gap:3px;flex-wrap:nowrap">${gemLine(b[4])}</div></td><td class="tiny">${esc(topR(n,'w').n)} ${topR(n,'w').p}%</td><td class="tiny">${esc(topR(n,'e').n)} ${topR(n,'e').p}%</td><td class="tiny">${RUNES[n].a.slice(0,3).map(r=>esc(r.n)).join(' · ')}</td><td class="tiny">${RUNES[n].r.slice(0,3).map(r=>esc(r.n)).join(' · ')}</td></tr>`}).join('')}</tbody></table></div></div>`;
- if(S.view==='stat')return COMBOS.map(k=>{const g=arr.filter(c=>combo(c[0])===k),[m,s]=k.split('/');return g.length?`<div class="sgh">${stChip(m)}${s==='없음'?'<span class="tiny">부 스탯 없음</span>':stChip(s,1)}<span class="tiny">· ${g.length}개 직업</span></div><div class="cgrid">${g.map(card).join('')}</div>`:''}).join('');
+ if(S.view==='table')return `<div class="panel"><div class="tablewrap"><table class="clt"><thead><tr><th>직업</th><th>주 스탯</th><th>부 스탯</th><th>개조 (첫 빌드)</th><th>세공 (첫 빌드)</th><th>무기 1위</th><th>엠블럼 1위</th><th>장신구 TOP3</th><th>방어구 TOP3</th></tr></thead><tbody>${arr.map(c=>{const n=c[0],b=bldOf(n)[0];return `<tr class="click ${n===S.sel?'cur':''}" data-cls="${esc(n)}"><td><b style="color:${CF[c[1]][1]}">${S.fav.includes(n)?'★ ':''}${esc(n)}</b></td><td>${esc(STAT[n])}</td><td>${esc(SUB[n])}</td><td><span class="bdmt">${bdMini(b[3])}${esc(b[3])}</span></td><td><div class="row" style="gap:3px;flex-wrap:nowrap">${gemLine(b[4])}</div></td><td class="tiny">${esc(topR(n,'w').n)} ${topR(n,'w').p}%</td><td class="tiny">${esc(topR(n,'e').n)} ${topR(n,'e').p}%</td><td class="tiny">${RUNES[n].a.slice(0,3).map(r=>esc(r.n)).join(' · ')}</td><td class="tiny">${RUNES[n].r.slice(0,3).map(r=>esc(r.n)).join(' · ')}</td></tr>`}).join('')}</tbody></table></div></div>`;
+ if(S.view==='stat')return statGrid(arr);
  return `<div class="cgrid">${arr.map(card).join('')}</div>`}
-function card(c){const n=c[0];return `<div class="ccard ${n===S.sel?'on':''}" data-cls="${esc(n)}" style="--fc:${CF[c[1]][1]}" role="button" tabindex="0"><div class="chead"><div class="ct"><b>${S.fav.includes(n)?'<span style="color:var(--gold)">★</span> ':''}${esc(n)}</b><span class="tiny">${esc(CF[c[1]][0])}</span></div><span class="cst">${stat(n)}</span></div><div class="ccrafts">${gemAll(bldOf(n)[0][4]).slice(0,4).map(craft).join('')}</div><div class="mini"><span>무기 ${esc(topR(n,'w').n)}</span><span>엠블럼 ${esc(topR(n,'e').n)}</span></div><div class="tiny">${RUNES[n].a.slice(0,3).map(r=>esc(r.n)).join(' · ')}</div></div>`}
+/* 직업 카드: 이름·주부 스탯, 첫 빌드 세공 순위(앞쪽이 먼저), 무기·엠블럼 1위 룬 */
+function card(c){const n=c[0];return `<button class="ccard" data-cls="${esc(n)}" aria-pressed="${n===S.sel}" style="--fc:${CF[c[1]][1]}"><b>${S.fav.includes(n)?'★ ':''}${esc(n)}</b><em>${statT(n)}</em><span class="cgs">${gemAll(bldOf(n)[0][4]).slice(0,4).map(craft).join('')}</span><small>${esc(topR(n,'w').n)} · ${esc(topR(n,'e').n)}</small></button>`}
+/* 스탯별: 세로 주 스탯 × 가로 부 스탯 */
+function statGrid(arr){const U=L=>[...new Set(L)].sort((a,b)=>ORD.indexOf(a)-ORD.indexOf(b)),M=U(CLS.map(c=>STAT[c[0]])),B=U(CLS.map(c=>SUB[c[0]]));
+ return `<div class="stg" style="--n:${B.length}"><div class="h"></div>${B.map(b=>`<div class="h"><small>부</small>${b}</div>`).join('')}${M.map(m=>`<div class="m"><small>주</small>${m}</div>${B.map(b=>`<div>${arr.filter(c=>STAT[c[0]]===m&&SUB[c[0]]===b).map(c=>`<button data-cls="${esc(c[0])}" aria-pressed="${c[0]===S.sel}" style="--fc:${CF[c[1]][1]}">${S.fav.includes(c[0])?'★ ':''}${esc(c[0])}</button>`).join('')||'<span>–</span>'}</div>`).join('')}`).join('')}</div>`}
 function stpBlock(n){const r=stpOf(n);if(!r)return '';
  return `<div class="sech"><h2>보조 능력치 우선순위</h2><span>인챈트 · 룬 부가 옵션 · 증폭 공통</span></div><div class="gbs"><div class="gbx" aria-hidden="true"><s>0</s><s>5,000</s><s>10,000</s></div>${r[2].map((x,i)=>`<div><u>${i+1}</u><b>${esc(x[0])}${x[0]===r[1]?'<small>시즌</small>':''}</b>${goalBar(x[1])}<em>${esc(x[1])}</em></div>`).join('')}</div>
  <div class="stpn">${r[3]==='r'?'<div class="tiny mdw">자료에 순서가 없어 앱 규칙(치명타 → 추가타 → 남은 목표 스탯)으로 정한 순서입니다.</div>':''}<div class="tiny">치명타 확률은 8,000~10,000에서 상한 · '시즌' 능력치는 5,000에서 시즌 스킬 효과 최대</div>
  ${xRow(xMore('stp-more',`<div class="tiny">순서: ${esc(r[4])}</div><div class="tiny">참고: ${esc(r[5])}</div>
- <div class="tiny">시즌 스킬은 지정된 시즌에만 쓰는 시스템입니다(<a href="${STP_S2}" target="_blank" rel="noopener">공식 6/25 노트</a>). 시즌 3에도 1~4번 칸 시즌 스킬이 남아 있어 이 순서와 '시즌' 능력치 목표는 그대로 둡니다. 새 6번 칸 시즌 스킬은 보조 능력치가 아니라 마도 저항에 비례하며, 21개 직업 모두 마도 저항 ${S6_CAP}에서 최대입니다(게임 확인 ${S6_DATE}). 직업별 효과는 '빌드'의 시즌 스킬에 있습니다. 오래 쓸 투자(인챈트·각인 재설정)는 '시즌' 표시가 없는 능력치부터 하는 편이 안전합니다(앱 판단).</div>
+ <div class="tiny">시즌 스킬은 지정된 시즌에만 쓰는 시스템입니다(<a href="${STP_S2}" target="_blank" rel="noopener">공식 6/25 노트</a>). '시즌' 능력치는 1~4번 칸 시즌 스킬에 쓰입니다. 6번 칸 시즌 스킬은 보조 능력치가 아니라 마도 저항에 비례하며, 21개 직업 모두 마도 저항 ${S6_CAP}에서 최대입니다(게임 확인 ${S6_DATE}). 직업별 효과는 '빌드'의 시즌 스킬에 있습니다. 오래 쓸 투자(인챈트·각인 재설정)는 '시즌' 표시가 없는 능력치부터 하는 편이 안전합니다(앱 판단).</div>
  <div class="tiny">공통: 치명타 확률은 8,000(40%)~10,000(41.7%)에서 상한 · '시즌' 능력치는 5,000에서 시즌 스킬 효과 최대(파티 응원·음식을 더하면 실제 4,800~4,850) · 스킬 특화(예전 장비 개조)할 스킬 번호는 '빌드'의 개조</div>`),
  xSrc('stp-src',`<div class="tiny"><a href="${STP_CS}" target="_blank" rel="noopener">컨닝페이퍼</a>(11.10 갱신) · <a href="${stpNamu(n)}" target="_blank" rel="noopener">나무위키 ${esc(n)} 문서</a>(${r[6]} 수정) · 커뮤니티 자료 · 정리 ${STP_DATE}</div>`,STP_DATE))}</div>`}
 /* 상세 탭 S.cdt: 빌드 · 능력치 · 룬 순위 · 추천 */
 const CDT=[['b','빌드'],['s','능력치'],['r','룬 순위'],['g','칭호·펫·카드']],clsLk=a=>a.length?`<span class="cll">${a.map(x=>`<button class="linkbtn" data-cls="${esc(x)}">${esc(x)}</button>`).join('')}</span>`:'<span class="tiny">없음</span>';
 const cdPart={
- b:n=>`<div class="sech"><h2>시즌 3 빌드</h2><button class="linkbtn" data-nav="gem">세공 계산</button></div><p class="tiny cdn">룬을 누르면 효과 · 세공은 긴 쪽부터 · ${BLD_DATE}</p>${bldList(n)}${s3Cls(n)}`,
+ b:n=>`<div class="sech"><h2>빌드</h2><button class="linkbtn" data-nav="gem">세공 계산</button></div><p class="tiny cdn">룬을 누르면 효과 · 세공은 긴 쪽부터 · ${BLD_DATE}</p>${bldList(n)}${s3Cls(n)}`,
  s:n=>`${stpBlock(n)}<div class="stsec"><div class="sech"><h2>주·부 스탯이 같은 직업</h2><span>${STAT_SRC} · ${STAT_DATE}</span></div><div class="kvs"><div><span>주·부 모두 같음</span>${clsLk(sameCombo(n))}</div><div><span>주 스탯만 같음</span>${clsLk(sameMain(n))}</div></div></div>`,
  r:n=>`<div class="sech"><h2>룬 사용 순위</h2><button class="linkbtn" data-act="all">${S.all?'상위 5개만':'전체 순위 보기'}</button></div><p class="tiny cdn">${RUNE_SRC} · ${DATA_DATE} 주 채용률 · 가로선 = 장착 칸 수</p><div class="rgr">${PARTS.map(([pk,pl])=>`<div><h3>${pl}<small>${RC_N[pk]}칸</small></h3>${runeList(n,pk,S.all?10:5)}</div>`).join('')}</div>
   <p class="tiny mt10">사용률은 해당 직업 유저 중 그 룬을 쓰는 비율입니다. 장신구·방어구는 여러 개를 함께 쓰므로 합이 100%를 넘습니다. <a href="${RC_URL}" target="_blank" rel="noopener">주간 통계</a></p><div class="stsec">${rcDetail(n)}</div>`,
@@ -1499,20 +1496,7 @@ const cdPart={
 function classDetail(n){const c=findC(n),fav=S.fav.includes(n);
  return `<div class="panel hl"><div class="cdh"><div><em style="color:${CF[c[1]][1]}">${CF[c[1]][0]}</em><h2>${esc(n)}</h2><span>주 <b>${STAT[n]}</b> · 부 <b>${SUB[n]}</b></span></div><div><button class="btn sm" data-fav="${esc(n)}" aria-pressed="${fav}">${fav?'★ 즐겨찾기됨':'☆ 즐겨찾기'}</button><button class="btn sm" data-copy="${esc(n)}">세팅 복사</button></div></div>
  <div class="tabs cdts">${CDT.map(([k,l])=>`<button class="tabbtn ${S.cdt===k?'on':''}" data-cdt="${k}" aria-pressed="${S.cdt===k}">${l}</button>`).join('')}</div>${cdPart[S.cdt](n)}</div>`}
-/* ===== 공통: 벌집 배치·육각 문장 (2026-12-21) ===== */
-function hcGeo(W,min){const g=W<520?4:6,C=Math.max(3,Math.floor((W+g)/(min+g)));return{C,w:Math.min(116,Math.floor((W-(C-1)*g)/C)),g}}
-function hcComb(a,tile,G){const{C,w,g}=G,rows=[];let i=0,k=0;while(i<a.length){const n=k%2?C-1:C;rows.push(a.slice(i,i+n));i+=n;k++}
- return `<div class="cxhc" data-geo="${C}|${w}" style="--w:${w}px;--g:${g}px;width:${C*w+(C-1)*g}px">${rows.map((r,j)=>`<div class="cxrow${j%2?' odd':''}">${r.map(tile).join('')}</div>`).join('')}</div>`}
-const HC={},hcRO=new ResizeObserver(es=>es.forEach(e=>{const f=HC[e.target.id];if(f){clearTimeout(f.t);f.t=setTimeout(f,80)}}));
-function hcWatch(id,fn){HC[id]=fn;requestAnimationFrame(()=>{const el=$(id);if(!el)return;fn();hcRO.observe(el)})}
-const hxPts=(cx,cy,r,a=-90)=>[0,1,2,3,4,5].map(i=>{const t=(a+60*i)*Math.PI/180;return(cx+r*Math.cos(t)).toFixed(1)+','+(cy+r*Math.sin(t)).toFixed(1)}).join(' ');
-const hxEm=(txt,c,sz=44)=>`<svg class="hxem" viewBox="0 0 48 48" width="${sz}" height="${sz}" style="--c:${c}" aria-hidden="true"><polygon points="${hxPts(24,24,22)}" class="o"/><polygon points="${hxPts(24,24,16.5)}" class="i"/><text x="24" y="25">${esc(txt)}</text></svg>`;
-/* 직업 벌집 */
 const famShort=f=>CF[f][0].replace(' 계열','');
-function clTile(c){const n=c[0];return `<button class="cxt hcl${n===S.sel?' on':''}" data-cls="${esc(n)}" style="--c:${CF[c[1]][1]}" title="${esc(n)} · ${esc(CF[c[1]][0])}"><span class="cxk">${famShort(c[1])}</span><b>${S.fav.includes(n)?'★ ':''}${esc(n)}</b><span class="hcs">${esc(STAT[n])}${SUB[n]&&SUB[n]!=='없음'?' · '+esc(SUB[n]):''}</span></button>`}
-const clW=()=>{const el=$('clist');return Math.max(240,((el&&el.clientWidth)||Math.min(innerWidth-48,520))-(innerWidth<=760?32:40))};
-function clComb(arr){const W=clW();return `<div class="hclg">${[...new Set(arr.map(c=>c[1]))].map(f=>`<span><i class="cxmh" style="--c:${CF[f][1]}"></i>${famShort(f)}</span>`).join('')}<span class="tiny">· 아래 글씨 = 주 · 부 스탯</span></div>${hcComb(arr,clTile,hcGeo(W,96))}`}
-function clLay(){if(S.page!=='class'||S.view!=='hex'||!$('clist'))return;const el=$('clist'),G=hcGeo(clW(),96),c=el.querySelector('.cxhc');if(c&&c.dataset.geo===G.C+'|'+G.w)return;el.innerHTML=classList()}
 /* 룬 역검색 */
 const RV_C={빛:'#ecd28a',어:'#c2b7f6',용:'#f6aaa4'};
 function cdxFind(n){const b=n.replace(/\+$/,'');return CDX.find(r=>r[4]===n)||CDX.find(r=>r[4].replace(/\+$/,'')===b)||null}
@@ -1538,9 +1522,9 @@ const wkRib=(T,mk)=>`<ol class="rb" aria-label="이번 주">${TD_DAY.map((d,i)=>
 const rbCd=T=>`<div class="rbc"><span>일일 초기화까지<b id="tdcd">${tdLeft(T)}</b></span><span>주간 초기화까지<b id="wcd">${wcd()}</b></span></div>`;
 /* 누른 단추로 초점을 돌리고 가로 스크롤을 지키며 다시 그린다 */
 function rrF(el){const q=['td','wk','d','whide','gmt','lkv','charm','ls','lh','gk','pl','pf','vf','vgg','vt','bv','rp','rcf','cdt','pap','pacol','past','fam','view','lvh'].filter(k=>el.dataset[k]!=null).map(k=>`[data-${k}="${CSS.escape(el.dataset[k])}"]`).join(''),x=[...document.querySelectorAll('.tdm')].map(e=>e.scrollLeft);save();render();document.querySelectorAll('.tdm').forEach((e,i)=>{e.scrollLeft=x[i]||0});if(q)document.querySelector('#page '+q)?.focus({preventScroll:true})}
-function pgClass(){return `<div class="cltp"><input type="search" id="q" placeholder="직업 · 스탯 · 룬 · 세공 검색" aria-label="직업 · 스탯 · 룬 · 세공 검색" value="${esc(S.q)}"><div class="mxs" style="--c:var(--gc)" role="group" aria-label="목록 모양">${[['hex','벌집'],['card','카드'],['stat','스탯별'],['table','표']].map(([k,l])=>`<button data-view="${k}" aria-pressed="${S.view===k}">${l}</button>`).join('')}</div></div>
- <div class="tabs wr">${famTabs().map(([k,l])=>`<button class="tabbtn ${S.fam===k?'on':''}" data-fam="${k}">${esc(l)}</button>`).join('')}</div>
- ${(hcWatch('clist',clLay),'')}<div class="layout2 cl2"><div id="clist">${classList()}</div><div class="cdet" id="cdet">${classDetail(S.sel)}</div></div>`}
+function pgClass(){return `<div class="cltp"><input type="search" id="q" placeholder="직업 · 스탯 · 룬 · 세공 검색" aria-label="직업 · 스탯 · 룬 · 세공 검색" value="${esc(S.q)}"><div class="mxs" style="--c:var(--gc)" role="group" aria-label="목록 모양">${[['card','카드'],['stat','스탯별'],['table','표']].map(([k,l])=>`<button data-view="${k}" aria-pressed="${S.view===k}">${l}</button>`).join('')}</div></div>
+ <div class="tabs wr">${famTabs().map(([k,l])=>`<button class="tabbtn ${S.fam===k?'on':''}" data-fam="${k}"${CF[k]?` style="--fc:${CF[k][1]}"`:''}>${esc(l)}</button>`).join('')}</div>
+ <div class="layout2 cl2${S.view==='table'?' tbv':''}"><div id="clist">${classList()}</div><div class="cdet" id="cdet">${classDetail(S.sel)}</div></div>`}
 
 /* ===== 페이지: 룬 역검색 ===== */
 /* 'all'은 네 부위를 합쳐 룬 이름만으로 찾는다. 같은 이름이 여러 부위에 있을 수 있어 id는 '부위|이름' */
@@ -1563,7 +1547,7 @@ function pgRune(){if(S.rp==='sig')return pgRuneSig();const st=runeStats(S.rp),se
 function pgCmp(){const A=findC(S.ca),B=findC(S.cb),sel=(id,v,l)=>`<label class="cs ${id}"><span>${CF[findC(v)[1]][0]}</span><select id="${id}" aria-label="${l}">${CLS.map(c=>`<option ${c[0]===v?'selected':''}>${esc(c[0])}</option>`).join('')}</select></label>`;
  return `<div class="cpw"><div class="cph">${sel('ca',A[0],'왼쪽 직업')}<button class="btn" data-act="cpsw" aria-label="두 직업 자리 바꾸기">${svg('barter')}</button>${sel('cb',B[0],'오른쪽 직업')}</div>
  ${cmpFacts(A,B)}${cmpBars(A,B)}<p class="tiny mt10">부위마다 두 직업의 TOP3 룬과 사용률입니다(${DATA_DATE} 주). '–'는 그 직업 순위표에 없는 룬입니다. 공통 룬이 많을수록 같은 룬 장비를 두 직업이 함께 쓰기 쉽습니다(무기·엠블럼은 같은 클래스끼리만 성능 개선 가능).</p>
- <div class="stsec"><div class="sech"><h2>시즌 3 빌드</h2><span>${BLD_DATE}</span></div><div class="grid2 cpb">${[A,B].map(c=>`<div><h3><button class="linkbtn" data-cls="${esc(c[0])}" data-go="1">${esc(c[0])}</button></h3>${bldList(c[0])}</div>`).join('')}</div></div></div>`}
+ <div class="stsec"><div class="sech"><h2>빌드</h2><span>${BLD_DATE}</span></div><div class="grid2 cpb">${[A,B].map(c=>`<div><h3><button class="linkbtn" data-cls="${esc(c[0])}" data-go="1">${esc(c[0])}</button></h3>${bldList(c[0])}</div>`).join('')}</div></div></div>`}
 
 /* ===== 공통: 상황별 답 목록 · 규칙 줄 · 선 그래프 ===== */
 /* 상황별 답: G=[[묶음, [[질문, 상황, 결과, 근거, 예시 숫자?]]]]. 고르면 오른쪽(1200px 미만은 아래 창)에 답 */
@@ -1640,7 +1624,7 @@ function pgProc(){if(!PX||S.pq!==pgProc.q){pgProc.q=S.pq;pxAuto()}
  <div class="tabs">${[['all','전체'],...PFAC.map(f=>[f,f])].map(([k,l])=>`<button class="tabbtn ${S.pf===k?'on':''}" data-pf="${k}">${l}</button>`).join('')}</div>
  <div class="mxs" role="group" aria-label="시설 레벨">${[0,1,2,3,4,5,6].map(l=>`<button data-pl="${l}" aria-pressed="${S.pl===l}">${l?'Lv.'+l:'모든 레벨'}</button>`).join('')}</div>
  <div id="plist" data-ar="s">${procList()}</div>`,pxPane())}</div>
- ${xMore('proc-t',`<p class="tiny">재료 이름을 누르면 그 재료의 흐름도나 얻는 곳으로 이어집니다. 수량은 한 번에 나오는 묶음 단위로 올림하고, 같은 중간 재료가 여러 갈래에 쓰이면 갈래마다 따로 셉니다. 같은 결과물의 레시피가 여럿이면 낮은 레벨 레시피로 잇습니다.</p><p class="tiny">가공 시간은 6/25 패치 이후 식재료를 제외한 5개 시설에서 시설 레벨에 따라 일부 단축되며, 레시피별 수치 자료가 없어 표시하지 않습니다.</p>`,'흐름도 계산 방법')}
+ ${xMore('proc-t',`<p class="tiny">재료 이름을 누르면 그 재료의 흐름도나 얻는 곳으로 이어집니다. 수량은 한 번에 나오는 묶음 단위로 올림하고, 같은 중간 재료가 여러 갈래에 쓰이면 갈래마다 따로 셉니다. 같은 결과물의 레시피가 여럿이면 낮은 레벨 레시피로 잇습니다.</p><p class="tiny">가공 시간은 식재료를 제외한 5개 시설에서 시설 레벨에 따라 일부 단축되며, 레시피별 수치 자료가 없어 표시하지 않습니다.</p>`,'흐름도 계산 방법')}
  ${xSrc('proc-src',`<p class="tiny"><a href="${PROC_SRC[0]}" target="_blank" rel="noopener">나무위키 '마비노기 모바일/생활 스킬' 재료 가공</a> (문서 수정 ${PROC_SRC[1]}, 수집 ${PROC_DATE}) · 공식 업데이트 노트 ${PROC_CHK.map(([d,id,w])=>`<a href="https://mabinogimobile.nexon.com/News/Update/${id}" target="_blank" rel="noopener">${d}</a>(${w})`).join(' · ')}와 대조</p>`,PROC_DATE)}`}
 
 /* ===== 페이지: 채집 바로찾기 ===== */
@@ -1758,7 +1742,7 @@ function pgVg(){const A=VG.filter(r=>S.vgg==='all'||r[0]===S.vgg),c=k=>A.filter(
  return `<div class="mx" style="--c:var(--gc)">${mxTwo(`<div class="vgbr" role="group" aria-label="판정으로 거르기">${[...VGO].map(k=>`<button data-vf="${k}" aria-pressed="${S.vf===k}" style="--k:${VGL[k][1]};flex:${c(k)} 1 0"><i><b>${VGL[k][0]}</b><em>${c(k)}</em></i></button>`).join('')}</div>
  <div class="mxf"><div class="mxs" role="group" aria-label="종류">${[['all','전체'],...VGG.map(x=>[x,x])].map(([k,l])=>`<button data-vgg="${k}" aria-pressed="${S.vgg===k}">${l}</button>`).join('')}</div><div class="mxs ck" role="group" aria-label="만드는 것">${[['vgb','붕대 만듦'],['vgs','마법 유탄 만듦']].map(([k,l])=>`<button data-vt="${k}" aria-pressed="${!!S[k]}">${l}</button>`).join('')}</div></div>
  <div id="vlist" data-ar="s">${vgList()}</div>`,vgPane())}</div>
- <div class="dl2 vgd"><div><b>아직 못 정한 것</b>추가타 비약도 치명타·궁극기 비약처럼 만드는 대상입니다. 레시피를 아직 확인하지 못해 '정리' 판정에 추가타 비약 재료가 섞여 있을 수 있습니다.</div><div><b>분류하지 않은 것</b>글란·거인의 무덤 신규 채집물은 쓰임을 확인하기 전이라 아직 분류하지 않았습니다. 원재료의 거래소 판매와 속성 붕대 쓰임도 미확인입니다.</div></div>
+ <div class="dl2 vgd"><div><b>아직 못 정한 것</b>추가타 비약도 치명타·궁극기 비약처럼 만드는 대상입니다. 레시피를 아직 확인하지 못해 '정리' 판정에 추가타 비약 재료가 섞여 있을 수 있습니다.</div><div><b>분류하지 않은 것</b>글란·거인의 무덤 채집물은 쓰임을 확인하기 전이라 아직 분류하지 않았습니다. 원재료의 거래소 판매와 속성 붕대 쓰임도 미확인입니다.</div></div>
  ${xMore('vg-elx',`<p class="tiny">${vgElx()}</p>`,'강화 비약 효과')}${xMore('vg-rule',`<p class="tiny">물약은 탁월한 회복 물약, 비약은 치명타·궁극기·추가타 계열만 만들고 제작대·가공 시설은 모두 최대 레벨이라는 기준입니다. ! = 조건부로 남길 것. 신규 육성에 남길 수량은 신규 육성 퀘스트 재료 기준입니다. 아이콘은 직접 그린 구분용 그림(게임 그림 아님)입니다.</p>`,'판정 기준')}${xSrc('vg-src',`<p class="tiny"><a href="${GATH_SRC[0]}" target="_blank" rel="noopener">나무위키 생활 스킬</a>(${GATH_SRC[1]}판, ${VG_DATE} 대조)·앱 교환·상점 표</p>`,VG_DATE)}`}
 
 /* ===== 페이지: 물물교환 ===== */
@@ -1862,7 +1846,7 @@ function pgPet(){ const used=[...new Set(PET_CLS.flatMap(r=>[r[1],r[2]]))].sort(
  <div><b>승급</b> 에픽을 전설로 올려도 종과 동행 능력치 종류는 그대로입니다. 승급은 실패할 수 있고, 재료로 쓴 펫은 결과와 관계없이 사라집니다.</div>
  <div><b>판매 기간</b> 담비·수달 럭키박스는 2026-12-16 23:59까지입니다. 담비 캐리어에는 수달이, 수달 캐리어에는 담비가 들어 있지 않습니다.</div>
  <div><b>넣지 않은 것</b> 나머지 에픽의 고유 스킬과 펫 스킬 조합 — 전체 공개 자료가 없습니다.</div></div></div>
- <div class="stsec">${xMore('pet-rest','<p class="tiny">공격력이 붙은 펫은 캐릭터 레벨 상한이 85로 오른 뒤 효율이 크게 떨어졌다는 것이 KR 중론이고(nipponhashi 펫 도감), 콤보 강화·빠른 공격은 직업 자료의 우선 능력치에 없습니다.</p>'+rest.map(k=>`<div class="pcr"><span class="hint">${petPlus(k)}</span><span>${petNames(k)}</span></div>`).join(''),`추천에서 뺀 에픽 ${restN}종`,'태생 에픽 18종 중')}</div>
+ <div class="stsec">${xMore('pet-rest','<p class="tiny">공격력이 붙은 펫은 효율이 크게 떨어진다는 것이 KR 중론이고(nipponhashi 펫 도감), 콤보 강화·빠른 공격은 직업 자료의 우선 능력치에 없습니다.</p>'+rest.map(k=>`<div class="pcr"><span class="hint">${petPlus(k)}</span><span>${petNames(k)}</span></div>`).join(''),`추천에서 뺀 에픽 ${restN}종`,'태생 에픽 18종 중')}</div>
  <div id="petsrc">${xSrc('pet-src',`<div class="stack">
  <div class="hint">에픽 구성·판매 기간: ${petA('https://mabinogimobile.nexon.com/News/Notice/3562732','공식 10/15 펫 럭키박스 안내')}(판매 종료일 2026-10-28 수정)</div>
  <div class="hint">동행 능력치 ${PET.length-3}종: ${petA(PET_SRC[0],"나무위키 '마비노기 모바일/아이템' 펫")}(문서 수정 ${PET_SRC[1]}, 수집 2026-10-29), 원문 표와 SHA-256 대조 일치 · 공격력 펫 평가: ${petA('https://mabinogimobile.nipponhashi.com/ko/pets/','nipponhashi 펫·탈것')}</div>
@@ -2146,7 +2130,7 @@ const abSrc=()=>[['공통',[[`게임 버전 기준`,`공식 <a href="https://mab
  [`어비스 구멍 타이머`,`주기 36시간 15분(15분 열림 + 36시간)·주 안에서 일정·점검 뒤 새 시각: 게임 확인(사용자, 2026-11-10) · 점검 시각: 공식 공지사항 자동 반영(정기·임시·미진행, 2026-11-11부터) · 타운맵 표시:<a href="${HOLE_SRC}" target="_blank" rel="noopener">나무위키 '마비노기 모바일/사냥터'</a> · 기준 시각 2026-11-05 19:46: 사용자 입력(2026-11-08 화면, 이전 기준 11/1 14:58은 10/29 채팅 제보와 일치) · 공유 기준: 디스코드 봇 저장소(MBNG-Advisor/MBNG)의 hole.json, 토큰을 넣은 브라우저에서 [변경]으로 저장 · 점검 시작 06:00: 공식 10/22·10/29 정기점검 공지 · 첫 어구 시간대: 모비라이프 OpenAPI 월드 채팅 7~10월 제보 대조 · 채팅 제보 후보 찾기: 같은 API의 월드 채팅 검색(누를 때만, 게임 확인 후 저장) · 확인 ${HOLE_DATE} · 심층 구멍 서버별 개수는 공개 API가 없어 미수록`]]],
  ['정보',[[`룬 사용 순위`,`<a href="${RC_URL}" target="_blank" rel="noopener">황산갈매기 자료실</a> 대시보드의 직업별 주간 채용률 (무기·엠블럼·방어구 상위 10, 장신구 상위 9) · ${DATA_DATE} 주 · 21개 직업 전부 수록 · 새 주 자료가 나오면 하루 안에 자동 갱신`],
  [`룬 경합 · 교체 신호`,`<a href="${RC_URL}" target="_blank" rel="noopener">황산갈매기 자료실 대시보드</a>의 주간 채용률 중 조합별 경합 세 룬(마지막 칸·다음 순위·그다음 순위)의 최근 ${RC_W.length}주 · 기준 ${RC_DATE} · 21개 직업 × 4개 부위 전부 수록 · 판단 기준은 2026년 8~10월 교체 70건, 추격 신호는 2026-07-04~11-02 19주 756건으로 시험 · 세 색은 차트 색 검증 도구로 어두운 배경(#111318)에서 모든 쌍 통과(색각 시뮬레이션 최소 9.4, 일반 시력 최소 20.9, 대비 3:1 이상) · 룬 사용 순위와 함께 자동 갱신`],
- [`시즌 3 빌드(장신구 룬 · 개조 · 세공)`,`에반 갤러리 개인 글(2026-12-17~12-23)에서 확인한 값과 앱에서 추론한 이론 값 · ${BLD_DATE} 정리 · 21개 직업 ${BLD.length}개 빌드 · 이론으로 채운 칸은 빗금과 '이론' 표시로 구분 · 태그는 나무위키 직업 문서`],
+ [`직업 빌드(장신구 룬 · 개조 · 세공)`,`에반 갤러리 개인 글(2026-12-17~12-23)에서 확인한 값과 앱에서 추론한 이론 값 · ${BLD_DATE} 정리 · 21개 직업 ${BLD.length}개 빌드 · 이론으로 채운 칸은 빗금과 '이론' 표시로 구분 · 태그는 나무위키 직업 문서`],
  [`주·부 스탯`,`${STAT_SRC}의 'main'·'sub' 항목 · 확인일 ${STAT_DATE} (문서 수정 2026-08-20~10-25) · 21개 직업 전부 수록 (기본 직업 6종은 부 스탯 없음)`],
  [`필드 보스 칭호`,`칭호 7종 효과: 25~30번은 사용자 게임 캡처·나무위키 타이틀 문서(2026-10-09)·nipponhashi 타이틀 도감 일치, 31번은 사용자 게임 캡처(2026-12-22) · 보스·선행 조건: 공식 필드 보스 가이드(2026-12-21) · 직업별 추천(보조 능력치 기준): 나무위키 각 직업 문서 '각인 재설정'(2026-10-27 수집) 17개 직업, 사제·궁수는 컨닝페이퍼 11.10, 석궁사수는 시즌2 공략 2건, 전사는 시즌2 이전 자료 4건 일치 + 시즌2 패시브(사용자 결정 2026-10-27) · 21개 직업 전부 수록`],
  [`에픽 펫 추천`,`에픽 구성: 공식 10/15 펫 럭키박스 안내 18종 + 승급 펫 1종 · 동행 능력치: <a href="${PET_SRC[0]}" target="_blank" rel="noopener">나무위키 '마비노기 모바일/아이템' 펫</a>(문서 수정 ${PET_SRC[1]}) ${PET.length-3}종, 쉽독·담비·수달은 아카라이브 게임 캡처·옵션 표 · 직업별 추천: 컨닝페이퍼 스탯 목표 + 나무위키 직업·능력치 문서 + 직업별 공략·제보 · 고유 스킬은 전체 자료가 없어 6종만 표시 · 21개 직업 전부 수록, 확인 ${PET_DATE}`],
@@ -2165,7 +2149,7 @@ const abSrc=()=>[['공통',[[`게임 버전 기준`,`공식 <a href="https://mab
  [`물물교환`,`<a href="${BARTER_SRC[0]}" target="_blank" rel="noopener">나무위키 '마비노기 모바일/특별 상점' 상점(물물교환/주간재료)</a> (문서 수정 ${BARTER_SRC[1]}, 수집 ${BARTER_DATE}) · 9개 지역 ${BARTER.length}건 전부 수록, 원문 표와 SHA-256 대조 일치 · <a href="${BARTER_NH}" target="_blank" rel="noopener">nipponhashi 물물교환 DB</a>와 대조해 횟수·공유 범위가 다른 항목은 더 최신인 나무위키 기준 · 넥슨은 교환표를 공식 공개하지 않습니다`],
  [`물물교환 가성비 순위`,`교환 후보: <a href="${BBEST_SRC[0]}" target="_blank" rel="noopener">${BBEST_SRC[1]}</a>(2026-07-11) 7건 + 시세로 찾은 1건 · 교환 내용은 나무위키 표 기준 · 순서는 ${BBEST_DATE} 시세로 정했고 시세를 연결하면 그 자리에서 다시 정렬 · 시세 값은 저장소에 넣지 않음`],
  [`NPC 주간 상점`,`같은 문서의 골드·하트 토큰 주간 구매 표 · 7개 지역 ${SHOP.length}건 전부 수록, 원문 표와 SHA-256 대조 일치 · nipponhashi와 겹치는 1건(크리스텔 성수) 일치 · 여관 하트 토큰 상점은 이 표에 없어 미수록`]]]];
-function pgAbout(){return `<div class="abt"><div><span>게임 기준</span><b>${PATCH[0]}</b><small>확인 ${PATCH[2]}</small></div><div><span>룬 통계</span><b>${DATA_DATE} 주</b><small>새 주 자료가 나오면 자동 갱신</small></div><div><span>시즌 3 빌드</span><b>${BLD_DATE}</b><small>21개 직업 ${BLD.length}개</small></div></div>
+function pgAbout(){return `<div class="abt"><div><span>게임 기준</span><b>${PATCH[2]}</b><small>공식 노트와 대조</small></div><div><span>룬 통계</span><b>${DATA_DATE} 주</b><small>새 주 자료가 나오면 자동 갱신</small></div><div><span>직업 빌드</span><b>${BLD_DATE}</b><small>21개 직업 ${BLD.length}개</small></div></div>
  ${abSrc().map(([g,L])=>`<div class="stsec"><div class="sech"><h2>${g}</h2><span>${L.length}개 자료</span></div><div class="abl">${L.map(([t,b])=>`<details data-mk="ab:${esc(t)}"${MORE.has('ab:'+t)?' open':''}><summary><b>${t}</b><span>${b.replace(/<[^>]+>/g,'')}</span></summary><p>${b}</p></details>`).join('')}</div></div>`).join('')}
  <div class="stsec"><div class="sech"><h2>수록 기준과 갱신</h2></div><div class="dl2"><div><b>수록 기준</b>21개 직업 전부에 대해 데이터가 갖춰진 기능만 넣었습니다. 채집물 위치(지역), 가공 시간, 시설 업그레이드 재료는 현재 기준 완전한 자료가 확보되지 않아 제외했습니다.</div><div><b>룬 데이터 갱신</b>룬 사용 순위와 룬 경합은 자동으로 갱신됩니다.${xMore('ab-rune',`<p class="tiny">공식 글 감시가 하루 한 번 <a href="${RC_URL}" target="_blank" rel="noopener">황산갈매기 자료실</a> 대시보드를 확인해, 새 주 채용률이 올라오면 앱을 바꿔 배포합니다. 기준 주로부터 ${STALE_DAYS}일이 지나도록 바뀌지 않으면 자동 갱신이 멈춘 것이니, 룬 화면 위에 뜨는 알림을 보고 Claude에 "룬 통계 갱신해 줘"라고 요청하세요(<code>node tools/rune-stats.mjs</code>).</p>`)}</div></div></div>
  <div class="stsec"><div class="sech"><h2>개발자용 데이터 API</h2><span>키 없음 · CC BY 4.0</span></div><p class="hint">넥슨 공식 공개 글과 게임 화면 직접 확인만 근거로 한 데이터를 JSON으로 공개합니다.</p><div class="row lkn"><a class="linkbtn" href="api/" target="_blank" rel="noopener">API 문서</a><a class="linkbtn" href="api/v1/status.json" target="_blank" rel="noopener">데이터별 최신 여부</a><a class="linkbtn" href="api/v1/feed.xml" target="_blank" rel="noopener">변경 RSS</a></div>${xMore('ab-api',`<p class="tiny">값마다 출처가 붙고, 공식 글을 감시해 관련 변경이 올라오면 해당 데이터를 '재확인 필요'로 표시합니다. 점검 일정과 진행 중 이벤트는 공식 게시판을 1시간마다 읽어 바로 갱신하고, 값이 바뀔 때마다 판본을 남깁니다. 이 앱의 같은 화면도 같은 원본에서 만들어집니다.</p>`)}</div>`}
@@ -2571,7 +2555,7 @@ const CDX_F=[['p','부위',['무기','방어구','엠블럼','장신구']],['k',
 const cxIdx=CDX.map((r,i)=>({i,r,s:ns([r[4],r[5],r[6],r[0],CDX_K[r[2]],r[3]].join(' '))}));
 /* ===== 데이터: 룬 시너지 규칙 (2026-12-23) =====
    근거: 룬 도감 카드 효과 문구(CDX, 게임 캡처 2026-12-21)를 읽고 정리한 앱의 해석. 피해량 계산이나 게임 시험이 아님. 공개 API에는 넣지 않음
-   이름은 '+'를 뺀 표기, 장신구는 '직업:이름'. '@빛'은 그 계열 룬 전체(개수만 채우는 관계라 짝 목록·벌집 강조에서 뺌)
+   이름은 '+'를 뺀 표기, 장신구는 '직업:이름'. '@빛'은 그 계열 룬 전체(개수만 채우는 관계라 짝 목록·격자 강조에서 뺌)
    SYR [관계, 왼쪽 룬들, 오른쪽 룬들, 이유, 주의] · SYC [직업, 관계, 왼쪽, 오른쪽, 이유] · SYX [왼쪽, 오른쪽, 깎아먹는 이유]
    관계: S 지목(카드가 상대를 직접 말함) A 조건(발동 조건을 채움) M 곱셈(치명타 확률×피해) B 가속(횟수·중첩을 늘림) C 동시(한 계기로 함께 켜짐) */
 const SY_DATE='2026-12-23';
@@ -2789,7 +2773,7 @@ function syPane(r){const key=cxKey(r),c=syC(),own=syCls(r),G=(syIx().get(key)||[
  const grp=g=>`<div class="syg" data-t="${g.t}"><p><i title="${SYT[g.t][1]}">${SYT[g.t][0]}</i>${esc(g.w)}</p>${g.big?`<div class="syb">${g.big} 계열 룬 전체</div>`:`<div class="sycs">${g.p.map(chip).join('')}</div>`}${g.n?`<div class="syn">${esc(g.n)}</div>`:''}</div>`;
  return `<div class="sy"><div class="cxsub">시너지 <span>${n?`짝 ${n}종`:Y.length?'계열 수 조건만':'짝 없음'}${X.length?' · 충돌 있음':''}</span></div>
  ${acc?`<select id="cxc" aria-label="장신구 짝을 볼 직업"><option value="">장신구 짝: 모든 직업</option>${CLS.map(z=>`<option${z[0]===c?' selected':''}>${z[0]}</option>`).join('')}</select>`:''}
- ${m.length?`<button class="btn sm syo" data-cxlt="${esc(key)}" aria-pressed="${S.cxlt===key}" title="벌집에서 룬을 꾹 눌러도 됩니다">${S.cxlt===key?'전체 도감으로':'벌집에서 짝만 보기'}</button>`:''}
+ ${m.length?`<button class="btn sm syo" data-cxlt="${esc(key)}" aria-pressed="${S.cxlt===key}" title="룬을 꾹 눌러도 됩니다">${S.cxlt===key?'전체 도감으로':'짝만 보기'}</button>`:''}
  ${Y.length?Y.slice(0,3).map(grp).join('')+(Y.length>3?`<details class="more"><summary>시너지 ${Y.length-3}묶음 더 보기</summary>${Y.slice(3).map(grp).join('')}</details>`:''):`<p class="hint">${c&&G.length!==(syIx().get(key)||[]).length?'고른 직업에는 맞는 짝이 없습니다.':'효과 문구에 다른 룬과 얽히는 조건이 없습니다. 혼자 작동하는 룬입니다.'}</p>`}
  ${X.map(grp).join('')}<p class="tiny">카드 문구로 따진 이론 조합(${SY_DATE})입니다. 피해량 계산이 아닙니다.</p></div>`}
 /* 시너지 보기(S.cxlt = 꾹 눌러 켠 룬): 짝과 충돌 룬만 모아 부위 → 관계 순으로 다시 정렬. 끄면 필터와 보던 위치를 되돌림 */
@@ -3374,7 +3358,7 @@ function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt
  <div class="tabs mdgt mt10">${MGT.map(k=>`<button class="tabbtn ${mt===k?'on':''}" data-mg3t="${k}">${k}</button>`).join('')}<button class="tabbtn ${S.mgr?'on':''}" data-mgr="1" aria-pressed="${!!S.mgr}">혹한 레시피 사용</button></div>
  <div class="tablewrap"><table class="mg3"><thead><tr><th>${mt==='무기'?'클래스':'부위'}</th><th>서리의 장비</th><th>혹한의 장비${S.mgr?' <span class="pak">레시피</span>':''}</th></tr></thead><tbody>${mg3Rows(mt).map(g=>`<tr><td><b>${g.k.map(k=>`<i>${esc(k)}</i>`).join('')}</b></td><td class="tiny" data-l="서리의 장비">${mgM(g.a)}</td><td class="tiny" data-l="혹한의 장비${S.mgr?' (레시피)':''}">${mgM(S.mgr?mgHalf(g.b):g.b)}</td></tr>`).join('')}</tbody></table></div>
  <p class="tiny">혹한은 레시피가 있으면 마력석과 영혼석이 절반(홀수는 올림)만 들고 나머지는 그대로입니다. 서리는 레시피가 없습니다. <button class="linkbtn" data-act="mdcraft" data-t="서리">서리 장비 제작비</button> · <button class="linkbtn" data-act="mdcraft" data-t="혹한">혹한 장비 제작비</button></p>
- ${xMore('md-get',`<div class="dl2">${MG3S.map(s=>`<div><b>${esc(s[0])}${s[2]?' <span class="pak">신규</span>':''}</b>${esc(s[3])}${s[4]?' · 12/21부터':''}</div>`).join('')}</div>`,'재료를 얻는 곳')}${mdS('s3md','n1217','enh','seal','n625','n702','n716','a714','a921')}</div>
+ ${xMore('md-get',`<div class="dl2">${MG3S.map(s=>`<div><b>${esc(s[0])}</b>${esc(s[3])}</div>`).join('')}</div>`,'재료를 얻는 곳')}${mdS('s3md','n1217','enh','seal','n625','n702','n716','a714','a921')}</div>
  <div class="stsec md2c"><div><div class="sech"><h2>이력은 부위끼리 공유</h2><span>게임 확인 2026-11-04</span></div>
  <ul class="mdul hint"><li>이력은 캐릭터마다 따로 쌓입니다. 부캐는 처음부터 다시 쌓아야 합니다.</li>
  <li>이력은 부위 단위로 함께 씁니다. 무기는 직업과 상관없이 모든 무기가, 방어구는 재질(중갑·경갑·천)과 상관없이 같은 부위끼리 이력을 함께 씁니다. 다른 부위끼리는 공유하지 않습니다.</li>
@@ -3387,8 +3371,8 @@ function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt
  </ul>${xMore('md-perf',`<ul class="mdul hint"><li>기본 성능·이름·외형은 재료 것으로 바뀝니다. 재료의 기본 성능(감정 때 정해짐)이 본 장비보다 낮으면 성능 개선이 되지 않고, 같을 때는 보석 슬롯이 더 많거나 재질이 다르거나 마도 저항이 더 높아야 합니다.</li>
  <li>성능 개선은 할 때마다 정해진 확률로 저주가 걸릴 수 있습니다. 중간 단계 장비를 하나씩 옮기기보다 쓸 만큼 모였을 때 가장 높은 장비로 한 번에 옮기면 저주를 푸는 횟수가 줄어듭니다.</li></ul>`,'자세히 (2개 더)')}${mdS('mado','enh','alch','n619','n1015','a707','a1017')}</div></div>
  <div class="stsec"><div class="sech"><h2>압력을 넘으면 늘어나는 피해</h2><span>공식 예시 5개 · 내 값은 메인 화면 왼쪽 위 프로필</span></div>
- <div class="mdfx">${MD_FX.map(([a,b])=>`<div><b>+${b}%</b><i style="height:${(b/MD_CAP*100).toFixed(1)}%"></i><span>${mkn(a)}</span></div>`).join('')}</div><ul class="mdul hint"><li>압력을 넘은 만큼 최종 피해가 늘어나며 최대 ${MD_CAP}%입니다(8/13에 40%에서 상향). 압력이 없는 콘텐츠에도 이 증가가 적용됩니다.</li><li>시즌 3의 6번 칸 시즌 스킬도 마도 저항에 비례해 강해지며, 21개 직업 모두 ${S6_CAP}에서 최대입니다(게임 확인 ${S6_DATE}). 직업별 효과는 직업 정보에 있습니다.</li></ul>
- <div class="sech mdsc"><h2>신규 콘텐츠의 필요 마도 저항</h2></div><div class="tablewrap"><table><thead><tr><th>콘텐츠</th><th class="num">필요 마도 저항</th><th class="num">마도 압력</th></tr></thead><tbody>${MD_PRESS.map(r=>`<tr><td>${esc(r[0])} <span class="tiny">${esc(r[1])}</span></td><td class="num">${mkn(r[6])}</td><td class="num">${mkn(r[7])}</td></tr>`).join('')}</tbody></table></div>${mdS('mado','n813','n1217')}</div>`}
+ <div class="mdfx">${MD_FX.map(([a,b])=>`<div><b>+${b}%</b><i style="height:${(b/MD_CAP*100).toFixed(1)}%"></i><span>${mkn(a)}</span></div>`).join('')}</div><ul class="mdul hint"><li>압력을 넘은 만큼 최종 피해가 늘어나며 최대 ${MD_CAP}%입니다. 압력이 없는 콘텐츠에도 이 증가가 적용됩니다.</li><li>6번 칸 시즌 스킬도 마도 저항에 비례해 강해지며, 21개 직업 모두 ${S6_CAP}에서 최대입니다(게임 확인 ${S6_DATE}). 직업별 효과는 직업 정보에 있습니다.</li></ul>
+ <div class="sech mdsc"><h2>콘텐츠별 필요 마도 저항</h2></div><div class="tablewrap"><table><thead><tr><th>콘텐츠</th><th class="num">필요 마도 저항</th><th class="num">마도 압력</th></tr></thead><tbody>${MD_PRESS.map(r=>`<tr><td>${mdPn(r[0])} <span class="tiny">${esc(r[1])}</span></td><td class="num">${mkn(r[6])}</td><td class="num">${mkn(r[7])}</td></tr>`).join('')}</tbody></table></div>${mdS('mado','n813','n1217')}</div>`}
 /* 성능 개선 그림: 대상 + 재료 → 결과. 색은 결과가 어느 쪽 값인지(파랑 대상, 금색 재료). 숫자는 S.pfn=[대상 기본·마도·슬롯, 재료 기본·마도·슬롯, 재질 다름] */
 {const o=S.pfn;S.pfn=Array.isArray(o)&&o.length===7?o.map(v=>Math.max(0,Math.min(999999,Math.floor(Number(v))||0))):[1000,420,2,1050,700,2,0]}
 const pfCases=()=>[['상황',[
@@ -3398,7 +3382,7 @@ const pfCases=()=>[['상황',[
  ['다른 직업 무기로 마도 저항을 쌓았을 때','값싼 다른 직업 잔영 무기를 10개 감정해 무기 이력을 올렸습니다.','이력은 그대로 쌓여 있지만 그 무기들은 재료로 쓸 수 없습니다. 내 직업 잔영 무기를 1개 감정하면 쌓인 다음 수치가 붙고, 그 무기를 재료로 성능 개선하면 됩니다.',mdL('usr')+' · '+mdL('a704')+' · '+mdL('a726')],
  ['재료의 보석 슬롯이 더 많을 때','대상은 보석 슬롯 2칸, 재료는 3칸입니다.','결과 장비는 재료처럼 3칸이 됩니다. 공식 안내에서 슬롯이 바뀌는 경우는 재료 쪽 슬롯이 더 많을 때뿐입니다.',mdL('alch'),[1000,420,2,1050,420,3,0]],
  ['강화한 장비를 재료로 넣었을 때','각인 강화를 해 둔 예전 장비를 새 장비의 재료로 넣으려 합니다.','재료의 강화 포인트는 사라지고 결과 장비에는 대상의 강화 포인트만 남습니다. 강화한 장비는 대상 자리에 두세요. 자동 넣기는 이런 장비를 추천하지 않지만, 자세히 개선하기에서 직접 고를 때는 확인이 필요합니다.',mdL('enh')+' · '+mdL('alch')],
- ['개선 뒤 저주가 걸렸을 때','성능 개선 결과 장비가 저주받았습니다.','저주 해제 물약으로 풉니다. 3594~3983 무기 같은 상위 등급 장비는 2개가 듭니다. 각인 강화에 성공해도 저주가 풀리고, 10/15부터는 캠프파이어에 앉아 있으면 일정 시간마다 확률로 장착 장비 1개가 풀립니다. 모두 성능 개선 뒤에는 저주받은 장비를 한 번에 해제할 수 있고, 물약은 펫 원정대 추가 전리품으로도 나옵니다.',mdL('n813')+' · '+mdL('enh')+' · '+mdL('n1015')+' · '+mdL('cm716')+' · '+mdL('d1015')],
+ ['개선 뒤 저주가 걸렸을 때','성능 개선 결과 장비가 저주받았습니다.','저주 해제 물약으로 풉니다. 3594~3983 무기 같은 상위 등급 장비는 2개가 듭니다. 각인 강화에 성공해도 저주가 풀리고, 캠프파이어에 앉아 있으면 일정 시간마다 확률로 장착 장비 1개가 풀립니다. 모두 성능 개선 뒤에는 저주받은 장비를 한 번에 해제할 수 있고, 물약은 펫 원정대 추가 전리품으로도 나옵니다.',mdL('n813')+' · '+mdL('enh')+' · '+mdL('n1015')+' · '+mdL('cm716')+' · '+mdL('d1015')],
  ['다른 재질 방어구가 재료로 추천될 때','내 클래스와 어울리지 않는 재질의 방어구가 추천 재료로 나옵니다.','방어구 추천 규칙이 \'클래스 방어구 우선\'이면 성능이 더 좋을 때 이렇게 추천됩니다. 개선하면 이름과 외형이 그 방어구로 바뀝니다. 내 재질만 원하면 \'클래스 방어구만 추천\'으로 바꾸세요.',mdL('alch')+' · '+mdL('cm716')],
  ['엠블럼을 마스터 엠블럼으로 바꿀 때','각인·인챈트를 해 둔 엠블럼이 있고, 같은 클래스의 마스터 엠블럼을 얻었습니다.','기존 엠블럼을 대상으로, 마스터 엠블럼을 재료로 개선하면 각인과 인챈트 등 마법 효과를 유지한 채 마스터 엠블럼이 됩니다.',mdL('alch')],
  ['무엇을 재료로 썼는지 다시 보고 싶을 때','여러 부위를 한꺼번에 개선한 뒤 어떤 장비가 재료로 들어갔는지 확인하고 싶습니다.','채팅 [시스템] 탭에 승급·합성·성능 개선에 쓴 아이템이 기록됩니다. 에픽 이상만 남고, 다시 접속하면 기록이 지워집니다.',mdL('n917')]]]];
@@ -3425,7 +3409,7 @@ function pgPerf(){const p=S.pfn,I=(i,l)=>`<input inputmode="numeric" data-pn="${
  <div class="stsec"><div class="sech"><h2>재료 고르는 방법</h2></div><div class="dl2"><div><b>간단히 개선하기</b>장착한 장비를 개선할 재료가 있으면 연금술 [성능 개선]이나 장비 카드에서 이 화면이 먼저 뜹니다. 추천 재료를 넣은 결과를 미리 보여 주고, 원하지 않는 부위는 선택을 해제할 수 있습니다. 표시되는 예상 전투력은 실제와 다를 수 있습니다.</div>
  <div><b>자세히 개선하기</b>재료를 직접 고르는 화면입니다. 간단히 개선하기에서 [자세히 개선하기]를 누르거나, 간단히 개선할 대상이 없을 때 열립니다.</div>
  <div><b>자동 추천에서 빠지는 장비</b>재료 자동 넣기는 각인 강화된 장비, 엘리트 희귀도 이상 장비, 인챈트된 장비를 재료로 추천하지 않습니다.</div>
- <div><b>추천 순서(10/15부터)</b>대상보다 기본 능력치가 같거나 높은 재료 중 마도 저항이 가장 높은 장비를 먼저, 그다음 기본 능력치가 가장 높은 장비를 추천합니다.</div>
+ <div><b>추천 순서</b>대상보다 기본 능력치가 같거나 높은 재료 중 마도 저항이 가장 높은 장비를 먼저, 그다음 기본 능력치가 가장 높은 장비를 추천합니다.</div>
  <div><b>방어구 추천 규칙</b>[메뉴 → 환경 설정 → 게임 → 연금술]에서 고릅니다. '클래스 방어구 우선'은 클래스와 어울리지 않는 재질이라도 성능이 더 좋으면 추천하고, '클래스 방어구만 추천'은 내 클래스에 맞는 재질만 추천합니다.</div></div>${mdS('alch','n917','n1015','cm716')}</div>`}
 
 /*@data:rune-engraving-rate*/const RUNE_RATE=[['고급',[4,5],100],['레어',[6,7],60],['엘리트',[8],40],['에픽',[9],25],['전설',[10],25],['신화',[10],25]],RUNE_EMB=100;/*@end:rune-engraving-rate*/
@@ -3469,11 +3453,11 @@ const mmCmp=()=>[
  ['박혀 있던 룬',['gone','돌려받지 못함','장비를 분해하면 마지막으로 기억 각인한 룬이 나옵니다.'],['keep','★8 이상 전설·신화는 돌려받음','그 아래는 룬의 파편·정령의 흔적 등으로 분해됩니다.']],
  ['실패·저주',['keep','확률표에 항목 없음','실패 사례 글도 찾지 못했습니다.'],['gone','실패하면 저주',`시즌 2 성공률(무기·방어구·장신구): ${rrTxt()}. 엠블럼은 모두 ${RUNE_EMB}%입니다.`]],
  ['비용',['ch','골드, 장비마다 다름','화면에 표시됩니다. 공식 계산식은 없고, 부위마다 다르고(예: 890·1,500골드) 기본 성능이 높을수록 비싸다는 커뮤니티 관찰이 있습니다.'],['','정리한 자료 없음','']]];
-function pgMem(){const L=mmL,K=[['★10 전설·신화 (시즌 2)','keep','기억됨','룬이나 그 룬이 박힌 감정된 장비를 얻는 순간 등록되고, 룬은 소모되지 않습니다. 10/15부터 기억 중인 룬 화면에 ★10 룬이 기본으로 보입니다.',L('rune','n1015')],
- ['★8 전설·신화 (시즌 1)','keep','기억됨','2025-09-25 도입 때부터 대상입니다. ★8 바탕 장비에만 넣을 수 있습니다.',L('n925','pre')],
+function pgMem(){const L=mmL,K=[['★10 전설·신화 (시즌 2)','keep','기억됨','룬이나 그 룬이 박힌 감정된 장비를 얻는 순간 등록되고, 룬은 소모되지 않습니다. 기억 중인 룬 화면에 ★10 룬이 기본으로 보입니다.',L('rune','n1015')],
+ ['★8 전설·신화 (시즌 1)','keep','기억됨','★8 바탕 장비에만 넣을 수 있습니다.',L('n925','pre')],
  ['미감정 장비에 박힌 룬','gone','얻을 때는 안 됨','미감정 상태로 얻은 장비의 룬은 등록되지 않습니다. 감정한 뒤 기억 중인 룬 목록에서 들어왔는지 확인하세요.',L('n925','rune')],
  ['★9·★7 에픽','gone','기억 안 됨','기억은 ★8 이상 전설·신화만 됩니다. 에픽이 박힌 장비에는 기억 각인도 할 수 없습니다.',L('rune','b720')],
- ['시즌 0 ★6 전설','gone','기억 안 됨','기억 기능은 시즌 1 ★8부터 생겼습니다. ★6이 박힌 장비는 바탕으로도 쓸 수 없습니다.',L('n925','b720')],
+ ['시즌 0 ★6 전설','gone','기억 안 됨','기억 각인은 ★8부터 됩니다. ★6이 박힌 장비는 바탕으로도 쓸 수 없습니다.',L('n925','b720')],
  ['룬 워드에 없는 일부 룬','keep','기억됨','★8 타바르타스 전용 방어구 룬 6종과 방어구 룬 \'기본기\'는 룬 워드에는 없지만 기억 중인 룬에 들어갑니다. 미지의 룬에서는 나오지 않습니다.',L('n1113')],
  ['다른 클래스 장신구 룬','up','목록에 보임','기억 각인 목록에는 기본으로 모든 클래스의 장신구 룬이 보이고, \'현재 클래스만 보기\'로 거를 수 있습니다. 프리셋에서는 \'○○ 전용\'으로 표시됩니다.',L('n521','pre')],
  ['부캐릭터','gone','공유 안 됨','기억은 캐릭터가 하고, 계정 단위로 쌓이는 것은 도감뿐입니다.',L('rune','b1021')]],c=([k,t,d])=>`<div class="t-${k}"><em>${t}</em>${d?`<span>${d}</span>`:''}</div>`;
@@ -3493,7 +3477,7 @@ function pgMem(){const L=mmL,K=[['★10 전설·신화 (시즌 2)','keep','기�
  <div class="stsec"><div class="sech"><h2>룬 워드와 미지의 룬</h2></div><div class="dl2"><div><b>룬 워드</b>기억 중인 룬으로 세트를 완성하고 골라서 켜면 효과가 붙습니다. 완성한 룬 워드가 많을수록 한 번에 더 많이 고를 수 있습니다. 한 시즌의 룬 워드를 켜면 다른 시즌 룬 워드 효과는 꺼집니다. 시즌 2 룬 워드는 88종이고, 신화 룬을 얻어야 보이는 룬 워드도 있습니다.</div>
  <div><b>미지의 룬</b>부위별 미지의 룬 조각 100개로 만듭니다. 쓰면 아직 기억하지 못한 전설 룬(룬 워드 구성 룬만)이 나오고, 그 부위 전설 룬을 다 모았다면 룬 워드의 룬 중 하나가 정해진 확률로 나옵니다. 장신구 미지의 룬은 현재 클래스 룬이 먼저 나옵니다.</div>
  <div><b>★10 조각 얻는 법</b>시즌 2 전설(★10) 룬을 분해하거나, 시즌 2 에픽(★9) 룬 승급에 실패하면 나옵니다. 커뮤니티 확인으로 전설 룬 1개를 분해하면 조각 17개, 모험가 멤버십이 있으면 20개입니다.</div></div>${mdS('rune','n925','n625','n1113','b704','b928')}</div>
- <div class="stsec">${xMore('mem-unk',`<ul class="mdul hint mt10"><li>미감정 장비를 감정하는 순간 그 룬이 등록되는지. 공식 문구는 '미감정 상태로 얻으면 등록되지 않는다'까지입니다.</li><li>저주받은 장비에 기억 각인을 할 수 있는지.</li><li>기억 각인 비용의 계산식. 화면에 표시되는 금액을 따르세요.</li></ul><p class="tiny mdsrc">★10 룬에는 원형 룬(시즌 2 룬 강화판)과 고대룬도 있습니다. 기억 중인 ★10 룬이 있으면 12/21부터 몰리의 유물 교환소에서 ★10 원형 룬을 아득한 심해의 화석 300개로 살 수 있습니다(12/17 노트). 룬 승급은 ★9 에픽 → ★10 전설이 무기·방어구 9.95%(신화 0.05%), 장신구·엠블럼 10%이고, 무기·방어구 ★10 결과는 약 70%가 룬, 약 30%가 고대룬입니다. 장신구 ★10 결과 210종 중 자기 직업 룬 10종(시즌 2 장신구 룬 9종과 그 직업의 시즌 3 ★10 장신구 룬)이 각 2.5%로 합쳐 25%, 나머지 200종이 각 0.375%라, ★9 → ★10 한 번에 자기 직업 시즌 3 룬이 나올 확률은 10% × 2.5% = 0.25%입니다(<a href="https://now.nexon.com/service/mabinogimobile?page=3cbbe3dc-c23d-485a-8343-01a3a5dac719" target="_blank" rel="noopener">NEXON NOW 룬 승급</a>, 12/17 갱신). 원형 룬·고대룬과 기억 각인의 관계는 공식 가이드가 갱신되면 다시 확인합니다.</p>`,'확인하지 못한 것과 원형 룬·고대룬')}</div>`}
+ <div class="stsec">${xMore('mem-unk',`<ul class="mdul hint mt10"><li>미감정 장비를 감정하는 순간 그 룬이 등록되는지. 공식 문구는 '미감정 상태로 얻으면 등록되지 않는다'까지입니다.</li><li>저주받은 장비에 기억 각인을 할 수 있는지.</li><li>기억 각인 비용의 계산식. 화면에 표시되는 금액을 따르세요.</li></ul><p class="tiny mdsrc">★10 룬에는 원형 룬(시즌 2 룬 강화판)과 고대룬도 있습니다. 기억 중인 ★10 룬이 있으면 몰리의 유물 교환소에서 ★10 원형 룬을 아득한 심해의 화석 300개로 살 수 있습니다(${N1217}). 룬 승급은 ★9 에픽 → ★10 전설이 무기·방어구 9.95%(신화 0.05%), 장신구·엠블럼 10%이고, 무기·방어구 ★10 결과는 약 70%가 룬, 약 30%가 고대룬입니다. 장신구 ★10 결과 210종 중 자기 직업 룬 10종(시즌 2 장신구 룬 9종과 그 직업의 시즌 3 ★10 장신구 룬)이 각 2.5%로 합쳐 25%, 나머지 200종이 각 0.375%라, ★9 → ★10 한 번에 자기 직업 시즌 3 룬이 나올 확률은 10% × 2.5% = 0.25%입니다(<a href="https://now.nexon.com/service/mabinogimobile?page=3cbbe3dc-c23d-485a-8343-01a3a5dac719" target="_blank" rel="noopener">NEXON NOW 룬 승급</a>, 12/17 갱신). 원형 룬·고대룬과 기억 각인의 관계는 공식 가이드가 갱신되면 다시 확인합니다.</p>`,'확인하지 못한 것과 원형 룬·고대룬')}</div>`}
 
 /* ===== 룬 경합: 부위별 마지막 칸 vs 다음 순위 =====
    과거 시험(2026-08~10, 교체 70건): 교체 권장 4주 안 교체 9건 중 9건 · 장기 추세 6주 안 교체 10건 중 9건(격차 8%p 초과만 보면 4건 중 3건, 그 격차대 전체는 96건 중 5건) · 주시 47건 중 24건 · 1주 역전의 15%는 다음 주 되돌아감 */
@@ -3638,7 +3622,7 @@ function mkPaint(){mkPaintStat();if($('merr'))$('merr').innerHTML=mkErr()+mkAler
 /* 변화 막대는 로그 눈금: 수천 %짜리 한 건 때문에 나머지가 안 보이지 않게 한다 */
 function mkRow(x,m,mx){const c=m==='c'?x.count_change_24h:x.pct_change_24h,so=x.is_sold_out||!x.min_price,k=!c?'var(--subtle)':c>0?'var(--red)':'var(--accent2)';
  return `<button class="mxr" data-mi="${Number(x.kind_id)}" data-mr="${x._r}" style="--k:${k}">${mxIc(x)}<span><span class="mx1"><b>${esc(mkName(x.name))}</b><span><b style="color:var(--txt)">${so?'품절':mkn(x.min_price)}</b></span></span><span class="mx2"><span>${esc(x.parent_category)} · ${so?'품절':'재고 '+mkn(x.total_count)}</span><span class="mch ${mkc(c)}">${m==='c'?'재고 ':''}${mkp(c)}</span></span><span class="mxb" aria-hidden="true"><i style="width:${(Math.log1p(Math.abs(c||0))/mx*100).toFixed(1)}%"></i></span></span></button>`}
-/* 제작 재료 벌집: 칸 색은 24시간 가격 변화(빨강 오름·파랑 내림, 30%에서 가장 진함) */
+/* 제작 재료 격자: 칸 색은 24시간 가격 변화(빨강 오름·파랑 내림, 30%에서 가장 진함) */
 function mkStrip(){const o=n=>/영혼석$/.test(n)?0:/마력석$/.test(n)?1:2,L=MK.list.filter(x=>/(영혼석|마력석|용비늘)$/.test(x.name)).map(x=>({n:x.name,x})).concat(MG3S.filter(m=>!mkFind(m[0])).map(m=>({n:m[0]}))).sort((a,b)=>o(a.n)-o(b.n)||a.n.localeCompare(b.n,'ko'));if(!MK.list.length||!L.length)return '';
  const cell=({n,x})=>{const s=n.replace('의 ',' ').replace(/^마력 깃든 /,''),c=x&&x.pct_change_24h||0,st=`style="--k:${!c?'var(--muted)':c>0?'var(--red)':'var(--accent2)'};--p:${Math.round(Math.min(1,Math.abs(c)/30)*42)}%"`;return x?`<button class="mxk" data-mi="${Number(x.kind_id)}" ${st} aria-label="${esc(n)} ${mkn(x.min_price)}, 24시간 ${mkp(c)}">${mkIcon(x)}<span>${esc(s)}</span><b>${x.min_price?mkn(x.min_price):'품절'}</b><em class="${mkc(c)}">${mkp(c)}</em></button>`:`<div class="mxk" ${st}><span>${esc(s)}</span><b>—</b><em>시세 없음</em></div>`};
  const R=[];if(matchMedia('(min-width:1200px)').matches)for(let i=0,k=0;i<L.length;k++){const n=k%2?3:4;R.push(L.slice(i,i+n));i+=n}else{const h=Math.ceil(L.length/2);R.push(L.slice(0,h),L.slice(h))}
@@ -3837,7 +3821,7 @@ function dgRes(){const j=S.dg.j;if(!j)return `<div class="sech"><h2>직업을 �
  const A=PARTS.map(([k])=>dgCalc(j,k)),ok=A.reduce((t,x)=>t+x.ok,0),al=A.reduce((t,x)=>t+x.N,0),fi=A.reduce((t,x)=>t+x.mine.length,0),t=dgTs(j),p=dgPs(j);
  return `<div class="dgtp"><label><span>직업</span><select id="dgj">${dgOp('','직업 고르기',!j)}${CLS.map(c=>dgOp(c[0],c[0],c[0]===j)).join('')}</select></label><div><span>많이 쓰는 룬</span><b>${fi?`${ok}<small>/${al}칸</small>`:'–'}</b><i>${A.flatMap(x=>Array.from({length:x.N},(_,i)=>`<s class="${i<x.ok?'on':i<x.mine.length?'of':''}${i===x.N-1?' e':''}"></s>`)).join('')}</i></div><div><span>칭호</span><b class="t" style="color:var(${t[1]})">${t[0]}</b></div><div><span>펫</span><b class="t" style="color:var(${p[1]})">${p[0]}</b></div><button class="btn sm" data-act="dgclr">칸 비우기</button></div>
  <div class="dg2">${PARTS.map(([k,l])=>dgPart(j,k,l)).join('')}${dgTitle(j)}${dgPet(j)}</div>${dgBuild(j)}
- <p class="tiny mt10">룬 사용 순위: 황산갈매기 자료실 주간 채용률(${DATA_DATE} 주) · 경합: 황산갈매기 자료실 대시보드(${RC_DATE}) · 빌드: 시즌 3 빌드 표(${BLD_DATE} 정리) · 칭호 확인 ${FBT_DATE} · 에픽 펫 확인 ${PET_DATE}. 사용률은 유저 선택의 기록이며 성능 순위가 아닙니다. 근거는 직업 정보·룬 역검색·필드 보스 칭호·에픽 펫 추천 페이지에 있습니다.</p>`}
+ <p class="tiny mt10">룬 사용 순위: 황산갈매기 자료실 주간 채용률(${DATA_DATE} 주) · 경합: 황산갈매기 자료실 대시보드(${RC_DATE}) · 빌드: 직업 빌드 표(${BLD_DATE} 정리) · 칭호 확인 ${FBT_DATE} · 에픽 펫 확인 ${PET_DATE}. 사용률은 유저 선택의 기록이며 성능 순위가 아닙니다. 근거는 직업 정보·룬 역검색·필드 보스 칭호·에픽 펫 추천 페이지에 있습니다.</p>`}
 const pgDiag=()=>`<div id="dgr">${dgRes()}</div>`;
 /* 고른 칸으로 초점을 돌린다 */
 function dgPaint(){const a=document.activeElement,q=a?.dataset?.dgr?`[data-dgr="${a.dataset.dgr}"]`:a?.id&&/^dg/.test(a.id)?'#'+a.id:'';if($('dgr'))$('dgr').innerHTML=dgRes();if(q)document.querySelector(q)?.focus({preventScroll:true})}
@@ -3933,14 +3917,14 @@ function pgGem(){const g=S.gm,c=RUNES[g.c]?g.c:S.sel,B=bldOf(c),top=B.length?gem
  <div class="field"><label for="gmk">목표 태그 형태</label><select id="gmk">${Object.entries(GM_K).map(([k,v])=>`<option value="${k}" ${g.k===k?'selected':''}>${v[0]}</option>`).join('')}</select></div><button class="btn" id="gmrun" data-act="gmrun">계산</button></div>
  <p class="tiny">추가 엘리트를 만들수록 세공기는 줄지만 재료가 더 듭니다. 재료값을 넣으면 합이 가장 작은 쪽을 추천합니다.</p>
  <div id="gm2"></div></div>
- <div class="stsec"><div class="sech"><h2>내 직업 유효 태그</h2><span>시즌 3 빌드의 세공 순위 · ${BLD_DATE}</span></div>
+ <div class="stsec"><div class="sech"><h2>내 직업 유효 태그</h2><span>직업 빌드의 세공 순위 · ${BLD_DATE}</span></div>
  <div class="field gmf"><label for="gmc">직업</label><select id="gmc">${CLS.map(x=>`<option ${x[0]===c?'selected':''}>${esc(x[0])}</option>`).join('')}</select></div>
  <div class="stack mt10">${B.map(b=>`<div class="bdg1"><div class="tiny">${esc(b[1])} · ${esc(b[2])}</div><div class="bdl"><span>세공</span>${bdGem(b[4],b[5][2])}${bdEv(b[5][2])}</div></div>`).join('')||'<span class="tiny">빌드 자료 없음</span>'}</div>
  ${top.length?`<p class="hint mt10">상위 3줄: <b>${top.map(x=>x.endsWith('쿨')?x.slice(0,-1)+' 재사용 대기':x+' 피해').join(' · ')}</b>${kc?` → 형태 '${GM_K[kc][0]}'${g.k===kc?' (계산에 적용됨)':` <button class="linkbtn" data-gmk="${kc}">이 형태로 계산 →</button>`}`:' → 재사용 대기 줄이 2개라 계산 대상이 아닙니다'}. 칸 전체 전략에서는 가장 많이 겹친 조합을 은행에서 이 태그들로 치환합니다.</p>`:''}</div>
  <div class="stsec"><div class="sech"><h2>단계별 줄 수치</h2><span>같은 단계 3개 → 다음 단계 1개</span></div>
  <div class="gmt">${GM_LINE.map(r=>`<div><b>${r[0]}</b><small>${r[1]}</small><i aria-label="태그 ${r[2]}줄">${[0,1,2].map(i=>`<s${i<r[2]?' class="on"':''}></s>`).join('')}<span>${r[2]}줄</span></i><em>+${r[3].toFixed(2)}%<small>피해 강화 1줄</small></em><em class="c">+${r[4].toFixed(2)}%<small>재사용 대기 1줄</small></em></div>`).join('')}</div>
  ${xSrc('gm-src','<p class="tiny">줄 수치: NEXON NOW 확률표 · 온전한 1개 = 스타프리즘S 3개 = 엘리트 스타프리즘 9개</p>',GM_DATE)}
- <p class="hint">8티어 보석은 온전한 스타프리즘S·온전한 헬리오도르·온전한 그린 헬리오도르이고, 헬리오도르 유일 효과는 최종 대미지 증가입니다(12/17 노트).</p>${xMore('gm-p','<p class="tiny">세공 확률은 NEXON NOW 12/17 갱신본과 같고, 8티어 온전한 스타프리즘S도 16옵션 각 6.25%(대미지 강화 +2.30%, 재사용 대기 시간 감소 +0.80%)입니다.</p>')}</div>
+ <p class="hint">8티어 보석은 온전한 스타프리즘S·온전한 헬리오도르·온전한 그린 헬리오도르이고, 헬리오도르 유일 효과는 최종 대미지 증가입니다(${N1217}).</p>${xMore('gm-p','<p class="tiny">세공 확률은 NEXON NOW(2026-12-17) 기준이고, 8티어 온전한 스타프리즘S도 16옵션 각 6.25%(대미지 강화 +2.30%, 재사용 대기 시간 감소 +0.80%)입니다.</p>')}</div>
  <div class="stsec"><div class="sech"><h2>세공 규칙</h2><span>정리 ${GM_DATE}</span></div>${rlList([['확률','keep','16개 옵션 각 6.25%','스타프리즘 계열은 태그 8종(강타·연타·보조·방해·이동·원소·소환·생존) × 피해 강화/재사용 대기 감소 = 16개 옵션이 모두 같은 확률이고, 서로 다른 3줄이 뽑힙니다. 3줄 조합은 560가지가 모두 같은 확률입니다.',`${A(GM_NOW,'NEXON NOW 보석 스킬 부여 / 세공')}(${GM_DATE} 확인)`],
  ['세공','ch','3줄 일괄 재설정 · 세공기 1개','세공하면 3줄이 한꺼번에 다시 뽑힙니다. 한 줄만 고정할 수는 없습니다. 스타프리즘·스타프리즘S·온전한 모두 1회에 세공기 1개입니다.',`NEXON NOW 확률표 · 게임 확인(사용자 ${GM_DATE})`],
  ['승급','up','3개 → 1개 · 태그는 새로 뽑힘','같은 단계 3개를 합쳐 한 단계 올립니다(투박한 스타프리즘S → 스타프리즘 골드 3,500). 승급 결과의 태그도 세공과 같은 확률로 새로 정해집니다.',`${A('News/Update/3500247','7/16 노트')} · ${A('News/Update/3495349','7/9 노트')}(태그 재설정 안내) · NEXON NOW · 게임 확인(${GM_DATE})`],
@@ -4088,7 +4072,7 @@ function pgPal(){const p=S.pa,st=S.pa.st,f5=paF5(),SL=st==='8'?PA:PA_S3.filter(a
  inp=(k,l,dec)=>`<div class="field"><label for="pa-${k}">${l}</label><input id="pa-${k}" data-pa="${k}" inputmode="${dec?'decimal':'numeric'}" value="${p[k]}"></div>`;PJ=pjOf()[0];
  return `<div class="sech"><h2>직업별 추천 5개</h2><span>★8 전설 기준 · ${PA_DATE}</span></div><div id="ps5">${paSet5(pjOf())}</div>
  <div class="mx mt10" style="--c:var(--gc)">${mxTwo(['강타','연타','원소','마력'].map(f=>{const A=PA_CLS.filter(r=>r[1].includes(f));return `<div class="pjg" style="--k:${PA_COL[paOf(f)[1]][1]}"><div><b>${f}</b><small>${A.length}개 직업</small></div><div class="itg" data-ar="s">${A.map(r=>`<button class="itb" data-pj="${esc(r[0])}" aria-pressed="${r[0]===PJ}"><b>${esc(r[0])}${r[1][1]?`<small>또는 ${r[1].find(x=>x!==f)}</small>`:''}</b></button>`).join('')}</div></div>`}).join(''),pjPane())}</div>
- ${xMore('pal-s3',`<p class="tiny">★9 전설 무색 8종과 ★10 전설 무색 8·적색 8·황금색 2·은색 1종이 있고, ★8 은의 기사 아티팩트는 장착을 해제한 뒤 ★10으로 전환할 수 있습니다(12/17 노트). 아래 도감에서 ★9·★10 효과를 볼 수 있습니다. ★10과 새 약화 효과 '낙인'을 함께 다룬 공략이 나오면 그때 갱신합니다.</p>`,'★9·★10을 반영하지 않은 이유')}${xSrc('pal-rule',`<p class="tiny">규칙 = 시즌 3 빌드 표(${BLD_DATE}) 첫 세팅의 보석 태그 순위에서 같은 이름의 아티팩트(강타·연타·원소)가 있는 가장 높은 태그. 원소 태그는 '속성 피해'로 봤습니다. 공략 = ${paSrc(['v0307','v0128','a0722'])} 등. 행을 누르면 직업 정보로 갑니다.</p>`,BLD_DATE)}
+ ${xMore('pal-s3',`<p class="tiny">★9 전설 무색 8종과 ★10 전설 무색 8·적색 8·황금색 2·은색 1종이 있고, ★8 은의 기사 아티팩트는 장착을 해제한 뒤 ★10으로 전환할 수 있습니다(${N1217}). 아래 도감에서 ★9·★10 효과를 볼 수 있습니다. ★10과 약화 효과 '낙인'을 함께 다룬 공략이 나오면 그때 갱신합니다.</p>`,'★9·★10을 반영하지 않은 이유')}${xSrc('pal-rule',`<p class="tiny">규칙 = 직업 빌드 표(${BLD_DATE}) 첫 세팅의 보석 태그 순위에서 같은 이름의 아티팩트(강타·연타·원소)가 있는 가장 높은 태그. 원소 태그는 '속성 피해'로 봤습니다. 공략 = ${paSrc(['v0307','v0128','a0722'])} 등.</p>`,BLD_DATE)}
  <div class="stsec"><div class="sech"><h2>변신 누킹과 상시 비교</h2><span>변신은 첫 브레이크에 1회</span></div>
  <div class="mxs mt6" style="--c:var(--gc)" role="group" aria-label="전투 예시 넣기">${PA_PRE.map((x,i)=>`<button data-pap="${i}" aria-pressed="${Object.entries(x[1]).every(([k,v])=>p[k]===v)}">${x[0]}</button>`).join('')}</div>
  <div class="paw"><div class="pai">${inp('T','전투 시간(초)')}${inp('nb','브레이크 횟수')}${inp('bl','브레이크 1회 길이(초)')}${inp('dn','브레이크 중 피해 배율',1)}${inp('c','치명타 능력치')}${inp('a','추가타 능력치')}${inp('pl','이미 받는 피해 버프(%)')}
@@ -4100,7 +4084,7 @@ function pgPal(){const p=S.pa,st=S.pa.st,f5=paF5(),SL=st==='8'?PA:PA_S3.filter(a
  <div class="stsec"><div class="sech"><h2>아티팩트 도감</h2><span>${st==='8'?`게임 설명 ${PA.length}종 · ${PA_DATE}`:`<a href="${PA_S3_URL}" target="_blank" rel="noopener">모비라이프 아티팩트 도감</a> ${SL.length}종 · ${PA_S3_DATE}`}</span></div>
  <div class="mxf pat2" style="--c:var(--gc)"><div class="mxs" role="group" aria-label="별">${['8','9','10'].map(x=>`<button data-past="${x}" aria-pressed="${st===x}">★${x} 전설</button>`).join('')}</div><div class="mxs" role="group" aria-label="색">${[['all','모든 색'],...CL.map(k=>[k,PA_COL[k][0]])].map(([k,l])=>`<button data-pacol="${k}" aria-pressed="${col===k}">${l}</button>`).join('')}</div></div>
  <div class="t2g">${L.map(a=>`<div class="pgr" style="--k:${PA_COL[a[1]][1]}"><h3>${esc(a[0])}<small>${PA_COL[a[1]][0]}</small></h3><p>${esc(a[2])}</p><span>${a[3]?'조건: '+esc(a[3]):'조건 없음'}${a[4].map(x=>' · '+esc(x)).join('')}</span>${a[5]?`<span class="n">${esc(a[5])}</span>`:''}</div>`).join('')}</div>
- ${st==='8'?'':`<p class="tiny mt10">★${st} 효과는 커뮤니티 도감 문구라 게임 화면과 다를 수 있습니다. 범위(예: 2.4% ~ 4%)는 얻을 때 정해지는 값입니다(모비라이프 도감 표기). 은의 기사 ★10은 ★8을 전환해 얻습니다(12/17 노트).</p>`}
+ ${st==='8'?'':`<p class="tiny mt10">★${st} 효과는 커뮤니티 도감 문구라 게임 화면과 다를 수 있습니다. 범위(예: 2.4% ~ 4%)는 얻을 때 정해지는 값입니다(모비라이프 도감 표기). 은의 기사 ★10은 ★8을 전환해 얻습니다(${N1217}).</p>`}
  <ul class="gmo mt10"><li>최대 5개 장착, 황금색과 은색은 각각 1개만 장착할 수 있습니다(<a href="${NX}${PA_GUIDE}" target="_blank" rel="noopener">공식 팔라딘 가이드</a>, 2026/03/26 기준).</li><li>'적색 2개로 간주' 같은 효과는 착용 조건 계산에 쓰입니다. 예: 강인함 1개 = 적색 2개, 조화 1개 = 적·청·녹 1개씩.</li><li>마력은 여러 개 껴도 1개만 적용된다는 제보가 있습니다(${paSrc(['a1127'])}).</li></ul></div>`}
 
 /* ===== 데이터: 과제 알리미 (사용자 지정 목록 2026-11-23, 같은 날 '모험가 길드의 정기 의뢰' 추가) =====
@@ -4141,7 +4125,7 @@ function todoTick(){const r=checkTodo();if(S.page!=='todo')return;if(r.ch||r.mov
 
 /* ===== 공통: 12/17 업데이트 반영 자료 (공식 12/17 업데이트 노트 3605161 · 콘텐츠 변경 안내 3599459 · 마도 저항 장비·신규 룬 안내 3604750, 2026-12-17 정리) =====
    일정(S3SCH)은 data/datasets/season3-schedule.json, 서리·혹한 재료(MG3·MG3S)는 data/datasets/mado-gear-s3.json에서 빌드가 만든다.
-   S3CLS: [직업, ★10 전설 장신구 룬, 바뀌는 스킬 요약, [시즌 스킬 2종], 12/17 조정 요약(없으면 '')] — 공식 글을 앱이 짧게 줄인 것. 직업 정보에 표시
+   S3CLS: [직업, ★10 전설 장신구 룬, 바뀌는 스킬 요약, [시즌 스킬 2종]] — 공식 글을 앱이 짧게 줄인 것. 직업 정보에 표시
    S3NEW: [콘텐츠, 열리는 시각(ISO), 조건] — 주간 체크리스트에 표시, 열리기 전이면 날짜 표시
    S3ELX: [비약, 효과] — 유효 채집물 분류에 표시 */
 /*@data:season3-schedule*/const S3_DATE='2026-12-22';
@@ -4257,27 +4241,27 @@ const MG3S=[
 ['복종의 마력석','마력석',1,'룬다 어비스 진홍의 요람','2026-12-21T06:00:00+09:00']];/*@end:mado-gear-s3*/
 for(const r of MG3)CRAFT.push([r[0],r[3],r[1]==='무기'||r[1]==='장신구'?r[1]:'방어구',r[4].map(m=>m.join(' x')).join(' + ')]);
 const S3CLS=[
-['전사','맹위','연속 베기가 전방으로 검기를 쏘는 기술로 바뀜. 검기가 맞을 때마다 재사용 대기 감소, 투지 최고조면 브레이크되지 않은 적에게 더 센 검기',['꺼지지 않는 희망','격노'],'카운터 어택의 아마란스 킥 발동 50→15%, 대신 아마란스 킥 피해 +42%·강타 피해 10% 버프 추가. 패기 적용 전장의 함성 다음 스킬 피해 70→50%'],
-['대검전사','대지 파괴자','가르기가 짓뭉개기로 바뀜. 쓸 때마다 3단계까지 강해지고, 최고 단계에서 액티브 스킬 피해 증가',['버텨내기','큰곰자리'],'무자비+ 처단이 캐스팅·차지 피해 증가를 받지 않던 오류 수정'],
-['검술사','일도양단','강철 쐐기가 내려치기로 바뀌고, 치명타로 맞히면 집중력 회복',['흘려보내기','독수리 강습'],'강철 쐐기·칼집 치기·질풍 베기·간파·비검 계열 피해 약 40%, 일섬 60% 증가. 집중의 치명타 피해 30→40%. 평정 적용 비검 효과 변경'],
-['기사','끝없는 공세','찌르기가 돌격으로 바뀜. 연계를 쌓아 강화 스킬 피해를 올림',['철벽의 의지','사자자리의 축복'],'결의·격돌 적용 휩쓸기에 방해 태그 추가. 기사단 소집이 궁극기 피해 증가를 받지 않던 오류 수정'],
-['궁수','잔상','사이드 스텝이 페이드 샷으로 바뀜. 직전에 쓴 스킬에 따라 부가 효과',['떨쳐내기','사수자리'],'약점 관통 발동·피해 30→25%, 순풍 연타 피해 6→5%. 그림자 사격에도 약점 관통 적용'],
-['석궁사수','고압','버스터 샷이 썬더 샷으로 바뀜. 맞힌 적에게 뇌격을 일으키는 고압 전류',['퀵 실드','더블 배럴'],''],
-['장궁병','유도','플레임 애로우가 가이디드 애로우로 바뀜. 연속으로 쓸수록 피해 증가',['사냥의 전율','셀레스티얼 애로우'],'비연 적용 하트 시커에 상처 폭발 추가. 밤의 축복 발동 조건이 플레임 애로우로'],
-['마법사','종말','파이어 볼이 파이어 레인으로 바뀜. 타겟 주변에 주기적 피해',['마나 플럭스','스타 스톰'],'볼트 마법 조합 피해 +200%. 다크 메테오에 오버 서지 적용, 스킬 사용·캐스팅 속도 10%'],
-['화염술사','불타는 별','플래시오버가 공격력 증가형으로 바뀌고 화염구·슈퍼노바 추가',['온기','별의 용광로'],'이그나이트 치명타 피해 10→15%, 스파크에 피해 10% 증가 추가'],
-['빙결술사','얼어붙은 바람','글래시어 커터가 바뀌고 아이시클 마크가 아이스 글레이브로 바뀜',['혹한의 저주','별빛 분출'],'북풍의 인도자 피해 +120%, 나머지 스킬 +10%. 흩날리는 서리가 최종 피해 증가(중첩당 4%)로'],
-['전격술사','무한한 힘','갈래 번개가 단일 대상 스킬로 바뀌고 피해가 크게 늘어남(마나 회복 효과는 없어짐)',['과전류','번갯불'],''],
-['힐러','영광','팬텀 페인이 래디언트 오브로 바뀜. 빛의 구체가 적을 치고 아군을 회복',['열망','별부름이'],'루미너스 샤드 +20%, 밤의 수호물 +50%, 나머지 스킬 +10%'],
-['사제','빛나는 손길','디바인 윙이 디바인 블레싱으로 바뀜. 연결된 아군의 스킬 피해·사용 속도 증가',['감응','이어진 운명'],'구원의 빛 피해 +100%(캐스팅 속도 영향 없음). 링커 강화가 치유한 아군에게 소생 부여'],
-['수도사','염원','벽력타가 신성력을 모두 써서 위력이 커지는 기술로 바뀜',['마음가짐','해방'],'업화의 신성력 비례 피해 300→350%'],
-['암흑술사','텅 빈 제단','어둠의 손아귀가 제물의 원으로 바뀜. 넓은 범위 피해와 기절',['깨진 언약','밤의 군세'],'파멸의 예언 최종 피해 15→10%, 속도 10→5%. 심연 적용 심연의 창 +11%, 구속 적용 빙의 피해 -15%'],
-['음유시인','환희','멜로디 쇼크에 스테이지 다이빙 추가. 현기증 걸린 적에게 뛰어들어 큰 피해',['헐레벌떡','파괴의 교향곡'],'불협화음 피해 +100%·효과 변경, 배틀 심포니 +75%, 퍼포먼스 +33%, 나머지 +25%'],
-['악사','절정','기교: 클라이맥스가 넓은 범위 피해와 최종 피해 증가로 바뀌고 1회 재시전 가능',['빛의 무대','거장의 손놀림'],'오류 수정만(흉성 3악장, 카덴차 궁극기 피해)'],
-['댄서','가벼운 몸놀림','윈드밀이 프론트 플립으로 바뀜. 템포 단계만큼 반복 사용',['은의 날개옷','별바다의 물살'],'설명 수정만(성능 같음)'],
-['도적','찰나','스크류 대거가 슬라이스 앤 다이스로 바뀜. 연속 공격 후 스킬 사용 속도 증가',['섀도우 리커버리','포이즌 트릭'],'포이즌 어택에 최종 피해 15% 추가, 중독 피해 +50%'],
-['격투가','투혼','백 스텝이 위빙으로 바뀜. 받는 피해 감소, 연속기·콤보 피해 증가',['금강','기의 흐름'],'주요 스킬 피해 약 15% 증가, 파쇄권에 최종 피해 10% 추가'],
-['듀얼블레이드','강습','더블·라이징 크레센트가 점프 대시·점프 러시로 바뀜',['강철 피부','살아있는 검기'],'']];
+['전사','맹위','연속 베기가 전방으로 검기를 쏘는 기술로 바뀜. 검기가 맞을 때마다 재사용 대기 감소, 투지 최고조면 브레이크되지 않은 적에게 더 센 검기',['꺼지지 않는 희망','격노']],
+['대검전사','대지 파괴자','가르기가 짓뭉개기로 바뀜. 쓸 때마다 3단계까지 강해지고, 최고 단계에서 액티브 스킬 피해 증가',['버텨내기','큰곰자리']],
+['검술사','일도양단','강철 쐐기가 내려치기로 바뀌고, 치명타로 맞히면 집중력 회복',['흘려보내기','독수리 강습']],
+['기사','끝없는 공세','찌르기가 돌격으로 바뀜. 연계를 쌓아 강화 스킬 피해를 올림',['철벽의 의지','사자자리의 축복']],
+['궁수','잔상','사이드 스텝이 페이드 샷으로 바뀜. 직전에 쓴 스킬에 따라 부가 효과',['떨쳐내기','사수자리']],
+['석궁사수','고압','버스터 샷이 썬더 샷으로 바뀜. 맞힌 적에게 뇌격을 일으키는 고압 전류',['퀵 실드','더블 배럴']],
+['장궁병','유도','플레임 애로우가 가이디드 애로우로 바뀜. 연속으로 쓸수록 피해 증가',['사냥의 전율','셀레스티얼 애로우']],
+['마법사','종말','파이어 볼이 파이어 레인으로 바뀜. 타겟 주변에 주기적 피해',['마나 플럭스','스타 스톰']],
+['화염술사','불타는 별','플래시오버가 공격력 증가형으로 바뀌고 화염구·슈퍼노바 추가',['온기','별의 용광로']],
+['빙결술사','얼어붙은 바람','글래시어 커터가 바뀌고 아이시클 마크가 아이스 글레이브로 바뀜',['혹한의 저주','별빛 분출']],
+['전격술사','무한한 힘','갈래 번개가 단일 대상 스킬로 바뀌고 피해가 크게 늘어남(마나 회복 효과는 없어짐)',['과전류','번갯불']],
+['힐러','영광','팬텀 페인이 래디언트 오브로 바뀜. 빛의 구체가 적을 치고 아군을 회복',['열망','별부름이']],
+['사제','빛나는 손길','디바인 윙이 디바인 블레싱으로 바뀜. 연결된 아군의 스킬 피해·사용 속도 증가',['감응','이어진 운명']],
+['수도사','염원','벽력타가 신성력을 모두 써서 위력이 커지는 기술로 바뀜',['마음가짐','해방']],
+['암흑술사','텅 빈 제단','어둠의 손아귀가 제물의 원으로 바뀜. 넓은 범위 피해와 기절',['깨진 언약','밤의 군세']],
+['음유시인','환희','멜로디 쇼크에 스테이지 다이빙 추가. 현기증 걸린 적에게 뛰어들어 큰 피해',['헐레벌떡','파괴의 교향곡']],
+['악사','절정','기교: 클라이맥스가 넓은 범위 피해와 최종 피해 증가로 바뀌고 1회 재시전 가능',['빛의 무대','거장의 손놀림']],
+['댄서','가벼운 몸놀림','윈드밀이 프론트 플립으로 바뀜. 템포 단계만큼 반복 사용',['은의 날개옷','별바다의 물살']],
+['도적','찰나','스크류 대거가 슬라이스 앤 다이스로 바뀜. 연속 공격 후 스킬 사용 속도 증가',['섀도우 리커버리','포이즌 트릭']],
+['격투가','투혼','백 스텝이 위빙으로 바뀜. 받는 피해 감소, 연속기·콤보 피해 증가',['금강','기의 흐름']],
+['듀얼블레이드','강습','더블·라이징 크레센트가 점프 대시·점프 러시로 바뀜',['강철 피부','살아있는 검기']]];
 /* S6: 시즌 3 6번 칸 시즌 스킬 [직업, 스킬, 마도 저항 비례 효과(상한 7,500에서의 최대값)] — 사용자 게임 캡처(2026-12-18). 피해량 절대값은 캐릭터마다 달라 넣지 않음 */
 const S6_DATE='2026-12-18',S6_CAP='7,500';
 const S6=[['전사','격노','투지 최고조 때 공격력 10% 증가, 마도 저항에 비례해 최대 22.5%'],
@@ -4301,25 +4285,26 @@ const S6=[['전사','격노','투지 최고조 때 공격력 10% 증가, 마도 
 ['도적','포이즌 트릭','중독 피해 최대 +300%'],
 ['격투가','기의 흐름','오버드라이브 동안 추가타 확률 최대 +10.5%, 스킬 사용 속도 최대 +15%'],
 ['듀얼블레이드','살아있는 검기','댄싱 블레이드·댄싱 템페스트 최종 피해 최대 +15%']];
-const S3NEW=[['던전 서리 계곡','2026-12-17T08:00:00+09:00','일반 1층 98레벨, 일반 2층·어려움 100레벨 · 마을 글란(메인 퀘스트 \'눈보라 치는 계곡\' 뒤)'],['사냥터 거인의 무덤','2026-12-17T08:00:00+09:00','8구역, 일반·어려움 · 메인 퀘스트 \'일족의 수호자\' 뒤'],['룬다·피오드 던전 매우 어려움','2026-12-17T08:00:00+09:00','100레벨'],['페론 고분 심층 어려움','2026-12-17T08:00:00+09:00','100레벨 · 주간 심층 매우 어려움에는 12/21부터'],['창백한 산 매우 어려움','2026-12-17T08:00:00+09:00','창백한 산 일반 조사 Ⅳ + 100레벨'],['미스틱 던전','2026-12-17T08:00:00+09:00','차원 열쇠(조각 100개 = 열쇠 1개)'],['레이드 크라테야','2026-12-21T06:00:00+09:00','입문·어려움 · 레이드 메뉴는 100레벨에 열림'],['룬다 어비스 해저에 버려진 신전·환영의 닻·진홍의 요람','2026-12-21T06:00:00+09:00','입문·어려움 · 100레벨 \'깊은 바다의 심연으로\' 퀘스트(기존 어비스 진행자는 바로)'],['필드 보스 아에라칸','2026-12-21T06:00:00+09:00','지역 보스 혹한의 감시자 처치 뒤 · 일반 90레벨, 어려움 95레벨']];
+const S3NEW=[['던전 서리 계곡','2026-12-17T08:00:00+09:00','일반 1층 98레벨, 일반 2층·어려움 100레벨 · 마을 글란(메인 퀘스트 \'눈보라 치는 계곡\' 뒤)'],['사냥터 거인의 무덤','2026-12-17T08:00:00+09:00','8구역, 일반·어려움 · 메인 퀘스트 \'일족의 수호자\' 뒤'],['룬다·피오드 던전 매우 어려움','2026-12-17T08:00:00+09:00','100레벨'],['페론 고분 심층 어려움','2026-12-17T08:00:00+09:00','100레벨 · 주간 심층 매우 어려움에 포함'],['창백한 산 매우 어려움','2026-12-17T08:00:00+09:00','창백한 산 일반 조사 Ⅳ + 100레벨'],['미스틱 던전','2026-12-17T08:00:00+09:00','차원 열쇠(조각 100개 = 열쇠 1개)'],['레이드 크라테야','2026-12-21T06:00:00+09:00','입문·어려움 · 레이드 메뉴는 100레벨에 열림'],['룬다 어비스 해저에 버려진 신전·환영의 닻·진홍의 요람','2026-12-21T06:00:00+09:00','입문·어려움 · 100레벨 \'깊은 바다의 심연으로\' 퀘스트(기존 어비스 진행자는 바로)'],['필드 보스 아에라칸','2026-12-21T06:00:00+09:00','지역 보스 혹한의 감시자 처치 뒤 · 일반 90레벨, 어려움 95레벨']];
 const S3ELX=[['치명타 비약','치명타 +220'],['상급 치명타 비약','치명타 +300'],['궁극기 비약','궁극기 게이지 획득량 +5%'],['상급 궁극기 비약','궁극기 게이지 획득량 +10%'],['추가타 비약','추가타 +220'],['상급 추가타 비약','추가타 +300'],['최상급 추가타 비약','추가타 +560'],['최상급 혼합 강화 비약(여파)','치명타·추가타 +550']];
-const N1217=`<a href="${NX}News/Update/3605161" target="_blank" rel="noopener">12/17 노트</a>`;
+const N1217=`<a href="${NX}News/Update/3605161" target="_blank" rel="noopener">공식 노트 2026-12-17</a>`;
+const mdPn=n=>esc(n.replace('룬다 어비스 신규 구역','룬다 어비스 신전·닻·요람'));
 const upDay=t=>{const d=new Date(t+KST);return `${d.getUTCMonth()+1}/${d.getUTCDate()}`};
 const infoRow=(n,t,d,s)=>`<div class="pfr"><b>${n}</b><div><span class="pft t-up">${t}</span><span class="hint">${d}</span>${s?xMore('wi-'+n,`<span class="tiny">${s}</span>`):''}</div></div>`;
 /* 과제 알리미: 다가오는 게임 일정(공식 공지 기준). 시각이 지나면 저절로 빠진다 */
 function upStrip(){const n=Date.now(),U=S3SCH.filter(c=>Date.parse(c[0])>n);if(!U.length)return '';const dl=t=>{const d=Math.floor((t-n)/DAYMS);return d?d+'일 뒤':Math.max(1,Math.ceil((t-n)/HR))+'시간 뒤'},li=c=>`<li><b>${dl(Date.parse(c[0]))}</b><span><b>${esc(c[3])}</b>${esc(c[1])} · ${esc(c[2])}</span></li>`;
  return `<section><div class="sech"><h2>다가오는 일정</h2><span>공식 공지 기준</span></div><ul class="upl">${U.slice(0,3).map(li).join('')}</ul>${U.length>3?xMore('up-all',`<ul class="upl">${U.slice(3).map(li).join('')}</ul>`,`남은 일정 ${U.length-3}건`):''}</section>`}
 /* 직업 정보: ★10 전설 장신구 룬·시즌 스킬 */
-function s3Cls(n){const r=S3CLS.find(x=>x[0]===n);if(!r)return '';const q=S6.find(x=>x[0]===n);return `<div class="stsec"><div class="sech"><h2>장신구 룬 · 시즌 스킬</h2><span>공식 12/14 안내 · 12/17 노트</span></div><div class="kvs"><div><span>★10 장신구 룬</span><p><b>${esc(r[1])}</b>${esc(r[2])}${RUNES[n]&&!RUNES[n].a.some(x=>x.n===r[1])?`<small>룬 순위(${DATA_DATE} 주)에는 아직 없습니다.</small>`:''}</p></div><div><span>시즌 스킬</span><p><b>${r[3].map(esc).join(' · ')}</b>5번 칸은 시즌 스킬 레벨 100, 6번 칸은 110에 열립니다</p></div>${q?`<div><span>6번 칸 효과</span><p><b>${esc(q[1])}</b>${esc(q[2])} · 마도 저항 ${S6_CAP}에서 최대<small>게임 확인 ${S6_DATE}</small></p></div>`:''}${r[4]?`<div><span>12/17 조정</span><p>${esc(r[4])}</p></div>`:''}</div></div>`}
+function s3Cls(n){const r=S3CLS.find(x=>x[0]===n);if(!r)return '';const q=S6.find(x=>x[0]===n);return `<div class="stsec"><div class="sech"><h2>장신구 룬 · 시즌 스킬</h2><span>${N1217}</span></div><div class="kvs"><div><span>★10 장신구 룬</span><p><b>${esc(r[1])}</b>${esc(r[2])}${RUNES[n]&&!RUNES[n].a.some(x=>x.n===r[1])?`<small>룬 순위(${DATA_DATE} 주)에는 아직 없습니다.</small>`:''}</p></div><div><span>시즌 스킬</span><p><b>${r[3].map(esc).join(' · ')}</b>5번 칸은 시즌 스킬 레벨 100, 6번 칸은 110에 열립니다</p></div>${q?`<div><span>6번 칸 효과</span><p><b>${esc(q[1])}</b>${esc(q[2])} · 마도 저항 ${S6_CAP}에서 최대<small>게임 확인 ${S6_DATE}</small></p></div>`:''}</div></div>`}
 /* 주간 체크리스트: 자동 진행·보너스와 100레벨 콘텐츠 입장 조건 */
 function weekInfo(){const n=Date.now();return `<div class="panel"><div class="ph"><h2>자동 진행 · 보너스</h2><span class="tiny">${N1217}</span></div><div class="pfl">
  ${infoRow('모험가 키우기 모드','캐릭터별로 켜기','접속하지 않은 동안 은동전·마족 공물·검은 구멍 탐험 횟수로 심층 매우 어려움 → 심층 어려움 → 던전·사냥터 → 심층 검은 구멍 순서로 자동 진행합니다.','100레벨 미만은 메인 퀘스트용으로 은동전 50개·마족 공물 5개를 남깁니다. 켜 둔 캐릭터가 여럿이면 슬롯 순서대로 진행')}
  ${infoRow('자동 나침반 배터리','서버 공유','일일 미션 1개당 45(미션별 서버당 하루 1회), 접속 20분당 1, 전투 20분당 1, 판타지 라이프 토탈 멤버십 하루 200. 최대 850(멤버십 중 1,150).','1회 소모: 심층 매우 어려움 60(공물 2) · 심층 어려움 30(공물 1) · 던전·사냥터 20(은동전 10) · 심층 검은 구멍 25(탐험 1회)')}
  ${infoRow('휴게 전리품 보너스','계정 공유','전투 공간 밖에 있거나 접속하지 않은 동안 포인트가 쌓이고, 반복 전리품이 있는 콘텐츠를 깨면 반복 전리품을 2~10배 받습니다.','골드·마물 퇴치 증표는 늘지 않고 어비스 지옥 이상은 적용되지 않습니다')}</div>
- <ul class="mdul hint mt10"><li>레이드 메뉴는 100레벨에 열리고, 레이드 주간 정산은 85레벨부터 받습니다.</li><li>룬다 어비스 기존 구역과 새 구역은 주간 클리어 전리품 3회를 함께 씁니다. 새 구역 전리품을 받으려면 새 구역부터 깨세요.</li></ul></div>
+ <ul class="mdul hint mt10"><li>레이드 메뉴는 100레벨에 열리고, 레이드 주간 정산은 85레벨부터 받습니다.</li><li>룬다 어비스는 신전·닻·요람과 나머지 구역이 주간 클리어 전리품 3회를 함께 씁니다. 신전·닻·요람 전리품을 받으려면 그쪽부터 깨세요.</li></ul></div>
  <div class="panel"><div class="ph"><h2>100레벨 콘텐츠 입장 조건</h2><span class="tiny">${N1217}</span></div>
  <div class="tablewrap"><table><thead><tr><th>콘텐츠</th><th>조건</th></tr></thead><tbody>${S3NEW.map(r=>{const t=Date.parse(r[1]);return `<tr><td><b>${esc(r[0])}</b>${t>n?` <span class="pak">${upDay(t)}부터</span>`:''}</td><td class="tiny">${esc(r[2])}</td></tr>`}).join('')}</tbody></table></div>
- <div class="ch">필요 전투력 · 마도 저항</div><div class="tablewrap"><table><thead><tr><th>콘텐츠</th><th class="num">필요 전투력</th><th class="num">권장 전투력</th><th class="num">필요 마도 저항</th><th class="num">마도 압력</th></tr></thead><tbody>${MD_PRESS.map(r=>`<tr><td>${esc(r[0])}<div class="tiny">${esc(r[1])}</div></td><td class="num">${mkn(r[3])}</td><td class="num">${mkn(r[4])}</td><td class="num">${mkn(r[6])}</td><td class="num">${mkn(r[7])}</td></tr>`).join('')}</tbody></table></div></div>`}
+ <div class="ch">필요 전투력 · 마도 저항</div><div class="tablewrap"><table><thead><tr><th>콘텐츠</th><th class="num">필요 전투력</th><th class="num">권장 전투력</th><th class="num">필요 마도 저항</th><th class="num">마도 압력</th></tr></thead><tbody>${MD_PRESS.map(r=>`<tr><td>${mdPn(r[0])}<div class="tiny">${esc(r[1])}</div></td><td class="num">${mkn(r[3])}</td><td class="num">${mkn(r[4])}</td><td class="num">${mkn(r[6])}</td><td class="num">${mkn(r[7])}</td></tr>`).join('')}</tbody></table></div></div>`}
 /* 유효 채집물 분류: 강화 비약 효과(모두 15분 버프) */
 const vgElx=()=>`</p><div class="tablewrap"><table><thead><tr><th>강화 비약 (15분)</th><th>효과</th></tr></thead><tbody>${S3ELX.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div><p class="tiny mt10">비약 효과는 ${N1217} 기준입니다.`;
 
@@ -4508,7 +4493,7 @@ document.addEventListener('click',e=>{const t=e.target;let el;
  if(el=t.closest('[data-cxr]')){S.cx={};S.cxlt='';cxBk=null;S.cxq='';if($('cxq'))$('cxq').value='';save();return cxPaint()}
  if(el=t.closest('[data-cxu]')){S.rp='all';S.rq=el.dataset.cxn;S.rsel=el.dataset.cxu;save();return go('rune')}
  if(el=t.closest('[data-nav]'))return go(el.dataset.nav);
- if(el=t.closest('[data-cls]')){if(el.dataset.cdg)S.cdt=el.dataset.cdg;S.sel=el.dataset.cls;save();if(el.dataset.go)return go('class');render();if(innerWidth<1100)$('cdet')?.scrollIntoView({behavior:'smooth'});return}
+ if(el=t.closest('[data-cls]')){if(el.dataset.cdg)S.cdt=el.dataset.cdg;S.sel=el.dataset.cls;save();if(el.dataset.go)return go('class');render();if(innerWidth<1100||S.view==='table'&&S.page==='class')$('cdet')?.scrollIntoView({behavior:'smooth'});return}
  if(el=t.closest('[data-fam]')){S.fam=el.dataset.fam;save();return render()}
  if(el=t.closest('[data-view]')){S.view=el.dataset.view;return rrF(el)}
  if(el=t.closest('[data-fav]')){const n=el.dataset.fav;S.fav=S.fav.includes(n)?S.fav.filter(x=>x!==n):[...S.fav,n];save();return render()}
@@ -4674,8 +4659,8 @@ addEventListener('popstate',()=>{const p=decodeURIComponent(location.hash.slice(
 {const p=decodeURIComponent(location.hash.slice(1));if(PAGES[p])S.page=p;if(PAGES[S.page])history.replaceState(null,'',location.pathname+location.search+'#'+S.page)}
 dscPaint();
 $('dd').textContent=DATA_DATE;
-const patchA=`<a href="https://mabinogimobile.nexon.com/News/Update/${PATCH[1]}" target="_blank" rel="noopener">${PATCH[0]} 업데이트</a>`;
-$('pv').innerHTML=patchA;$('pvm').textContent=`${PATCH[0]} 업데이트 기준`;$('pvf').innerHTML=`${patchA} 기준 (확인 ${PATCH[2]})`;
+const patchA=`<a href="https://mabinogimobile.nexon.com/News/Update/${PATCH[1]}" target="_blank" rel="noopener">${PATCH[2]}</a>`;
+$('pv').innerHTML=patchA;$('pvm').textContent=`게임 기준 ${PATCH[2]}`;$('pvf').innerHTML=`게임 기준 ${patchA}`;
 checkWeek();
 setInterval(todoTick,15e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)todoTick()});
 setInterval(()=>{if(checkWeek()&&S.page==='week')render();else if($('wcd'))$('wcd').textContent=wcd()},6e4);
