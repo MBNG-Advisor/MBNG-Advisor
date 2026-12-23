@@ -11,6 +11,13 @@
   "title": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
   "versions": [
     {
+      "revision": 2,
+      "date": "2026-12-24",
+      "hash": "d9531592cb8ee9cd",
+      "summary": "서리·혹한 장비 76종의 재료 전체 추가: 금속·목재·가죽·옷감·실크·보석",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/2.json"
+    },
+    {
       "revision": 1,
       "date": "2026-12-17",
       "hash": "59b6cd7ed84dde7e",

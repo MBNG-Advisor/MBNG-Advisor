@@ -235,5 +235,11 @@
     "url": "https://mabinogimobile.nexon.com/News/Notice/3605121",
     "basis": "2026-12-21",
     "checked": "2026-12-22"
+  },
+  "ingame-mado-s3-craft": {
+    "type": "ingame",
+    "kind": "게임 화면 확인",
+    "title": "서리·혹한 장비 76종 제작 재료(서리 무기 21종·혹한 무기 7종·장신구 4종·누비 전투복 장갑 캡처, 나머지는 예상표를 게임 화면과 대조)와 혹한 레시피 사용 시 수량",
+    "checked": "2026-12-24"
   }
 }

@@ -660,6 +660,60 @@
     }
   },
   "mado-gear-s3": {
+    "equipment": {
+      "type": "object",
+      "required": [
+        "grade",
+        "type",
+        "class",
+        "slot",
+        "item",
+        "materials",
+        "src"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "grade": {
+          "type": "string",
+          "enum": [
+            "서리",
+            "혹한"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "무기",
+            "장신구",
+            "중갑",
+            "경갑",
+            "천옷"
+          ]
+        },
+        "class": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "무기를 쓰는 클래스. 무기가 아니면 null"
+        },
+        "slot": {
+          "type": "string",
+          "description": "무기·목걸이·반지·투구·상의·장갑·하의·신발"
+        },
+        "item": {
+          "type": "string",
+          "description": "장비 이름(앞의 \"서리의\"·\"혹한의\"는 뺌)"
+        },
+        "materials": {
+          "$ref": "#/materials",
+          "description": "레시피 아이템 없이 만들 때의 재료 전체"
+        },
+        "src": {
+          "$ref": "#/src"
+        }
+      }
+    },
     "recipes": {
       "type": "object",
       "required": [
@@ -694,7 +748,7 @@
         },
         "materials": {
           "$ref": "#/materials",
-          "description": "영혼석·마력석만(공지 범위). 혹한 레시피 아이템이 있으면 더 적게 든다"
+          "description": "영혼석·마력석만(공지 범위). 재료 전체는 equipment"
         },
         "src": {
           "$ref": "#/src"

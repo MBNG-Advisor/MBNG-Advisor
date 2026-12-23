@@ -118,23 +118,60 @@ tr.cur,tr.cur:hover{background:var(--accent-w);box-shadow:inset 3px 0 0 var(--ac
 .tcn{background:none;border:0;padding:2px 0 0;text-align:left;font-weight:700;color:var(--fc);font-size:13.5px}.tl{display:grid;gap:4px;min-width:0}
 .pcr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.pcr:last-child{border-bottom:0}
 .panel:has(>.pcr){container-type:inline-size}@container (max-width:520px){.pcr{grid-template-columns:minmax(0,1fr);gap:2px}}
-.mkhead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;margin-bottom:12px}.mkkey{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;max-width:520px;margin-top:10px}.mkkey input{width:100%}.mknote{margin:10px 0 6px;padding:9px 13px;font-size:12.5px}.mknote .linkbtn{color:#ecd9a8;text-decoration:underline}
-.mktools{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:0 12px;align-items:start}.mktools input{width:100%}.mktools .tabs{padding-bottom:10px}
-.panel:has(>#mtop){container-type:inline-size}@container (max-width:560px){.mktools{grid-template-columns:minmax(0,1fr)}.mktools input{order:-1;margin-bottom:8px}}
-.mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:24px}.mlist.one{grid-template-columns:minmax(0,1fr)}
-.mrow{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;min-width:0;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 4px;text-align:left;color:var(--txt);transition:background-color .12s}
-button.mrow:hover{background:rgba(255,255,255,.03)}.mrow.mp{align-items:start}.mrow.mhit{background:var(--accent-w);box-shadow:inset 3px 0 0 var(--accent)}
+.mkkey{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;max-width:520px;margin-top:10px}.mkkey input{width:100%}.mknote{margin:10px 0 6px;padding:9px 13px;font-size:12.5px}.mknote .linkbtn{color:#ecd9a8;text-decoration:underline}
 .mic{width:36px;height:36px;border-radius:9px;background:var(--bg2);border:1px solid var(--line);object-fit:contain;display:block;flex:none}
-.mn{display:grid;gap:1px;min-width:0}.mn b{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mp .mn b{white-space:normal}.mn b em{font-style:normal;color:var(--subtle);font-weight:500}.mn .tiny{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mp .mn .tiny{white-space:normal}
-.mv{display:grid;justify-items:end;gap:1px;font-variant-numeric:tabular-nums;white-space:nowrap}.mv b{font-size:14px;font-weight:700}.mch{font-size:11.5px;color:var(--subtle);font-variant-numeric:tabular-nums;white-space:nowrap}.mup{color:var(--red)!important}.mdn{color:var(--accent2)!important}.mpos{color:var(--accent)}.mneg{color:var(--red)}
+.mch{font-size:11.5px;color:var(--subtle);font-variant-numeric:tabular-nums;white-space:nowrap}.mup{color:var(--red)!important}.mdn{color:var(--accent2)!important}.mpos{color:var(--accent)}.mneg{color:var(--red)}
 .mkp{color:var(--gold)!important}
-.mstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}.mcell{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:7px 9px;text-align:left;color:var(--txt);min-width:0}.mcell:hover{border-color:var(--line3)}.mcell .mic{width:28px;height:28px;border-radius:7px}.mcell .mn b{font-size:12px;font-weight:500;color:var(--muted)}.mcv{display:flex;justify-content:space-between;align-items:baseline;gap:6px}.mcv i{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
-.panel:has(>.mstrip){container-type:inline-size}@container (max-width:520px){.mstrip{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:158px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}}
-.mgd>summary{cursor:pointer;list-style:none}.mgd>summary::-webkit-details-marker{display:none}.mgd>summary .mv .tiny::after{content:" ▾"}.mgd[open]>summary .mv .tiny::after{content:" ▴"}.mgd[open]>summary{border-bottom-color:transparent}.mgd>summary:hover{background:rgba(255,255,255,.03)}
-.mgb{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:2px 10px 8px;margin:2px 0 10px}.mgl{grid-template-columns:28px minmax(0,1fr) auto;padding:6px 2px}.mgl .mic{width:28px;height:28px;border-radius:7px}.mgl .mn b{font-size:13px;font-weight:500}.mgl .mv b{font-size:13px;font-weight:600}.mgf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding-top:8px}
 .rcl{container-type:inline-size}.rct{display:contents}.rcr{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 76px 92px;grid-template-areas:"h b s v";gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.rcr:last-child{border-bottom:0}.rch{grid-area:h;display:grid;gap:1px;justify-items:start;min-width:0}.rcb{grid-area:b;display:grid;gap:3px;min-width:0}.rcs{grid-area:s;display:block}.rcv{grid-area:v;display:grid;gap:3px;justify-items:end}
 .rcn{display:grid;grid-template-columns:8px minmax(0,1fr) auto auto 44px;gap:6px;align-items:center;font-size:12.5px;min-width:0}.rcn i{width:8px;height:8px;border-radius:50%}.rcn span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rcn b{font-weight:600;font-variant-numeric:tabular-nums}.rcn em{font-style:normal;font-size:11px;color:var(--subtle);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.rcc{font-size:10.5px;font-weight:600;color:var(--txt);border:1px solid var(--rc3);border-radius:6px;padding:0 5px;line-height:15px;white-space:nowrap;cursor:help}.rcc:empty{border:0;padding:0}.rcd1{background:var(--rc1)}.rcd2{background:var(--rc2)}.rcd3{background:var(--rc3)}.rcp1,.rcp2,.rcp3{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.rcp1{stroke:var(--rc1)}.rcp2{stroke:var(--rc2)}.rcp3{stroke:var(--rc3);stroke-dasharray:3 2.5}.rcrule{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:start}
 @container (max-width:600px){.rcr{grid-template-columns:minmax(0,1fr) 64px;grid-template-areas:"t t" "b s"}.rct{grid-area:t;display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}.rch{display:flex;gap:8px;align-items:center;white-space:nowrap}.rch .tcn{padding:0;white-space:nowrap}.rch .tiny{overflow:hidden;text-overflow:ellipsis}.rcv{display:flex;flex:none;align-items:center;gap:6px;white-space:nowrap}.rcs{width:64px;height:auto}.rcn{grid-template-columns:8px minmax(0,1fr) auto auto 38px}}
+/* 거래소(.mx): 육각 칸·사선 컷·가격 자. --c는 화면 색(제작비는 등급 색), --k는 그 줄에서 유리한 쪽 색 */
+.mx{--c:#a9c4f0;--buy:var(--gold);--hx:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);--cut:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,24px 100%,0 calc(100% - 24px));font-variant-numeric:tabular-nums;word-break:keep-all}
+.mx button:focus-visible,.mxr:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.mxst{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;margin-bottom:6px;font-size:12px;color:var(--muted)}.mxst div{display:flex;gap:16px;flex:none}.mxst button{padding:8px 0;border:0;background:none;color:var(--muted);font-size:12.5px;font-weight:600}.mxst button:hover{color:var(--txt)}
+.mxt{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line2);margin-bottom:16px}.mxt::-webkit-scrollbar{display:none}
+.mxt button{flex:none;padding:9px 0 11px;border:0;background:none;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}.mxt button:hover{color:var(--txt)}.mxt button[aria-current]{color:var(--txt);box-shadow:inset 0 -2px var(--c)}.mx .mxt button:focus-visible{outline-offset:-3px}
+.mxgd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.mxgd button{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px;border:0;background:color-mix(in srgb,var(--g) 8%,var(--bg1));clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);color:var(--muted);font-size:16px;font-weight:700;text-align:left;transition:background .2s,color .2s}
+.mxgd button:hover{background:color-mix(in srgb,var(--g) 17%,var(--bg1));color:var(--txt)}.mxgd button[aria-pressed=true]{background:linear-gradient(100deg,color-mix(in srgb,var(--g) 48%,var(--bg1)),color-mix(in srgb,var(--g) 19%,var(--bg1)));color:#fff}
+.mx .mxgd button:focus-visible{outline:0;box-shadow:inset 0 0 0 3px var(--g)}.mxgd svg{width:18px;height:22px;flex:none}.mxgd small{margin-left:auto;padding-right:6px;font-size:11.5px;font-weight:500;color:var(--muted)}
+.mxf{display:flex;flex-wrap:wrap;align-items:center;gap:2px 26px;margin-bottom:12px}.mxs{display:flex;flex-wrap:wrap;gap:0 15px}.mxs button{min-height:36px;padding:0;border:0;background:none;color:var(--muted);font-size:13.5px;font-weight:600;white-space:nowrap}.mxs button:hover{color:var(--txt)}.mxs button[aria-pressed=true]{color:var(--c);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.mxs.ck button{display:inline-flex;align-items:center;gap:7px;text-decoration:none!important}.mxs.ck button::before{content:"";width:9px;height:9px;border:1.5px solid currentColor;transform:rotate(45deg)}.mxs.ck button[aria-pressed=true]::before{background:currentColor}
+.mxq{flex:1 1 220px;max-width:360px;min-width:0}.mxq input{width:100%}
+.mxhd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px;margin:0 0 6px}.mxhd h2{margin:0;font-size:16px;font-weight:700}.mxhd span{font-size:12px;color:var(--muted)}
+.mxlg{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 6px;font-size:12px;color:var(--muted)}.mxlg span{display:inline-flex;align-items:center;gap:7px}
+.mxgr{display:block}.mxl{min-width:0}
+.mxr{position:relative;display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:center;width:100%;min-width:0;padding:9px 14px 9px 8px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--txt);text-align:left;transition:background .15s}
+button.mxr:hover{background:rgba(255,255,255,.035)}.mxr[aria-pressed=true]{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 18%,transparent),color-mix(in srgb,var(--c) 3%,transparent));clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}.mx .mxr:focus-visible{outline-offset:-2px}
+.mxh{position:relative;display:grid;place-content:center;width:52px;height:60px;clip-path:var(--hx);background:color-mix(in srgb,var(--k) 68%,transparent)}.mxh::before{content:"";position:absolute;inset:1.5px;clip-path:var(--hx);background:linear-gradient(0deg,color-mix(in srgb,var(--k) 34%,var(--bg2)) var(--p,0%),var(--bg2) var(--p,0%))}
+.mxh b{position:relative;font-size:15px;font-weight:700;text-shadow:0 1px 3px #000}.mxh .mic{position:relative;width:32px;height:32px;border:0;background:none;border-radius:0}
+.mx1,.mx2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;min-width:0}.mx1>b{min-width:0;font-size:14.5px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mx1 .l2{display:block;line-height:1.35;overflow:hidden;text-overflow:ellipsis}.mx1 .lb{font-style:normal}.mx1>b em{font-style:normal;font-weight:500;color:var(--muted)}.mx1>span{flex:none;font-size:12.5px;color:var(--muted);white-space:nowrap}.mx1>span b{margin-left:5px;font-size:14.5px;font-weight:700;color:var(--k,var(--txt))}
+.mx2{font-size:12px;color:var(--muted)}.mx2>span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mx2 .mch{font-size:12px;font-weight:600}
+.mxa{position:relative;display:block;height:22px;margin-top:2px}.mxa::before{content:"";position:absolute;left:0;right:0;top:10.5px;height:1px;background:var(--line2)}.mxa u{position:absolute;top:9px;height:4px;background:var(--k);opacity:.6}
+.mxm{position:absolute;top:6px;width:10px;height:10px;margin-left:-5px;transform:rotate(45deg);border:2px solid var(--c);background:var(--bg)}.mxm.m1{background:var(--c)}.mxm.m2{top:5px;width:12px;height:11px;margin-left:-6px;transform:none;border:0;background:var(--buy);clip-path:polygon(0 0,100% 0,50% 100%)}.mxlg .mxm{position:static;display:inline-block;flex:none;margin:0}
+.mxlg .hx{width:11px;height:12.5px;clip-path:var(--hx);background:var(--muted)}
+.mxb{display:block;height:4px;margin-top:5px;background:var(--line)}.mxb i{display:block;height:4px;background:var(--k)}
+.mxp{min-width:0}.mxpi{position:relative;padding:18px 20px 22px;clip-path:var(--cut);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 75%,var(--bg1)),color-mix(in srgb,var(--c) 20%,var(--bg1)) 45%,color-mix(in srgb,var(--c) 50%,var(--bg1)))}.mxpi::before{content:"";position:absolute;inset:1.5px;clip-path:var(--cut);background:radial-gradient(75% 48% at 50% 44%,color-mix(in srgb,var(--c) 16%,transparent),transparent),var(--bg1)}.mxpi>*{position:relative}
+.mxn{padding-right:44px;font-size:13px;font-weight:600;color:var(--c)}.mxpi h2{margin:2px 0 0;font-size:22px;line-height:1.3;letter-spacing:-.03em}.mxpi h2 em{font-style:normal;color:var(--k)}.mxme{margin-top:3px;font-size:12px;color:var(--muted)}
+.mxv{display:block;width:100%;max-width:390px;margin:6px auto 0;overflow:visible}.mxv text{fill:var(--txt);text-anchor:middle;font-size:12.5px;font-weight:600}.mxv .q{fill:var(--muted);font-size:12px;font-weight:500}.mxv .p{font-size:15px;font-weight:700}.mxv .s{text-anchor:start}.mxv #mxc .q{fill:#d3d9e2}
+.mxv g[tabindex]{cursor:pointer;outline:0}.mxv .ed{transition:stroke-width .15s}.mxv g[tabindex]:hover .ed,.mxv g[tabindex]:focus-visible .ed,.mxv g[aria-pressed=true] .ed{stroke-width:3.5}
+.mxw{display:grid;gap:3px;margin-top:8px}.mxw>*{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:38px;padding:0 10px;border:0;background:none;color:var(--muted);font-size:13px;text-align:left}.mxw button:hover{background:rgba(255,255,255,.04)}.mxw [aria-pressed=true]{background:rgba(255,255,255,.07);color:var(--txt);box-shadow:inset 3px 0 var(--k)}
+.mxw i{height:9px;min-width:6px;background:linear-gradient(90deg,color-mix(in srgb,var(--k) 25%,transparent),var(--k));clip-path:polygon(0 0,calc(100% - 5px) 0,100% 50%,calc(100% - 5px) 100%,0 100%)}.mxw b{min-width:58px;text-align:right;font-size:14.5px;color:var(--txt)}
+.mxy{margin:10px 0 0;padding-left:10px;font-size:12.5px;line-height:1.55;color:var(--muted)}.mxy b{color:var(--txt)}
+.mxo{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0;padding-left:10px}.mxo .linkbtn{min-height:34px;color:var(--c);font-size:13px}
+.mxz{margin:14px 10px 0;font-size:12px;color:var(--muted)}.mxz>div:first-child{display:flex;justify-content:space-between;gap:10px}.mxz .tr{position:relative;height:6px;margin:12px 0 6px;background:linear-gradient(90deg,var(--accent),var(--gold) 60%,var(--red));opacity:.85}.mxz .tr i{position:absolute;top:-6px;width:4px;height:18px;margin-left:-2px;background:var(--txt);box-shadow:0 0 0 2px var(--bg1)}.mxz .sc{display:flex;justify-content:space-between}
+.mxbg,.mxx{display:none}
+.mxcw{overflow-x:auto;scrollbar-width:none;padding:2px 0 8px}.mxcw::-webkit-scrollbar{display:none}.mxc{--w:92px;--g:5px;width:max-content}.mxc>div{display:flex;gap:var(--g)}.mxc>div+div{margin-top:calc(var(--w)*-.2887 + var(--g)*.866)}.mxc>div.od{padding-left:calc((var(--w) + var(--g))/2)}
+.mxk{position:relative;flex:none;display:grid;justify-items:center;align-content:center;gap:0;width:var(--w);height:calc(var(--w)*1.1547);padding:0 4px;border:0;clip-path:var(--hx);background:color-mix(in srgb,var(--k) 55%,var(--line2));color:var(--txt);text-align:center}.mxk::before{content:"";position:absolute;inset:1.5px;clip-path:var(--hx);background:color-mix(in srgb,var(--k) var(--p),var(--bg2))}.mxk>*{position:relative}button.mxk:hover{filter:brightness(1.25)}.mx .mxk:focus-visible{outline:0;background:#fff;filter:brightness(1.2)}
+.mxk .mic{width:26px;height:26px;border:0;background:none;border-radius:0}.mxk span{font-size:11px;color:#c6ccd6;white-space:nowrap}.mxk b{font-size:14px;line-height:1.25}.mxk em{font-style:normal;font-size:11px;font-weight:600}
+.mxsv{padding:26px 6px;color:var(--muted);font-size:13.5px}
+.mxfe{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 28px;margin-top:18px}.mxfe div{padding:13px 0;border-top:1px solid var(--line2)}.mxfe b{display:block;font-size:14px}.mxfe span{font-size:12.5px;color:var(--muted)}
+@media(min-width:1200px){.mxgr{display:grid;grid-template-columns:minmax(0,1fr) 408px;gap:20px;align-items:start}.mxp{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;scrollbar-width:thin}.mxgr.bd>.mxl{grid-column:1;grid-row:1}.mxgr.bd>.mxcs{grid-column:2;position:sticky;top:18px}.mxc{--w:97px}}
+@media(max-width:1199px){.mxp{position:fixed;left:0;right:0;bottom:0;z-index:46;max-width:560px;margin:0 auto;max-height:88vh;overflow:auto;overscroll-behavior:contain;padding:0 8px calc(8px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .3s var(--ease),visibility 0s .3s}.mxgr.sel .mxp{transform:none;visibility:visible;transition:transform .3s var(--ease)}
+ .mxbg{display:block;position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.66);opacity:0;pointer-events:none;transition:opacity .2s}.mxgr.sel .mxbg{opacity:1;pointer-events:auto}.mxpi>.mxx{position:absolute;top:22px;right:18px;z-index:2;display:grid;place-items:center;width:40px;height:40px;border:0;background:rgba(255,255,255,.08);color:var(--txt);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}.mxx svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+ .mxgr.bd{display:flex;flex-direction:column}.mxgr.bd>.mxcs{order:-1;margin-bottom:14px;min-width:0}}
+@media(max-width:560px){.mxgd button{padding:6px 0;justify-content:center;gap:6px;font-size:15px;min-height:48px;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}.mxgd small{display:none}.mxgd svg{width:14px;height:18px}.mxpi{padding:16px 14px 20px}.mxpi h2{font-size:20px}.mxr{gap:12px;padding-right:8px}.mx1 .lb{display:none}.mx1>b:has(.l2){font-size:13px;letter-spacing:-.02em}.mxst{font-size:11px;gap:8px}.mxst div{gap:12px}.mxs button{min-height:40px}.mxv text{font-size:14px}.mxv .q{font-size:13.5px}.mxv .p{font-size:17px}.mxw>*{padding:0 6px;grid-template-columns:82px minmax(0,1fr) auto}}
+@media(prefers-reduced-motion:reduce){.mxp,.mxbg,.mxgd button,.mxr{transition:none!important}}
 .mdlg{border:1px solid var(--line2);border-radius:18px;background:var(--bg1);color:var(--txt);width:min(720px,calc(100vw - 20px));max-height:calc(100dvh - 24px);padding:0;overflow:auto;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}.mdlg::backdrop{background:rgba(0,0,0,.62)}
 .mdin{padding:18px;display:grid;gap:14px;min-width:0}.mdh{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center}.mdh .mic{width:44px;height:44px}.mdt{display:grid;min-width:0}.mdt b{font-size:17px;font-weight:700;letter-spacing:-.015em;line-height:1.35}
 .mstats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.mstats div{background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:8px 10px;display:grid;gap:1px;min-width:0}.mstats b{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -218,7 +255,7 @@ button.mrow:hover{background:rgba(255,255,255,.03)}.mrow.mp{align-items:start}.m
 .mdc{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}.mdc0{background:#9aa6ba}.mdc1{background:#7cc4e8}.mdc2{background:#4f7fd9}.mdc3{background:#b48cf0}
 .mdleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);margin-bottom:8px}.mdlk{display:inline-block;width:0;height:12px;margin-right:6px;vertical-align:-2px;border-left:2px solid}.mdlk.now,.mk.now{border-color:rgba(255,255,255,.6);border-left-style:dashed}.mdlk.new,.mk.new{border-color:var(--gold)}
 .mdst{display:grid;gap:8px}.mdsr{display:grid;grid-template-columns:52px minmax(0,1fr) 116px;gap:10px;align-items:center}.mdsr>.tiny{text-align:right}.mdtr{position:relative;height:30px;background:var(--bg2);border-radius:6px}.mdtr .ln{position:absolute;height:4px;border-radius:2px}.mdtr .mk{position:absolute;top:-3px;bottom:-3px;width:0;border-left:2px solid;margin-left:-1px;text-decoration:none}
-.tabs.mdgt{flex-wrap:wrap;overflow:visible}.mdct td{vertical-align:top}@container (max-width:520px){.mdct thead{display:none}.mdct,.mdct tbody{display:block}.mdct tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;padding:10px 2px;border-bottom:1px solid var(--line)}.mdct tr:last-child{border-bottom:0}.mdct td{display:block;padding:0;border:0;text-align:left}.mdct td:first-child{grid-column:1/-1;font-weight:600}.mdct td[data-l]::before{content:attr(data-l);display:block;font-size:11px;font-weight:400;color:var(--muted)}}@container (max-width:520px){.mdsum.mdsum4>div{grid-template-columns:minmax(0,1fr);gap:2px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.tabs.mdgt{flex-wrap:wrap;overflow:visible}.mg3 td{vertical-align:top}.tablewrap:has(>.mg3){container-type:inline-size}.mg3 td:first-child{white-space:nowrap}.mg3 td b i{display:block;font-style:normal}.mg3 .nw{white-space:nowrap}@container (max-width:520px){.mg3 thead{display:none}.mg3,.mg3 tbody{display:block}.mg3 tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}.mg3 tr:last-child{border-bottom:0}.mg3 td{display:block;padding:0;border:0}.mg3 td:first-child{grid-column:1/-1;white-space:normal}.mg3 td b i{display:inline}.mg3 td b i+i::before{content:" · "}.mg3 td[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--muted)}}.mdct td{vertical-align:top}@container (max-width:520px){.mdct thead{display:none}.mdct,.mdct tbody{display:block}.mdct tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;padding:10px 2px;border-bottom:1px solid var(--line)}.mdct tr:last-child{border-bottom:0}.mdct td{display:block;padding:0;border:0;text-align:left}.mdct td:first-child{grid-column:1/-1;font-weight:600}.mdct td[data-l]::before{content:attr(data-l);display:block;font-size:11px;font-weight:400;color:var(--muted)}}@container (max-width:520px){.mdsum.mdsum4>div{grid-template-columns:minmax(0,1fr);gap:2px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .mdtag{display:inline-block;font-size:10.5px;font-weight:600;padding:1px 7px;margin-left:6px;border-radius:6px;border:1px solid rgba(240,205,122,.35);background:rgba(240,205,122,.08);color:var(--gold);white-space:nowrap;vertical-align:1px}
 .pfr{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 16px;padding:11px 0;border-bottom:1px solid var(--line)}.pfr>b{font-size:13px;font-weight:600}.pfr>div{display:grid;gap:3px;min-width:0}.pft{justify-self:start;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:7px;background:var(--bg3);color:var(--txt)}.pft.t-ch{color:var(--gold)}.pft.t-up{color:var(--accent)}.pft.t-keep{color:var(--accent2)}.pft.t-gone{color:var(--red)}
 @container (max-width:520px){.pfr{grid-template-columns:minmax(0,1fr)}}
@@ -1283,7 +1320,7 @@ const SOUL_PRICE=[[1,600,10000,20],[601,1200,22000,50],[1201,1800,52000,100],[18
 const CHARM=[['face','얼굴 장식 선택','외모 바꾸기에서 얼굴 장식 선택. 안경은 던바튼 NPC 시몬의 의상점에서 캐릭터당 1회 구매 가능'],['fashion','패션 장비 착용','가진 것 중 희귀도가 가장 높은 것으로. [매력] 화면이 더 높은 희귀도로 교체를 추천'],['pet','동행 펫 지정',''],['ride','탈것 장착',''],['title','매력을 올려 주는 타이틀 장착',''],['check','성장 가이드 → [매력] 화면 확인','타이틀·스텔라그램·펫·탈것·패션 항목별 매력 현황에서 빠진 곳 찾기']];
 
 /* ===== 상태 ===== */
-let S={page:'class',sel:'석궁사수',fam:'all',q:'',view:'card',fav:[],all:false,rp:'all',rpa:0,rq:'',rsel:'',ca:'석궁사수',cb:'궁수',ls:8,lall:false,lh:0,lk:{},pq:'',pf:'all',pl:0,gq:'',gs:'all',wk:{},wedit:false,soul:{},charm:[],bq:'',bm:'all',br:'all',bp:'all',bc:1,bt:'x',bcur:'all',tf:'all',ptf:'all',mt:'board',mr:'pct_change_24h_desc',mc:'all',mq:'',mpf:'all',mb:'buy',mw:[],mrg:30,mgt:'잔영',mgp:'all',mgm:'use',mgs:0,rcf:'all',hb:0,vf:'all',vgg:'all',vgb:false,vgs:true};
+let S={page:'class',sel:'석궁사수',fam:'all',q:'',view:'card',fav:[],all:false,rp:'all',rpa:0,rq:'',rsel:'',ca:'석궁사수',cb:'궁수',ls:8,lall:false,lh:0,lk:{},pq:'',pf:'all',pl:0,gq:'',gs:'all',wk:{},wedit:false,soul:{},charm:[],bq:'',bm:'all',br:'all',bp:'all',bc:1,bt:'x',bcur:'all',tf:'all',ptf:'all',mt:'board',mr:'pct_change_24h_desc',mc:'all',mq:'',mpf:'all',mb:'buy',mw:[],mrg:30,mgt:'잔영',mgp:'all',mgm:'use',mgs:0,mgr:0,mgx:0,rcf:'all',hb:0,vf:'all',vgg:'all',vgb:false,vgs:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||localStorage.getItem(OLD_KEY)||'{}'))}catch(e){}
 if(S.viewv!==2){S.view='hex';S.viewv=2}
 if(!Array.isArray(S.fav))S.fav=[];S.todo=Object.assign({chars:[{id:'c1',name:'내 캐릭터'}],cur:'c1',hide:false,edit:false,k:{d:'',w:'',e:''},c:{d:{},w:{},e:{}},sig:''},S.todo&&typeof S.todo==='object'?S.todo:{});if(!Array.isArray(S.todo.chars)||!S.todo.chars.length)S.todo.chars=[{id:'c1',name:'내 캐릭터'}];if(!S.todo.chars.some(c=>c.id===S.todo.cur))S.todo.cur=S.todo.chars[0].id;if(!S.todo.k||typeof S.todo.k!=='object')S.todo.k={d:'',w:'',e:''};if(!S.todo.c||typeof S.todo.c!=='object')S.todo.c={};for(const p of ['d','w','e'])if(!S.todo.c[p]||typeof S.todo.c[p]!=='object')S.todo.c[p]={};S.todo.edit=false;{const w=S.todo.c.w;for(const k of Object.keys(w))if(k.endsWith(':w5')&&!k.startsWith('S:')){w['S:w5']=1;delete w[k]}}S.page='todo';S.pa=Object.assign({T:480,nb:2,bl:20,dn:3,c:4000,a:4000,pl:30,f:'',sh:45,col:'all'},S.pa&&typeof S.pa==='object'?S.pa:{});if(!['all','g','r','b','n','s','w'].includes(S.pa.col))S.pa.col='all';if(!['8','9','10'].includes(S.pa.st))S.pa.st='8';S.gm=Object.assign({t:'3',p:'',n:20,k:'d3',l:10,c:''},S.gm&&typeof S.gm==='object'?S.gm:{});if(!['3','2a','2b'].includes(S.gm.t))S.gm.t='3';if(!['d3','d2c1'].includes(S.gm.k))S.gm.k='d3';S.gm.n=Math.min(40,Math.max(1,+S.gm.n||20));S.gm.l=Math.min(9999,Math.max(0,+S.gm.l||0));if(!RUNES[S.sel])S.sel='석궁사수';
@@ -1520,7 +1557,7 @@ const VG=[
 ['꽃·허브','생채기꽃·가루',['생채기꽃','생채기꽃 가루'],[['band','가루 → 뛰어난·최상급 붕대'],['xchg','숀 교환(물이 든 병)']],{d:'x',b:'k'},''],
 ['꽃·허브','진정초·가루',['진정초','진정초 가루'],[['band','가루 → 최상급 속성 붕대']],{d:'x',b:'k'},''],
 ['꽃·허브','끈적 풀·가루',['끈적 풀','끈적 풀 가루'],[['band','가루 → 상급 뛰어난 붕대']],{d:'x',b:'k'},''],
-['버섯','튼튼 버섯·포자·진액',['튼튼 버섯','튼튼 버섯 포자','튼튼 버섯 진액'],[['proc','진액 → 실크(잔영·해연 장갑)']],'k',''],
+['버섯','튼튼 버섯·포자·진액',['튼튼 버섯','튼튼 버섯 포자','튼튼 버섯 진액'],[['proc','진액 → 실크(마도 저항 장갑)']],'k',''],
 ['버섯','튼튼 버섯 가루',['튼튼 버섯 가루'],[['band','기본 속성 붕대']],{d:'x',b:'k'},''],
 ['버섯','깔끔 버섯·포자·진액',['깔끔 버섯','깔끔 버섯 포자','깔끔 버섯 진액'],[['crit','진액 → 상급 치명타·궁극기 비약'],['xchg','포자 → 킬리언 교환'],['off','강화 비약·회복 물약']],'k',''],
 ['버섯','증폭 버섯·포자·진액',['증폭 버섯','증폭 버섯 포자','증폭 버섯 진액'],[['cook','진액 → 대만찬 x16'],['off','상급 강화 비약']],'l',''],
@@ -2981,6 +3018,7 @@ function pgCore(){S.cxsel='';if(cxNarrow())S.cmi=-1;const v=S.cmv==='s';
  <aside class="cxp" id="cxp" aria-label="조합 상세">${cmPane()}</aside><div class="cxbg" data-cmi="-1"></div></div>`}
 /* ===== 데이터: 장비 제작 재료 (2026-11-01) =====
    잔영·해연 장비 76종의 재료와 수량. 나오몰리 제작비 화면을 사용자가 직접 녹화·캡처한 자료(2026-11-01)에서 읽음. 화면의 총 제작비와 74건 대조 일치
+   서리·혹한 76종은 data/datasets/mado-gear-s3.json(게임 확인 2026-12-24)에서 만든 MG3을 뒤에서 붙인다
    장신구 4종은 나무위키 '마비노기 모바일/생활 스킬' 4.9 핸디크래프트 표 기준(해연 2종은 나오몰리 화면과 일치). 시세는 넣지 않음
    나오몰리 표기 4개는 거래소 품목명으로 맞춤(롱→론 엣지소드, 햄버드→핼버드, 마늘→마블 힐링 완드, 철부채→접부채). 해연은 '레시피로 제작'을 켜지 않은 기본 재료
    [등급, 이름, 분류, 재료] · 거래소 품목명은 '등급의 이름ZZ' */
@@ -3135,7 +3173,6 @@ const mdAcc=k=>k==='목걸이'||k==='반지',mdLater=()=>{clearTimeout(MD.t);MD.
 /* 가격: 같은 이름의 등급별 매물 중 가장 싼 것 */
 const mdRows=(t,n)=>(MK.gearR||{})[mkz(`${t}의 ${n}ZZ`)]||[];
 function mdBest(t,n){const L=mdRows(t,n);let b=null,st=0;for(const x of L){if(x.is_sold_out||!x.min_price)continue;st+=x.total_count||0;if(!b||x.min_price<b.min_price)b=x}return b&&{t,n,p:b.min_price,row:b,st,src:'buy'}}
-/* 제작비: 잔영·해연만(서리·혹한 재료는 공지에 일부만 있음). 재료가 모두 거래소에 있을 때만 쓴다 */
 const mdPick=(t,n)=>mdBest(t,n);
 const mdCheap=(t,L,lm)=>L.map(n=>mdPick(t,n,lm)).filter(Boolean).sort((a,b)=>a.p-b.p)[0]||null;
 /* 보유 미감정: 거래 불가 0데카, 거래 가능은 팔면 받는 금액(그 부위 가장 싼 매물×85%) */
@@ -3229,7 +3266,10 @@ function mdCalcHtml(inp,sel){return `<div class="mdband"><b>마도 저항 계산
 </section>
  <section class="mdfs" aria-labelledby="mdh2"><h3 class="mdlgd" id="mdh2"><span class="mdsn" aria-hidden="true">2</span>목표</h3><div id="mdgoal">${mdGoalHtml()}</div></section>
  <section class="mdfs" aria-labelledby="mdh3"><h3 class="mdlgd" id="mdh3"><span class="mdsn" aria-hidden="true">3</span>결과</h3><p id="mdlive" class="sr-only" aria-live="polite"></p><div id="mdres"></div></section></div>`}
-function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt=MGT.includes(S.mg3t)?S.mg3t:'무기',mgM=L=>L.map(([n,q])=>`${esc(n)} ${q}`).join(' · '),sel=(id,L,v)=>`<select id="${id}">${L.map(x=>`<option ${x===v?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
+/* 레시피 제작: 마력석·영혼석만 절반(홀수 올림). 혹한은 게임 확인(2026-12-24), 해연은 아카라이브 176809350의 게임 화면(15→8, 80→40, 강괴·가죽 그대로) */
+const mgHalf=L=>L.map(([n,q])=>[n,/(영혼석|마력석)$/.test(n)?Math.ceil(q/2):q]);
+function mg3Rows(t){const M=new Map();for(const r of MG3){if(r[0]!=='서리'||r[1]!==t)continue;const h=MG3.find(x=>x[0]==='혹한'&&x[1]===t&&x[3]===r[3]),k=JSON.stringify([r[4],h[4]]),o=M.get(k);if(o)o.k.push(r[2]);else M.set(k,{k:[r[2]],a:r[4],b:h[4]})}return [...M.values()]}
+function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt=MGT.includes(S.mg3t)?S.mg3t:'무기',mgM=L=>L.map(([n,q],i)=>`<span class="nw">${esc(n)} ${q}${i<L.length-1?' ·':''}</span>`).join(' '),sel=(id,L,v)=>`<select id="${id}">${L.map(x=>`<option ${x===v?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
  const inp=mdSlots().flatMap(([k,,c])=>Array.from({length:c},(_,i)=>{const l=k+(c>1?' '+(i+1):'');return `<div class="field"><label>${l}</label><input inputmode="numeric" data-mv="${k}" data-mx="${i}" value="${S.md.v[k][i]||''}" placeholder="0" aria-label="${l} 지금까지 얻은 가장 높은 마도 저항"></div>`})).join('');
  return `${mdCalcHtml(inp,sel)}<div class="mdband"><b>마도 저항 장비 4종</b><span>잔영 · 서리 · 해연 · 혹한</span></div><div class="panel hl"><div class="ph"><h2>종류별 감정 단계</h2><span class="tiny">감정할 때마다 붙는 마도 저항</span></div>
  <div class="mdrg" role="img" aria-label="종류별 그 외 부위 마도 저항 범위">${(()=>{const M=Math.max(...['잔영','서리','해연','혹한'].map(k=>MD_TT[k][1]));return ['잔영','서리','해연','혹한'].map(k=>{const[lo,hi,st]=MD_TT[k];return `<div class="mdrr"><span>${mdDot(k)}${k}</span><div class="mdrt"><i class="mdc mdc${MD_TY.indexOf(k)}" style="left:${(lo/M*100).toFixed(2)}%;width:${((hi-lo)/M*100).toFixed(2)}%;--st:${(st/(hi-lo)*100).toFixed(3)}%"></i></div><em>${mkn(lo)}–${mkn(hi)}</em></div>`}).join('')})()}<p class="tiny">그 외 부위 기준 · 눈금 하나가 감정 한 번 · 무기는 모두 두 배</p></div>
@@ -3239,10 +3279,10 @@ function pgMado(){const MGT=['무기','장신구','중갑','경갑','천옷'],mt
  <li>서리 최댓값(550, 무기 1,100)은 해연 최댓값(700, 무기 1,400)보다 낮습니다. 해연을 다 올렸다면 더 오르는 것은 혹한뿐입니다.</li></ul>
  ${xMore('md-tier',`<ul class="mdul hint"><li>단계 수치는 넥슨이 공개하지 않았습니다. 잔영·해연은 서로 일치하는 커뮤니티 자료 두 곳의 값입니다. 서리·혹한은 <a href="${MD3_URL}" target="_blank" rel="noopener">모비라이프 마도저항 계산기</a>(${MD3_DATE} 확인) 값이라 다른 의견으로 표시합니다. 같은 계산기의 잔영·해연 값은 위 값과 모두 같았습니다.</li><li>엠블럼 값과 '종류를 바꿔도 이어서 오른다'는 규칙(서리·혹한 포함)은 게임 확인 전입니다.</li></ul>`,'자세히 (2개 더)')}${mdS('mado','arT','arR','hsg','s3md')}</div>
  <div class="panel"><div class="ph"><h2>얻는 곳과 제작 재료</h2><span class="tiny">정리 ${MG3_DATE}</span></div>
- <div class="ch">서리·혹한 제작 재료 <span class="tiny">공지에 나온 영혼석·마력석만</span></div>
- <div class="tabs mt10">${MGT.map(k=>`<button class="tabbtn ${mt===k?'on':''}" data-mg3t="${k}">${k}</button>`).join('')}</div>
- <div class="tablewrap"><table><thead><tr><th>${mt==='무기'?'클래스 계열':'부위'}</th><th>서리의 장비</th><th>혹한의 장비</th></tr></thead><tbody>${[...new Set(MG3.filter(r=>r[1]===mt).map(r=>r[2]))].map(g=>`<tr><td><b>${esc(g)}</b></td>${['서리','혹한'].map(d=>`<td class="tiny">${mgM(MG3.find(r=>r[1]===mt&&r[2]===g&&r[0]===d)[3])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
- <p class="tiny">영혼석은 서리·혹한 모두에, 마력석은 혹한에만 씁니다. 금속·목재 같은 나머지 재료는 아직 확인하지 못했습니다.</p>
+ <div class="ch">서리·혹한 제작 재료 <span class="tiny">게임 확인 ${MG3_DATE}</span></div>
+ <div class="tabs mdgt mt10">${MGT.map(k=>`<button class="tabbtn ${mt===k?'on':''}" data-mg3t="${k}">${k}</button>`).join('')}<button class="tabbtn ${S.mgr?'on':''}" data-mgr="1" aria-pressed="${!!S.mgr}">혹한 레시피 사용</button></div>
+ <div class="tablewrap"><table class="mg3"><thead><tr><th>${mt==='무기'?'클래스':'부위'}</th><th>서리의 장비</th><th>혹한의 장비${S.mgr?' <span class="pak">레시피</span>':''}</th></tr></thead><tbody>${mg3Rows(mt).map(g=>`<tr><td><b>${g.k.map(k=>`<i>${esc(k)}</i>`).join('')}</b></td><td class="tiny" data-l="서리의 장비">${mgM(g.a)}</td><td class="tiny" data-l="혹한의 장비${S.mgr?' (레시피)':''}">${mgM(S.mgr?mgHalf(g.b):g.b)}</td></tr>`).join('')}</tbody></table></div>
+ <p class="tiny">혹한은 레시피가 있으면 마력석과 영혼석이 절반(홀수는 올림)만 들고 나머지는 그대로입니다. 서리는 레시피가 없습니다. <button class="linkbtn" data-act="mdcraft" data-t="서리">서리 장비 제작비</button> · <button class="linkbtn" data-act="mdcraft" data-t="혹한">혹한 장비 제작비</button></p>
  <div class="ch">재료를 얻는 곳</div><div class="tablewrap"><table><thead><tr><th>재료</th><th>얻는 곳</th></tr></thead><tbody>${MG3S.map(s=>`<tr><td>${esc(s[0])}${s[2]?' <span class="pak">신규</span>':''}</td><td class="tiny">${esc(s[3])}${s[4]?' · 12/21부터':''}</td></tr>`).join('')}</tbody></table></div>${mdS('s3md','n1217','enh','seal','n625','n702','n716','a714','a921')}</div>
  <div class="panel"><div class="ph"><h2>이력은 부위끼리 공유</h2><span class="tiny">게임 확인 2026-11-04</span></div>
  <ul class="mdul hint"><li>이력은 캐릭터마다 따로 쌓입니다. 부캐는 처음부터 다시 쌓아야 합니다.</li>
@@ -3389,8 +3429,8 @@ const MK_API='https://open.mabimobi.life/v1',MK_KEY='mbng_mobilife_key',MK_CACHE
 const MK_SORT=[['pct_change_24h_desc','급등'],['pct_change_24h_asc','급락'],['count_change_24h_asc','품귀'],['count_change_24h_desc','재입고']];
 const MK_CATS=['아이템','무기','방어구','장신구','도구','펫 장비','데코'],MK_TABS=[['board','시세판'],['proc','가공 수익'],['craft','장비 제작비'],['trade','교환 차익'],['watch','관심 품목']],MK_RG=[[7,'7일'],[30,'30일'],[90,'90일']];
 /* 90일보다 긴 이력은 없다(2026-11-10 실제 응답): interval=week 14점(91일)·interval=month 4점(7/31부터)·days=180은 400 오류. 그래서 '전체' 기간 탭은 두지 않는다 */
-const MK={list:[],name:{},seen:{},at:0,upd:'',err:'',busy:false,bad:false,calls:[],pause:0,q:new Map(),h:new Map(),t:0,sel:0,run:0,view:null,gear:{},co:new Set(),liq:{},liqBusy:false,rows:new Map(),rid:0,vars:new Map(),lv:new Set(),cq:new Map(),wt:0,nw:0,selR:null,selV:null,selOK:null,selT:null};
-if(!MK_TABS.some(x=>x[0]===S.mt))S.mt='board';if(!MK_SORT.some(x=>x[0]===S.mr))S.mr=MK_SORT[0][0];if(S.mc!=='all'&&!MK_CATS.includes(S.mc))S.mc='all';if(S.mpf!=='all'&&!PFAC.includes(S.mpf))S.mpf='all';if(!['buy','own'].includes(S.mb))S.mb='buy';if(!MK_RG.some(x=>x[0]===S.mrg))S.mrg=30;if(!Array.isArray(S.mw))S.mw=[];if(typeof S.mq!=='string')S.mq='';if(!['잔영','해연'].includes(S.mgt))S.mgt='잔영';if(!['all','무기','방어구','장신구'].includes(S.mgp))S.mgp='all';if(!['use','sell'].includes(S.mgm))S.mgm='use';S.mgs=S.mgs?1:0;
+const MK={list:[],name:{},seen:{},at:0,upd:'',err:'',busy:false,bad:false,calls:[],pause:0,q:new Map(),h:new Map(),t:0,sel:0,run:0,view:null,gear:{},pk:{},cw:null,cm:null,sh:false,liq:{},liqBusy:false,rows:new Map(),rid:0,vars:new Map(),lv:new Set(),cq:new Map(),wt:0,nw:0,selR:null,selV:null,selOK:null,selT:null};
+if(!MK_TABS.some(x=>x[0]===S.mt))S.mt='board';if(!MK_SORT.some(x=>x[0]===S.mr))S.mr=MK_SORT[0][0];if(S.mc!=='all'&&!MK_CATS.includes(S.mc))S.mc='all';if(S.mpf!=='all'&&!PFAC.includes(S.mpf))S.mpf='all';if(!['buy','own'].includes(S.mb))S.mb='buy';if(!MK_RG.some(x=>x[0]===S.mrg))S.mrg=30;if(!Array.isArray(S.mw))S.mw=[];if(typeof S.mq!=='string')S.mq='';if(!MD_TY.includes(S.mgt))S.mgt='잔영';if(!['all','무기','방어구','장신구'].includes(S.mgp))S.mgp='all';if(!['use','sell'].includes(S.mgm))S.mgm='use';S.mgs=S.mgs?1:0;
 const mkk=()=>{try{return localStorage.getItem(MK_KEY)||''}catch(e){return ''}};
 const mkz=s=>String(s).replace(/\s+/g,''),mkn=n=>n==null?'—':Number(n).toLocaleString('ko-KR');
 const mkp=v=>v==null?'—':(v>0?'▲ ':v<0?'▼ ':'')+(Math.abs(v)>=1000?Math.round(Math.abs(v)).toLocaleString('ko-KR'):Math.abs(v).toFixed(1))+'%';
@@ -3424,6 +3464,9 @@ async function mkGet(p,bg){
 async function mkPins(bg){for(const p of S.mw){const x=MK.seen[p.k];if(x&&Date.now()-x._t<MK_TTL&&MK.vars.has(p.k))continue;await mkVars(p.k,p.n,bg)}}
 async function mkLoad(force,bg){if(!mkk()||MK.busy||MK.bad||(!force&&Date.now()-MK.at<MK_TTL))return;MK.busy=true;mkPaintStat();
  try{const R=[];let upd='';for(let o=0;;o+=100){const j=await mkGet(`/market/prices?parent_category=${encodeURIComponent('아이템')}&limit=100&offset=${o}`,bg);R.push(...j.data);upd=j.last_updated_at||upd;if(j.data.length<100)break}
+  /* 제작 재료인데 '아이템' 분류에 없으면 분류 없이 이름으로 한 번 더 찾는다 */
+  const no=k=>MG3S.filter(m=>m[1]===k&&!R.some(x=>mkz(x.name)===mkz(m[0]))).map(m=>mkz(m[0]));
+  for(const k of ['영혼석','마력석']){const w=no(k);if(w.length)R.push(...(await mkGet(`/market/prices?search=${encodeURIComponent(k)}&limit=100`,bg)).data.filter(x=>w.includes(mkz(x.name))))}
   MK.at=Date.now();MK.upd=upd;MK.err='';mkSetList(R);try{localStorage.setItem(MK_CACHE,JSON.stringify({at:MK.at,upd,list:R}))}catch(e){}
   await mkPins(bg)}catch(e){MK.err=e.message}finally{MK.busy=false;mkPaint()}}
 /* 무기·방어구·장신구는 같은 kind_id로 ★ 등급별 매물 여러 행이 오지만 ★ 값이 없고, 이력은 kind_id로만 조회되며 그중 한 등급만 따라간다(2026-11-03 확인).
@@ -3455,37 +3498,97 @@ setInterval(mkTick,3e4);document.addEventListener('visibilitychange',mkTick);
 async function mkConnect(){const el=$('mkk'),m=$('mkm'),v=(el&&el.value||'').trim();if(!/^ml_[\w-]+$/.test(v)){m.textContent='ml_로 시작하는 API 키를 붙여넣어 주세요.';return}m.textContent='키를 확인하는 중입니다.';
  try{const r=await fetch(MK_API+'/market/categories',{headers:{Authorization:'Bearer '+v}});if(!r.ok)throw new Error(r.status===401||r.status===403?'키가 거부되었습니다. 모비라이프에서 키를 다시 확인해 주세요.':`연결하지 못했습니다(${r.status}).`);
   try{localStorage.setItem(MK_KEY,v)}catch(e){throw new Error('이 브라우저에 키를 저장하지 못했습니다. 비공개 창이면 일반 창에서 시도해 주세요.')}MK.bad=false;MK.err='';MK.at=0;render()}catch(e){m.textContent=e.message==='Failed to fetch'?'모비라이프에 연결하지 못했습니다. 네트워크를 확인해 주세요.':e.message}}
-function mkOff(){if(!confirm('이 브라우저에서 API 키와 저장된 시세를 지울까요?'))return;try{localStorage.removeItem(MK_KEY);localStorage.removeItem(MK_CACHE)}catch(e){}Object.assign(MK,{list:[],name:{},seen:{},at:0,upd:'',err:'',bad:false,view:null,gear:{}});MK.co.clear();MK.q.clear();MK.h.clear();MK.vars.clear();MK.lv.clear();MK.cq.clear();MK.rows.clear();render()}
+function mkOff(){if(!confirm('이 브라우저에서 API 키와 저장된 시세를 지울까요?'))return;try{localStorage.removeItem(MK_KEY);localStorage.removeItem(MK_CACHE)}catch(e){}Object.assign(MK,{list:[],name:{},seen:{},at:0,upd:'',err:'',bad:false,view:null,gear:{}});MK.pk={};MK.q.clear();MK.h.clear();MK.vars.clear();MK.lv.clear();MK.cq.clear();MK.rows.clear();render()}
 const mkHit=p=>{const x=mkPx(p.k);return !!(p.t&&x&&x.min_price&&(p.d==='up'?x.min_price>=p.t:x.min_price<=p.t))};
 const mkStat=()=>MK.busy?'시세를 갱신하는 중입니다.':MK.upd?`시세 기준 ${mkTime(MK.upd)} · 10분마다 갱신 · 단위 데카`:'시세를 불러오는 중입니다.';
-const mkTabs=()=>{const h=S.mw.filter(mkHit).length;return MK_TABS.map(([k,l])=>`<button class="tabbtn ${S.mt===k?'on':''}" data-mt="${k}">${l}${k==='watch'&&S.mw.length?` ${S.mw.length}`:''}${k==='watch'&&h?` · 도달 ${h}`:''}</button>`).join('')};
+const mkTabs=()=>{const h=S.mw.filter(mkHit).length;return MK_TABS.map(([k,l])=>`<button data-mt="${k}"${S.mt===k?' aria-current="page"':''}>${l}${k==='watch'&&S.mw.length?` ${S.mw.length}`:''}${k==='watch'&&h?` · 도달 ${h}`:''}</button>`).join('')};
 const mkErr=()=>MK.err?`<div class="notice mknote">${esc(MK.err)}${MK.bad?' <button class="linkbtn" data-mkc="off">키 다시 연결</button>':''}</div>`:'';
 const mkAlert=()=>{const L=S.mw.filter(mkHit);return L.length?`<div class="notice mknote"><b>목표가 도달</b>${L.map(p=>`<button class="linkbtn" data-mi="${Number(p.k)}">${esc(mkName(p.n))} ${mkn(mkPx(p.k).min_price)}</button>`).join('')}</div>`:''};
 function mkPaintStat(){if($('mstat'))$('mstat').textContent=mkStat()}
-function mkPaintRes(){if($('mres'))$('mres').innerHTML=mkRes();mkLiqRun()}
+/* 다시 그려도 초점과 상세 스크롤을 지킨다 */
+function mkRedraw(){const m=$('mres');if(!m)return;const a=document.activeElement,k=m.contains(a)&&[...a.attributes].find(t=>/^data-(cs|cw|cm|mi)$/.test(t.name)),y=$('mxp')?$('mxp').scrollTop:0;m.innerHTML=mkRes();if($('mxp'))$('mxp').scrollTop=y;if(k)m.querySelector(`[${k.name}="${CSS.escape(k.value)}"]`)?.focus({preventScroll:true})}
+function mkPaintRes(){mkRedraw();mkLiqRun()}
+/* 거르기 단추: 전체를 다시 그린 뒤 누른 단추로 초점을 돌린다 */
+function mkRr(el){const a=[...el.attributes].find(t=>t.name.startsWith('data-m'));save();render();document.querySelector(`#page [${a.name}="${CSS.escape(a.value)}"]`)?.focus({preventScroll:true})}
+matchMedia('(min-width:1200px)').addEventListener('change',()=>{if(S.page==='market')mkRedraw()});
+/* 장비 등급 색과 영혼석·마력석 색(게임 아이콘 색에 맞춤) */
+const MX_G={잔영:'#c3a6f7',서리:'#8fdcf2',해연:'#6ea8ff',혹한:'#b4d2ff'},MX_S={망령:'#b087f5',원념:'#9a7cf0',야생:'#7fd67a',삼림:'#5fd08a',파동:'#58c6ee',공명:'#6aa9f7',복수:'#f5a55a',모독:'#e8b64f',동토:'#b9d4f5',한파:'#dbe9fb',포식:'#5f94ff',허상:'#ff8a4a',심해:'#e77fd0',복종:'#ff7d92',탐닉:'#f27fd8',망집:'#9b8cff'};
+const mxCol=a=>{const m=a.match(/^(..)의 .*석$/);return m?MX_S[m[1]]||'#a9c4f0':/괴$/.test(a)?'#aab4c4':/목재/.test(a)?'#c99a6b':/가죽/.test(a)?'#c98363':/^세공된/.test(a)?'#f0808f':'#c9c3b4'};
+const mxGem=(x,y,c,z=1)=>`<g transform="translate(${x} ${y}) scale(${z})"><path d="M0-13L8-5 6 9 0 13-6 9-8-5z" fill="${c}" fill-opacity=".45"/><path d="M0-13L8-5 2-3zM2-3L6 9 0 13z" fill="${c}"/><path d="M0-13L-8-5 2-3z" fill="#fff" fill-opacity=".55"/></g>`;
+const mxPts=(x,y,r)=>[0,1,2,3,4,5].map(i=>{const a=Math.PI/3*i-Math.PI/2;return (x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ');
+/* 재료 아이콘: 시세에 온 게임 아이콘, 없으면 도형 */
+const mxImg=(x,a,cx,cy,z)=>{const u=String(x&&x.icon_url||'');return /^https:\/\/cdn\.mabimobi\.life\//.test(u)?`<image href="${esc(u)}" x="${cx-z/2}" y="${cy-z/2}" width="${z}" height="${z}"/>`:mxGem(cx,cy,mxCol(a),z/30)};
+const mxHex=(p,k)=>`<span class="mxh" style="--k:${k};--p:${p==null?0:Math.min(100,Math.abs(Math.round(p*100)))}%"><b>${p==null?'—':(p<0?'−':'')+Math.abs(Math.round(p*100))+'%'}</b></span>`,mxIc=(x,k='var(--c)')=>`<span class="mxh" style="--k:${k}">${mkIcon(x)}</span>`;
+/* 가격 자: V=[표식 종류, 값], 가장 큰 값을 오른쪽 끝에 둔다. seg는 두 값 사이를 칠한다 */
+const mxAx=(V,seg)=>{const m=Math.max(...V.map(v=>v[1]),1),f=v=>`calc(7px + (100% - 14px)*${(Math.max(0,v)/m).toFixed(4)})`;return `<span class="mxa" aria-hidden="true">${seg?`<u style="left:${f(Math.min(...seg))};width:calc((100% - 14px)*${((Math.max(...seg)-Math.max(0,Math.min(...seg)))/m).toFixed(4)})"></u>`:''}${V.map(([k,v])=>`<i class="mxm m${k}" style="left:${f(v)}"></i>`).join('')}</span>`};
+const mxLg=L=>`<div class="mxlg">${L.map(([k,t])=>`<span><i class="${k==='h'?'hx':'mxm m'+k}"></i>${t}</span>`).join('')}</div>`;
+const mxSeg=(k,a,l)=>`<div class="mxs" role="group" aria-label="${l}">${a.map(([v,t])=>`<button data-${k}="${esc(v)}" aria-pressed="${String(S[k])===String(v)}">${esc(t)}</button>`).join('')}</div>`;
+const mxWait=()=>'<div class="mxsv" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div>',mxNo=t=>`<div class="mxsv">${t}</div>`;
+/* 목록과 상세. 고른 줄은 MK.pk[탭]에 두고, 넓은 화면은 오른쪽 고정, 좁은 화면은 아래 창으로 보인다 */
+const mxPick=(t,L)=>L.find(o=>o.id===MK.pk[t])||L[0];
+const mxTwo=(list,pane)=>`<div class="mxgr${MK.sh?' sel':''}" id="mxg"><section class="mxl" aria-label="목록">${list}</section><aside class="mxp" id="mxp" aria-label="고른 항목 자세히">${pane}</aside><div class="mxbg" data-csx="1"></div></div>`;
+const mxPane=(k,h)=>`<div class="mxpi" style="--k:${k}"><button class="mxx" data-csx="1" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>${h}</div>`;
+const mxWay=(L,on)=>{const m=Math.max(...L.map(x=>x[1]||0),1);return `<div class="mxw">${L.map(([l,v,k,i])=>{const h=`<span>${l}</span>${v==null?'<span></span>':`<i style="width:${(Math.max(0,v)/m*100).toFixed(1)}%"></i>`}<b>${v==null?'매물 없음':mkn(Math.round(v))}</b>`;return i==null?`<div style="--k:${k}">${h}</div>`:`<button data-cw="${i}" style="--k:${k}" aria-pressed="${i===on}">${h}</button>`}).join('')}</div>`};
+const mxPaneOf=()=>S.mt==='craft'?mkCraftPane():S.mt==='proc'?mkProcPane():mkTradePane();
+function mxSel(id,open){MK.pk[S.mt]=id;MK.cw=null;MK.cm=null;document.querySelectorAll('#mres [data-cs]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cs===id));$('mxp').innerHTML=mxPaneOf();$('mxp').scrollTop=0;if(open&&innerWidth<1200)mxSheet(true)}
+function mxSheet(on){MK.sh=on;$('mxg')?.classList.toggle('sel',on);if(on)document.querySelector('#mxp .mxx')?.focus({preventScroll:true});else document.querySelector('#mres [data-cs][aria-pressed=true]')?.focus({preventScroll:true})}
+const mxRp=()=>{const a=document.activeElement,k=a&&$('mxp').contains(a)&&[...a.attributes].find(t=>/^data-c[wm]$/.test(t.name)),y=$('mxp').scrollTop;$('mxp').innerHTML=mxPaneOf();$('mxp').scrollTop=y;if(k)$('mxp').querySelector(`[${k.name}="${k.value}"]`)?.focus({preventScroll:true})};
 function mkPaint(){mkPaintStat();if($('merr'))$('merr').innerHTML=mkErr()+mkAlert();if($('mtabs'))$('mtabs').innerHTML=mkTabs();mkPaintRes();if(S.page==='proc'&&$('plist'))$('plist').innerHTML=procList();if(S.page==='barter'&&$('blist'))$('blist').innerHTML=S.bt==='g'?shopList():barterList();if(S.page==='barter'&&$('bbest'))$('bbest').innerHTML=bBest();if(S.page==='mado')mdPaint();mkLiqRun()}
-function mkRow(x,m){const c=m==='c'?x.count_change_24h:x.pct_change_24h,so=x.is_sold_out||!x.min_price;
- return `<button class="mrow" data-mi="${Number(x.kind_id)}" data-mr="${x._r}">${mkIcon(x)}<span class="mn"><b>${esc(mkName(x.name))}</b><span class="tiny">${esc(x.parent_category)} · ${so?'품절':'재고 '+mkn(x.total_count)}</span></span><span class="mv"><b>${so?'품절':mkn(x.min_price)}</b><span class="mch ${mkc(c)}">${m==='c'?'재고 ':''}${mkp(c)}</span></span></button>`}
-function mkStrip(){const o=n=>/영혼석$/.test(n)?0:/마력석$/.test(n)?1:2,L=MK.list.filter(x=>/(영혼석|마력석|용비늘)$/.test(x.name)).sort((a,b)=>o(a.name)-o(b.name)||a.name.localeCompare(b.name,'ko'));if(!L.length)return '';
- return `<div class="panel"><div class="ph"><h2>장비 제작 재료</h2><span class="tiny">영혼석 · 마력석 · 용비늘 최저가와 24시간 변화</span></div><div class="mstrip">${L.map(x=>`<button class="mcell" data-mi="${Number(x.kind_id)}">${mkIcon(x)}<span class="mn"><b>${esc(x.name)}</b><span class="mcv"><i>${mkn(x.min_price)}</i><span class="mch ${mkc(x.pct_change_24h)}">${mkp(x.pct_change_24h)}</span></span></span></button>`).join('')}</div></div>`}
-function mkBoardHtml(){const q=S.mq.trim(),m=S.mr.startsWith('count')?'c':'p',lab=MK_SORT.find(s=>s[0]===S.mr)[1];
- const body=!MK.view?'<div class="empty" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div>':MK.view.length?`<div class="mlist">${MK.view.map(x=>mkRow(x,q?'p':m)).join('')}</div>`:'<div class="empty">조건에 맞는 품목이 없습니다.</div>';
- return `${q?'':mkStrip()}<div class="panel"><div class="ph"><h2>${q?`'${esc(q)}' 검색 결과`:`${lab} 상위 30`}</h2><span class="tiny">${q?`${MK.view?MK.view.length:0}개 · 24시간 변화`:`매물 ${MK_MINC}개 이상 · 24시간 ${m==='c'?'재고':'가격'} 변화 기준`}</span></div>${body}</div>`}
+/* 변화 막대는 로그 눈금: 수천 %짜리 한 건 때문에 나머지가 안 보이지 않게 한다 */
+function mkRow(x,m,mx){const c=m==='c'?x.count_change_24h:x.pct_change_24h,so=x.is_sold_out||!x.min_price,k=!c?'var(--subtle)':c>0?'var(--red)':'var(--accent2)';
+ return `<button class="mxr" data-mi="${Number(x.kind_id)}" data-mr="${x._r}" style="--k:${k}">${mxIc(x)}<span><span class="mx1"><b>${esc(mkName(x.name))}</b><span><b style="color:var(--txt)">${so?'품절':mkn(x.min_price)}</b></span></span><span class="mx2"><span>${esc(x.parent_category)} · ${so?'품절':'재고 '+mkn(x.total_count)}</span><span class="mch ${mkc(c)}">${m==='c'?'재고 ':''}${mkp(c)}</span></span><span class="mxb" aria-hidden="true"><i style="width:${(Math.log1p(Math.abs(c||0))/mx*100).toFixed(1)}%"></i></span></span></button>`}
+/* 제작 재료 벌집: 칸 색은 24시간 가격 변화(빨강 오름·파랑 내림, 30%에서 가장 진함) */
+function mkStrip(){const o=n=>/영혼석$/.test(n)?0:/마력석$/.test(n)?1:2,L=MK.list.filter(x=>/(영혼석|마력석|용비늘)$/.test(x.name)).map(x=>({n:x.name,x})).concat(MG3S.filter(m=>!mkFind(m[0])).map(m=>({n:m[0]}))).sort((a,b)=>o(a.n)-o(b.n)||a.n.localeCompare(b.n,'ko'));if(!MK.list.length||!L.length)return '';
+ const cell=({n,x})=>{const s=n.replace('의 ',' ').replace(/^마력 깃든 /,''),c=x&&x.pct_change_24h||0,st=`style="--k:${!c?'var(--muted)':c>0?'var(--red)':'var(--accent2)'};--p:${Math.round(Math.min(1,Math.abs(c)/30)*42)}%"`;return x?`<button class="mxk" data-mi="${Number(x.kind_id)}" ${st} aria-label="${esc(n)} ${mkn(x.min_price)}, 24시간 ${mkp(c)}">${mkIcon(x)}<span>${esc(s)}</span><b>${x.min_price?mkn(x.min_price):'품절'}</b><em class="${mkc(c)}">${mkp(c)}</em></button>`:`<div class="mxk" ${st}><span>${esc(s)}</span><b>—</b><em>시세 없음</em></div>`};
+ const R=[];if(matchMedia('(min-width:1200px)').matches)for(let i=0,k=0;i<L.length;k++){const n=k%2?3:4;R.push(L.slice(i,i+n));i+=n}else{const h=Math.ceil(L.length/2);R.push(L.slice(0,h),L.slice(h))}
+ return `<section class="mxcs" aria-label="장비 제작 재료 시세"><div class="mxhd"><h2>장비 제작 재료</h2><span>빨강 오름 · 파랑 내림, 24시간</span></div><div class="mxcw"><div class="mxc">${R.map((r,i)=>`<div class="${i%2?'od':''}">${r.map(cell).join('')}</div>`).join('')}</div></div></section>`}
+function mkBoardHtml(){const q=S.mq.trim(),m=!q&&S.mr.startsWith('count')?'c':'p',lab=MK_SORT.find(s=>s[0]===S.mr)[1],V=MK.view||[],mx=Math.max(...V.map(x=>Math.log1p(Math.abs((m==='c'?x.count_change_24h:x.pct_change_24h)||0))),.01);
+ const list=`<section class="mxl" aria-label="시세 순위"><div class="mxhd"><h2>${q?`'${esc(q)}' 검색 결과`:`${lab} 상위 30`}</h2><span>${q?`${V.length}개 · 24시간 가격 변화`:`매물 ${MK_MINC}개 이상 · 24시간 ${m==='c'?'재고':'가격'} 변화`}</span></div>${!MK.view?mxWait():V.length?V.map(x=>mkRow(x,m,mx)).join('')+'<p class="tiny mt10">막대는 변화 크기입니다(로그 눈금).</p>':mxNo('조건에 맞는 품목이 없습니다.')}</section>`;
+ const st=q?'':mkStrip();return st?`<div class="mxgr bd">${st}${list}</div>`:list}
+/* 흐름 그림: 재료 → 결과물. 띠 굵기가 재료비 비중이고, 점선은 값을 0으로 본 재료 */
+function mxFlow(M,o){const n=M.length,H=Math.max(140,n*68+8),T=M.reduce((t,m)=>t+m.v,0)||1,cy=H/2,cut=a=>a.length>11?a.slice(0,10)+'…':a;let y0=cy-26,h='';
+ M.forEach((m,i)=>{const y=(H-n*68)/2+34+i*68,w=m.v?Math.max(2,m.v/T*52):2,ty=m.v?y0+w/2:cy;if(m.v)y0+=w;h+=`<path d="M60 ${y}C190 ${y} 200 ${ty} 286 ${ty}" fill="none" stroke="${mxCol(m.a)}" stroke-width="${w.toFixed(1)}" stroke-opacity=".34"${m.v?'':' stroke-dasharray="3 6"'}/>`});
+ M.forEach((m,i)=>{const y=(H-n*68)/2+34+i*68,c=mxCol(m.a);h+=`<g ${m.x?`tabindex="0" role="button" data-mi="${Number(m.x.kind_id)}"`:'role="img"'} aria-label="${esc(m.a)} ${m.c}개, ${m.v?mkn(m.v):'직접 모음'}"><polygon class="ed" points="${mxPts(32,y,30)}" fill="#14171d" stroke="${c}" stroke-width="1.6"/>${mxImg(m.x,m.a,32,y,32)}<text class="s" x="70" y="${y-3}" stroke="#111318" stroke-width="4" paint-order="stroke">${esc(cut(m.a))}</text><text class="q s" x="70" y="${y+15}" stroke="#111318" stroke-width="4" paint-order="stroke">${m.c}개 · ${m.v?mkn(m.v):'직접 모음'}</text></g>`});
+ return `<svg class="mxv" viewBox="0 0 400 ${H}" role="group" aria-label="재료에서 결과물로">${h}<g tabindex="0" role="button" data-mi="${Number(o.x.kind_id)}" aria-label="${esc(o.n)} ${o.q}개, ${mkn(o.v)}"><polygon class="ed" points="${mxPts(338,cy,60)}" fill="color-mix(in srgb,var(--k) 15%,#14171d)" stroke="var(--k)" stroke-width="2.4"/>${mxImg(o.x,o.n,338,cy-24,34)}<text x="338" y="${cy+9}"${o.n.length>7?' style="font-size:11px"':''}>${esc(o.n.length>10?o.n.slice(0,9)+'…':o.n)}</text><text class="p" x="338" y="${cy+29}">${mkn(o.v)}</text></g></svg>`}
+/* 팔릴까? 지금 재고가 빠지는 데 걸리는 날(평균 머묾)을 등록 기간 72시간 위에 표시 */
+const mxLiq=(s,t)=>s?`<div class="mxz"><div><span>판매 <b class="${mkLiqLab(s)[1]}">${mkLiqLab(s)[0]}</b></span><span>평균 ${s.w===Infinity?'—':s.w.toFixed(1)+'일'} 머묾</span></div><div class="tr" aria-hidden="true"><i style="left:${Math.min(100,(s.w===Infinity?3:s.w)/3*100).toFixed(1)}%"></i></div><div class="sc" aria-hidden="true"><span>바로 팔림</span><span>3일 뒤 등록 만료</span></div><div>재고 ${mkCompact(s.stock)}${s.tr==null?'':` · 30일 전보다 ${mkp(s.tr)}`} · ${s.flat?'30일 가격 고정':'가격 변동'}</div></div>`:`<p class="mxy">${t}</p>`;
 const mkOwn=()=>S.mb==='own';
-function mkProcData(){const O=[];for(const r of PROC){const [n,q]=mkPit(r[2]),p=mkFind(n);if(!p||!p.min_price)continue;const ms=r[3].split(' + ').map(mkPit).map(([a,c])=>({a,c,x:mkFind(a)})),paid=ms.filter(m=>m.x&&m.x.min_price),free=ms.filter(m=>!(m.x&&m.x.min_price)),sale=q*p.min_price,buy=paid.reduce((t,m)=>t+m.c*m.x.min_price,0);O.push({r,n,q,p,paid,free,sale,buy,net:mkOwn()?(sale-buy)*(1-MK_FEE):sale*(1-MK_FEE)-buy})}return O.sort((a,b)=>b.net-a.net)}
-function mkProcRow(o,top){const lst=(L,f)=>L.map(f).join(' + '),s=mkLiqOf(o.p);
- return `<button class="mrow mp" data-mi="${Number(o.p.kind_id)}">${mkIcon(o.p)}<span class="mn"><b>${esc(o.n)} <em>x${o.q}</em></b><span class="tiny">${o.r[0]} 가공 Lv.${o.r[1]}</span><span class="tiny">판매 ${mkn(o.sale)}${o.paid.length?` · ${mkOwn()?'보유 재료 가치':'구매 재료'} ${mkn(o.buy)} (${esc(lst(o.paid,m=>`${m.a} x${m.c}`))})`:''}${o.free.length?` · 직접 ${esc(lst(o.free,m=>`${m.a} x${m.c}`))}`:''}${!mkOwn()&&o.buy>o.sale?' · 완성품을 사는 편이 저렴':''}</span><span class="tiny">${s?mkLiqText(s):`${top?'판매 위험 확인 중 · ':''}재고 ${mkn(o.p.total_count)} · 24시간 재고 ${mkp(o.p.count_change_24h)}`}</span></span><span class="mv"><b class="${o.net>=0?'mpos':'mneg'}">${mksg(o.net)}</b><span class="tiny">1회 순이익</span></span></button>`}
-function mkProcHtml(){if(!MK.list.length)return '<div class="panel"><div class="empty" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div></div>';const A=mkProcData(),L=A.filter(o=>S.mpf==='all'||o.r[0]===S.mpf),w=L.filter(o=>o.net>=0).length,T=new Set(mkProcTop().map(o=>o.r));
- return `<div class="panel"><div class="ph"><h2>가공 수익 ${L.length}개</h2><span class="tiny">이익 ${w} · 손해 ${L.length-w}</span></div><p class="hint">결과물이 거래소에 있는 레시피만 계산합니다. 수수료 15%를 뺐고, 거래소에 없는 재료는 직접 모은다고 보고 0으로 넣었습니다. 가공 시간은 시설 레벨별 자료가 없어 빠져 있습니다. 결과물이 거래소에 없는 ${PROC.length-A.length}개는 제외했습니다.</p><p class="hint">순이익은 결과물이 팔렸을 때의 값입니다. 거래소 등록 기간이 72시간이라 재고가 많은 품목은 안 팔리고 돌아올 수 있습니다. 순이익 상위 5건은 재고 이력으로 판매 위험을 보여 줍니다.</p><p class="tiny">${MK_LIQ_TIP}</p>${L.length?`<div class="mlist one">${L.map(o=>mkProcRow(o,T.has(o.r))).join('')}</div>`:'<div class="empty">이 시설의 레시피는 결과물이 거래소에 없습니다.</div>'}</div>`}
+function mkProcData(){const O=[];for(const r of PROC){const [n,q]=mkPit(r[2]),p=mkFind(n);if(!p||!p.min_price)continue;const ms=r[3].split(' + ').map(mkPit).map(([a,c])=>({a,c,x:mkFind(a)})),paid=ms.filter(m=>m.x&&m.x.min_price),free=ms.filter(m=>!(m.x&&m.x.min_price)),sale=q*p.min_price,buy=paid.reduce((t,m)=>t+m.c*m.x.min_price,0);O.push({r,id:r[2]+'|'+r[3],ms,n,q,p,paid,free,sale,buy,net:mkOwn()?(sale-buy)*(1-MK_FEE):sale*(1-MK_FEE)-buy})}return O.sort((a,b)=>b.net-a.net)}
+/* 받는 돈 = 판매액 − 수수료, 들인 돈 = 받는 돈 − 순이익. 이미 가진 재료는 팔았을 때 받는 돈으로 본다 */
+const mxNet=(net,got)=>({got,out:got-net,p:Math.max(got,got-net)?net/Math.max(got,got-net):0,k:net>=0?'var(--accent)':'var(--red)'});
+const mxRow2=(o,id,on,name,sub,net,got)=>{const z=mxNet(net,got);return `<button class="mxr" data-cs="${esc(id)}" aria-pressed="${on}" style="--k:${z.k}">${mxHex(z.p,z.k)}<span><span class="mx1"><b>${name}</b><span><i class="lb">${net>=0?'이익':'손해'}</i><b>${mksg(net)}</b></span></span><span class="mx2"><span>${sub}</span></span>${mxAx([[0,z.out],[2,got]],[z.out,got])}</span></button>`};
+const mkProcL=()=>mkProcData().filter(o=>S.mpf==='all'||o.r[0]===S.mpf);
+function mkProcPane(){const o=mxPick('proc',mkProcL());if(!o)return '';const got=o.sale*(1-MK_FEE),z=mxNet(o.net,got),own=mkOwn(),top=mkProcTop().some(t=>t.id===o.id);
+ return mxPane(z.k,`<div class="mxn">${esc(o.r[0])} 가공 Lv.${o.r[1]}</div><h2>${esc(o.n)} ${o.q}개를 만들면<br><em>${mkn(Math.abs(Math.round(o.net)))}</em> ${o.net>=0?'이익':'손해'}</h2>${mxFlow(o.ms.map(m=>({...m,v:m.x&&m.x.min_price?m.c*m.x.min_price:0})),{x:o.p,n:o.n,q:o.q,v:o.sale})}${mxWay([[own?'재료를 팔면':'재료비',z.out,'var(--c)'],['받는 돈',got,'var(--buy)']])}<p class="mxy">받는 돈은 수수료 15%를 뺀 값입니다.${!own&&o.buy>o.sale?' 완성품을 사는 편이 만드는 것보다 쌉니다.':''}</p>${mxLiq(mkLiqOf(o.p),top?'판매 위험을 확인하는 중입니다.':`재고 ${mkn(o.p.total_count)} · 24시간 재고 ${mkp(o.p.count_change_24h)}`)}`)}
+function mkProcHtml(){if(!MK.list.length)return mxWait();const A=mkProcData(),L=mkProcL(),w=L.filter(o=>o.net>=0).length,cur=mxPick('proc',L);if(!L.length)return mxNo('이 시설의 레시피는 결과물이 거래소에 없습니다.');
+ return mxTwo(`<div class="mxhd"><h2>가공 수익 ${L.length}개</h2><span>이익 ${w} · 손해 ${L.length-w}</span></div>${mxLg([[0,mkOwn()?'재료를 팔면':'재료비'],[2,'받는 돈'],['h','남는 비율']])}${mxSplit(L,o=>o.net>=0,o=>mxRow2(o,o.id,o===cur,`${esc(o.n)} <em>x${o.q}</em>`,`${esc(o.r[0])} Lv.${o.r[1]} · ${esc(o.ms.map(m=>m.a).join(', '))}`,o.net,o.sale*(1-MK_FEE)),'mk-ploss')}${xMore('mk-proc',`<p class="tiny">결과물이 거래소에 있는 레시피만 1회 기준으로 계산합니다. 수수료 15%를 뺐고, 거래소에 없는 재료는 직접 모은다고 보고 0으로 넣었습니다. 가공 시간은 시설 레벨별 자료가 없어 빠져 있습니다. 결과물이 거래소에 없는 ${PROC.length-A.length}개는 제외했습니다.</p><p class="tiny">순이익은 결과물이 팔렸을 때의 값입니다. 등록 기간이 72시간이라 재고가 많은 품목은 안 팔리고 돌아올 수 있습니다. 순이익 상위 5건은 재고 이력으로 판매 위험을 보여 줍니다. ${MK_LIQ_TIP}</p>`,'계산 기준')}`,mkProcPane())}
 const mkGn=r=>mkz(`${r[0]}의 ${r[1]}ZZ`),mkSoul=n=>/(영혼석|마력석)$/.test(n);
-function mkCraftData(){const O=[];for(const r of CRAFT){if(r[0]!==S.mgt||(S.mgp!=='all'&&r[2]!==S.mgp))continue;const g=MK.gear[mkGn(r)],ms=r[3].split(' + ').map(mkPit).map(([a,c])=>{const x=mkFind(a),on=!!(x&&x.min_price);return{a,c,x,on,inc:on&&(!S.mgs||mkSoul(a)),sum:on?c*x.min_price:0}}),cost=ms.reduce((t,m)=>t+(m.inc?m.sum:0),0),p=g&&!g.is_sold_out&&g.min_price||0;O.push({r,g,ms,cost,p,use:p?p-cost:null,sell:p?p*(1-MK_FEE)-cost:null})}const k=S.mgm==='sell'?'sell':'use';return O.sort((a,b)=>(b[k]??-Infinity)-(a[k]??-Infinity))}
-const mkCraftMat=m=>{const i=`${m.x?mkIcon(m.x):'<span class="mic"></span>'}<span class="mn"><b>${esc(m.a)} <em>x${m.c}</em></b><span class="tiny">${m.on?`개당 ${mkn(m.x.min_price)}${m.inc?'':' · 계산 제외'}`:'거래소에 없어 0으로 계산'}</span></span><span class="mv"><b>${m.inc?mkn(m.sum):'—'}</b></span>`;return m.x?`<button class="mrow mgl" data-mi="${Number(m.x.kind_id)}">${i}</button>`:`<div class="mrow mgl">${i}</div>`};
-function mkCraftRow(o){const r=o.r,id=mkGn(r),sell=S.mgm==='sell',v=sell?o.sell:o.use,lab=v==null?'매물 없음':sell?'판매 후 이익':v>=0?'제작이 저렴':'구매가 저렴',val=v==null?'—':sell?mksg(v):mkn(Math.abs(Math.round(v)));
- return `<details class="mgd" ${MK.co.has(id)?'open':''}><summary class="mrow" data-cr="${esc(id)}">${mkIcon(o.g)}<span class="mn"><b>${esc(r[1])}</b><span class="tiny">제작 ${mkn(o.cost)} · 구매 ${o.p?mkn(o.p):'없음'}</span></span><span class="mv"><b class="${v==null?'':v>=0?'mpos':'mneg'}">${val}</b><span class="tiny">${lab}</span></span></summary>
- <div class="mgb">${o.ms.map(mkCraftMat).join('')}<div class="mgf"><span class="tiny">${esc(r[2])} · 재고 ${o.g?mkn(o.g.total_count):'—'} · 24시간 ${o.g?mkp(o.g.pct_change_24h):'—'}</span>${o.g?`<button class="linkbtn" data-mi="${Number(o.g.kind_id)}">완제품 시세</button>`:''}</div></div></details>`}
-function mkCraftHtml(){if(!MK.list.length||!Object.keys(MK.gear).length)return '<div class="panel"><div class="empty" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div></div>';const L=mkCraftData(),sell=S.mgm==='sell',n=L.filter(o=>o.p).length,w=L.filter(o=>o.p&&(sell?o.sell:o.use)>=0).length;
- return `<div class="panel"><div class="ph"><h2>${S.mgt} 장비 ${L.length}종</h2><span class="tiny">${sell?`이익 ${w} · 손해 ${n-w}`:`제작이 저렴 ${w} · 구매가 저렴 ${n-w}`}${L.length>n?` · 매물 없음 ${L.length-n}`:''}</span></div><p class="hint">'내가 쓸 때'는 재료를 사서 만드는 비용과 완제품 최저가를 비교하고, '팔 때'는 완제품 판매액에서 수수료 15%와 제작비를 뺍니다. 항목을 누르면 재료별 금액이 나옵니다. 장비는 품질에 따라 성능 범위가 달라서 최저가 매물이 직접 만든 장비와 같은 성능은 아닐 수 있습니다.</p><div class="mlist one">${L.map(mkCraftRow).join('')}</div><p class="tiny mt10">재료표: 나오몰리 화면(사용자 캡처 ${CRAFT_DATE}) · 장신구는 나무위키 대조 · 해연은 '레시피로 제작'을 쓰지 않는 기본 재료 · 세공된 페리도트는 거래소에 없어 0으로 계산 · 드래케인 무기는 완제품 매물이 거의 없어 제외</p></div>`}
-function mkTradeData(){const O=[];for(const b of BX){const o=mkFind(b.o[0]),i=mkFind(b.i[0]);if(!o||!i||!o.min_price||!i.min_price)continue;const sell=b.o[1]*o.min_price,cost=b.i[1]*i.min_price,gain=sell*(1-MK_FEE)-cost,n=b.l.n*(b.l.srv?1:S.bc)*(b.l.p==='일'?7:1);O.push({b,o,i,gain,save:sell-cost,week:gain>0?gain*n:0})}return O.sort((a,b)=>b.gain-a.gain)}
+/* 레시피가 있는 장비는 해연·혹한뿐. 재료 시세가 없을 때(miss, 거래소에 원래 없는 세공 보석은 제외) 0으로 치면 제작비가 크게 낮아 보여 비교하지 않는다 */
+const mkRcp=t=>t==='해연'||t==='혹한';
+/* 만드는 값은 레시피 없이(c0)·레시피로(c1) 중 싼 쪽, 완제품은 살 때 p · 팔 때 수수료를 뺀 값(v2) */
+function mkCraftData(){const rc=mkRcp(S.mgt)&&!S.mgx,sell=S.mgm==='sell',mat=(r,h)=>{const L=r[3].split(' + ').map(mkPit);return (h?mgHalf(L):L).map(([a,c])=>{const x=mkFind(a),on=!!(x&&x.min_price),inc=on&&(!S.mgs||mkSoul(a));return{a,c,x,on,inc,v:inc?c*x.min_price:0}})},tot=L=>L.reduce((t,m)=>t+m.v,0),O=[];
+ for(const r of CRAFT){if(r[0]!==S.mgt||(S.mgp!=='all'&&r[2]!==S.mgp))continue;const g=MK.gear[mkGn(r)],M=[mat(r,0),rc?mat(r,1):null],c0=tot(M[0]),c1=rc?tot(M[1]):null,miss=M[0].filter(m=>!m.on&&(S.mgs?mkSoul(m.a):!/^세공된 /.test(m.a))).map(m=>m.a),p=g&&!g.is_sold_out&&g.min_price||0,v2=p?sell?p*(1-MK_FEE):p:null,mi=c1!=null&&c1<c0?1:0,mk=mi?c1:c0,ok=!!p&&!miss.length,d=ok?v2-mk:null;
+  O.push({r,id:mkGn(r),g,M,c0,c1,miss,p,v2,mi,mk,ok,d,b:ok&&d<0?2:mi,pc:ok?d/Math.max(v2,mk,1):null})}
+ return O.sort((a,b)=>(b.ok-a.ok)||(sell?b.d-a.d:Math.abs(b.pc)-Math.abs(a.pc)))}
+const mkWayN=i=>i===2?S.mgm==='sell'?'팔고 받는 돈':'완제품':i===1?'레시피로':mkRcp(S.mgt)&&!S.mgx?'레시피 없이':'직접 제작';
+const mkCraftK=o=>!o.ok?'var(--subtle)':S.mgm==='sell'?o.d>=0?'var(--accent)':'var(--red)':o.b===2?'var(--buy)':'var(--c)';
+function mkCraftRow(o,on){const sell=S.mgm==='sell',k=mkCraftK(o),lab=o.miss.length?'재료 시세 없음':!o.p?'완제품 매물 없음':'',V=[[0,o.c0],...(o.c1!=null?[[1,o.c1]]:[]),...(o.v2!=null?[[2,o.v2]]:[])];
+ return `<button class="mxr" data-cs="${esc(o.id)}" aria-pressed="${on}" style="--k:${k}">${mxHex(o.ok?sell?o.pc:Math.abs(o.pc):null,k)}<span><span class="mx1"><b>${esc(o.r[1])}</b><span>${lab||(sell?`${o.d>=0?'이익':'손해'}<b>${mksg(o.d)}</b>`:`${mkWayN(o.b)}<b>${mkn(Math.round(o.b===2?o.p:o.mk))}</b>`)}</span></span>${mxAx(o.miss.length?V.slice(-1).filter(v=>v[0]===2):V,o.ok?[o.mk,o.v2]:null)}</span></button>`}
+/* 육각 제작진: 가운데가 장비, 둘레가 재료. 칸이 차오른 높이 = 재료비에서 차지하는 비중 */
+function mxRing(o,w){const M=o.M[w===1?1:0],T=M.reduce((t,m)=>t+m.v,0),off=w===2,R=65,P=[[262,79],[324,188],[262,297],[138,297],[76,188],[138,79]],S6=[5,0,1,2,3,4],sel=MK.cm!=null&&M[MK.cm];
+ let h='<defs>'+P.map((q,i)=>`<clipPath id="mxh${i}"><polygon points="${mxPts(q[0],q[1],R)}"/></clipPath>`).join('')+'</defs>';
+ M.slice(0,6).forEach((m,i)=>{const s=S6[i],[x,y]=P[s],c=mxCol(m.a),sh=T?m.v/T:0,lv=off?0:sh*2*R,val=m.inc?mkn(m.v):m.on?'제외':/^세공된/.test(m.a)?'0으로 봄':'시세 없음';
+  h+=`<g tabindex="0" role="button" data-cm="${i}" aria-pressed="${MK.cm===i}" aria-label="${esc(m.a)} ${m.c}개, ${val}${m.inc?`, 재료비의 ${Math.round(sh*100)}%`:''}"${off?' opacity=".5"':''}><polygon points="${mxPts(x,y,R)}" fill="#14171d"/><rect clip-path="url(#mxh${s})" x="${x-R}" y="${(y+R-lv).toFixed(1)}" width="${2*R}" height="${lv.toFixed(1)}" fill="${c}" fill-opacity=".3"/><polygon class="ed" points="${mxPts(x,y,R)}" fill="none" stroke="${c}" stroke-width="1.6"${m.inc?'':' stroke-dasharray="4 4"'}/>${mxImg(m.x,m.a,x,y-31,28)}<text x="${x}" y="${y}"${m.a.length>8?' style="font-size:11.5px"':''}>${esc(m.a)}</text><text class="q" x="${x}" y="${y+16}">${m.c}개</text><text class="p" x="${x}" y="${y+36}"${m.inc?'':' style="font-size:12.5px;font-weight:600"'}>${val}</text></g>`});
+ for(let i=M.length;i<6;i++){const [x,y]=P[S6[i]];h+=`<polygon points="${mxPts(x,y,R)}" fill="none" stroke="rgba(255,255,255,.16)" stroke-dasharray="3 6"/>${i===5?`<text class="q" x="${x}" y="${y-3}">마력석</text><text class="q" x="${x}" y="${y+13}">필요 없음</text>`:''}`}
+ const t=sel?[sel.a,sel.on?mkn(sel.x.min_price):'—',sel.on?`개당${sel.inc&&T?` · 비중 ${Math.round(sel.v/T*100)}%`:''}`:'시세 없음']:off?[mkWayN(2),mkn(Math.round(o.v2)),S.mgm==='sell'?'수수료 15% 뺌':'재료 필요 없음']:['재료비',mkn(T)+(o.miss.length?'+':''),mkWayN(w)],c=sel?mxCol(sel.a):off?'var(--buy)':'var(--c)';
+ return `<svg class="mxv" viewBox="0 0 400 376" role="group" aria-label="재료별 비용">${h}<g id="mxc"><polygon points="${mxPts(200,188,R)}" fill="${c}" fill-opacity=".14" stroke="${c}" stroke-width="2.5" style="filter:drop-shadow(0 0 9px ${c})"/><text class="q" x="200" y="168">${esc(t[0])}</text><text x="200" y="197" style="font-size:${t[1].length>7?20:25}px;font-weight:750">${t[1]}</text><text class="q" x="200" y="217" style="font-size:11.5px">${t[2]}</text></g></svg>`}
+function mkCraftPane(){const o=mxPick('craft',mkCraftData());if(!o)return '';const sell=S.mgm==='sell',w=MK.cw!=null&&(MK.cw!==1||o.c1!=null)&&(MK.cw!==2||o.p)?MK.cw:o.b,k=mkCraftK(o),dd=o.ok?mkn(Math.abs(Math.round(o.d))):'',M=o.M[w===1?1:0],sel=MK.cm!=null&&M[MK.cm],lim=o.c1!=null?Math.min(o.c0,o.v2??Infinity)-o.c1:0;
+ const h2=o.miss.length?`${esc(o.miss[0])}${o.miss.length>1?` 등 ${o.miss.length}개`:''}<br>시세가 없어 비교할 수 없습니다`:!o.p?'완제품 매물이 없어<br>비교할 수 없습니다':sell?`${o.mi?'레시피로 만들어':'만들어'} 팔면<br><em>${dd}</em> ${o.d>=0?'이익':'손해'}`:`${o.b===2?'완제품을 사면':o.b===1?'레시피로 만들면':o.c1!=null?'레시피 없이 만들면':'직접 만들면'}<br>${o.b===2?'만들 때':'완제품'}보다 <em>${dd}</em> 저렴`;
+ return mxPane(k,`<div class="mxn">${esc(S.mgt)}의 ${esc(o.r[1])}</div><h2>${h2}</h2><div class="mxme">완제품 재고 ${o.g?mkn(o.g.total_count):'—'} · 24시간 ${o.g?mkp(o.g.pct_change_24h):'—'}</div>${mxRing(o,w)}${mxWay([[mkWayN(0),o.c0,'var(--c)',0],...(o.c1!=null?[[mkWayN(1),o.c1,'var(--c)',1]]:[]),[mkWayN(2),o.v2,'var(--buy)',o.p?2:null]],w)}
+ ${o.miss.length?`<p class="mxy">${o.miss.map(esc).join(', ')}의 시세가 없어 제작비는 표시한 값보다 더 듭니다.</p>`:o.c1!=null&&o.p?`<p class="mxy">${lim>0?`레시피 값이 <b>${mkn(Math.round(lim))}</b>보다 싸면 레시피 제작이 ${sell?'이득입니다.':'가장 쌉니다.'}`:sell?'레시피가 이미 있어도 만들어 팔면 손해입니다.':'레시피가 이미 있어도 완제품을 사는 편이 쌉니다.'}</p>`:''}<div class="mxo">${sel&&sel.x?`<button class="linkbtn" data-mi="${Number(sel.x.kind_id)}">${esc(sel.a)} 시세</button>`:''}${o.g?`<button class="linkbtn" data-mi="${Number(o.g.kind_id)}">완제품 시세</button>`:''}</div>`)}
+function mkCraftHtml(){if(!MK.list.length||!Object.keys(MK.gear).length)return mxWait();const L=mkCraftData(),sell=S.mgm==='sell',K=L.filter(o=>o.ok),w=K.filter(o=>o.d>=0).length,ms=L.filter(o=>o.miss.length).length,np=L.length-K.length-ms,cur=mxPick('craft',L);if(!L.length)return mxNo('조건에 맞는 장비가 없습니다.');
+ return mxTwo(`<div class="mxhd"><h2>${S.mgt} 장비 ${L.length}종</h2><span>${sell?`이익 ${w} · 손해 ${K.length-w}`:`제작이 저렴 ${w} · 구매가 저렴 ${K.length-w}`}${np?` · 매물 없음 ${np}`:''}${ms?` · 재료 시세 없음 ${ms}`:''}</span></div>${mxLg([[0,mkWayN(0)],...(mkRcp(S.mgt)&&!S.mgx?[[1,mkWayN(1)]]:[]),[2,mkWayN(2)],['h',sell?'남는 비율':'아끼는 비율']])}${L.map(o=>mkCraftRow(o,o===cur)).join('')}${xMore('mk-craft',`<p class="tiny">'내가 쓸 때'는 재료를 사서 만드는 값과 완제품 최저가를 비교하고, '팔 때'는 완제품 판매액에서 수수료 15%와 제작비를 뺍니다. 장비는 품질에 따라 성능 범위가 달라서 최저가 매물이 직접 만든 장비와 같은 성능은 아닐 수 있습니다.</p><p class="tiny">${mkRcp(S.mgt)?`레시피는 영혼석·마력석만 절반(홀수는 올림)으로 줄입니다${S.mgt==='해연'?'(아카라이브 2026-07-14 게임 화면 기준)':''}. 레시피 값은 제작비에 넣지 않았습니다. `:''}세공된 보석은 거래소에 없어 0으로 봤고, 드래케인 무기는 완제품 매물이 거의 없어 뺐습니다.</p><p class="tiny">재료표: ${MD_S3[S.mgt]?`게임 제작 화면(${MG3_DATE} 확인), 영혼석·마력석은 공식 공지와 같음`:`나오몰리 화면(사용자 캡처 ${CRAFT_DATE}) · 장신구는 나무위키 대조`}</p>`,'계산 기준')}`,mkCraftPane())}
+function mkTradeData(){const O=[];for(const b of BX){const o=mkFind(b.o[0]),i=mkFind(b.i[0]);if(!o||!i||!o.min_price||!i.min_price)continue;const sell=b.o[1]*o.min_price,cost=b.i[1]*i.min_price,gain=sell*(1-MK_FEE)-cost,n=b.l.n*(b.l.srv?1:S.bc)*(b.l.p==='일'?7:1);O.push({b,id:b.reg+b.npc+b.i.join()+b.o.join(),o,i,gain,save:sell-cost,week:gain>0?gain*n:0})}return O.sort((a,b)=>b.gain-a.gain)}
 /* 판매 위험: API에 거래량이 없어 재고 이력으로 판단한다(이익이 나는 교환과 가공 수익 상위 5건만 조회, 품목당 2회 호출: 1일 분 단위 + 90일 일 단위. 90일은 시세 상세와 같은 캐시를 쓴다)
    재고 감소에는 판매와 등록 만료가 섞인다. 2026-11-02 26개 품목 7일 이력에서 재고 증가가 71~72시간 뒤 감소로 되돌아오고, 거래소 등록 기간 72시간은 게임 화면에서 확인했다(사용자 확인 2026-11-02, 공식 공지에는 없음)
    평균 머묾 = 지금 재고 ÷ 최근 24시간 신규 등록량. 같은 날 표본에서 시세가 매일 변하는 품목은 0.1~1.9일, 30일 내내 같은 가격인 재료는 2.2~3.9일 */
@@ -3498,32 +3601,35 @@ const mkProcTop=()=>mkProcData().filter(o=>o.net>0&&(S.mpf==='all'||o.r[0]===S.m
 const mkLiqNeed=()=>S.page==='market'&&S.mt==='proc'?mkProcTop().map(o=>o.p):S.page==='market'&&S.mt==='trade'?mkTradeData().filter(o=>o.gain>0).map(o=>o.o):S.page==='barter'&&S.bt!=='g'?bBestData().filter(x=>x.g>0).map(x=>mkFind(x.b.o[0])):[];
 async function mkLiqRun(){if(MK.liqBusy||!mkk()||MK.bad)return;MK.liqBusy=true;
  try{for(;;){const x=mkLiqNeed().find(v=>{const s=mkLiqOf(v);return !s||Date.now()-s.at>MK_LIQ_TTL});if(!x)break;const q=await mkHistGet(x.kind_id,1,1);await mkWait(MK_LIQ_GAP);const d=mkCut(await mkHistGet(x.kind_id,90,1),30);MK.liq[x.kind_id]=mkLiqCalc(x,q,d);
-  if(S.page==='market'&&(S.mt==='trade'||S.mt==='proc'))$('mres')&&($('mres').innerHTML=mkRes());else if(S.page==='barter'&&$('bbest'))$('bbest').innerHTML=bBest();await mkWait(MK_LIQ_GAP)}}catch(e){}
+  if(S.page==='market'&&(S.mt==='trade'||S.mt==='proc'))mkRedraw();else if(S.page==='barter'&&$('bbest'))$('bbest').innerHTML=bBest();await mkWait(MK_LIQ_GAP)}}catch(e){}
  MK.liqBusy=false}
 const MK_LIQ_TIP='정체: 30일 가격이 그대로이고 평균 2일 이상 머묾 · 활발: 평균 1일 미만, 또는 가격이 움직이고 1.5일 미만';
 const mkLiqText=s=>{const l=mkLiqLab(s);return `판매 <b class="${l[1]}">${l[0]}</b> · 재고 ${mkCompact(s.stock)} · 평균 ${s.w===Infinity?'—':s.w.toFixed(1)+'일'} 머묾 · ${s.flat?'30일 가격 고정':'가격 변동'}${s.tr==null?'':` · 재고 30일 ${mkp(s.tr)}`}`};
-function mkLiqLine(o){if(o.gain<=0)return '판매 조회 안 함 · 사서 바꾸면 손해인 교환';const s=mkLiqOf(o.o);return s?mkLiqText(s):'판매 위험 확인 중'}
-function mkTradeRow(o){const b=o.b;return `<button class="mrow mp" data-mi="${Number(o.o.kind_id)}">${mkIcon(o.o)}<span class="mn"><b>${esc(b.i[0])} <em>x${b.i[1]}</em> → ${esc(b.o[0])} <em>x${b.o[1]}</em></b><span class="tiny">${esc(b.reg)} ${esc(b.npc)} · ${b.l.srv?'서버 공유 ':''}${b.l.p==='일'?'하루':'주'} ${b.l.n}회</span><span class="tiny">내는 것 ${mkn(i0(o))} · 받는 것 ${mkn(o0(o))} · 내가 쓰면 ${mksg(o.save)}${o.week?` · 주 최대 ${mksg(o.week)}`:''}</span><span class="tiny">${mkLiqLine(o)}</span></span><span class="mv"><b class="${o.gain>=0?'mpos':'mneg'}">${mksg(o.gain)}</b><span class="tiny">1회 차익</span></span></button>`}
-const i0=o=>o.b.i[1]*o.i.min_price,o0=o=>o.b.o[1]*o.o.min_price;
-function mkTradeHtml(){if(!MK.list.length)return '<div class="panel"><div class="empty" data-mkw="시세를 불러오는 중입니다.">시세를 불러오는 중입니다.</div></div>';const L=mkTradeData(),w=L.filter(o=>o.gain>0).length,st=L.filter(o=>o.gain>0&&mkLiqOf(o.o)&&mkLiqLab(mkLiqOf(o.o))[0]==='정체').length;
- return `<div class="panel"><div class="ph"><h2>교환 차익 ${L.length}건</h2><span class="tiny">이익 ${w} · 손해 ${L.length-w}${st?` · 이익 중 판매 정체 ${st}`:''}</span></div><p class="hint">내는 것을 거래소에서 사서 교환하고, 받은 것을 팔았을 때의 차익입니다(수수료 15% 반영). '내가 쓰면'은 받는 것을 직접 쓸 때 거래소 구매보다 아끼는 금액입니다. 내는 것과 받는 것이 모두 거래소에 있는 교환만 계산합니다.</p><p class="hint">차익은 받은 것이 팔렸을 때의 값입니다. 거래소 자료에는 거래량이 없어서, 이익이 나는 교환만 재고 이력으로 판매 위험을 판단합니다. 평균 머묾은 지금 재고를 최근 24시간 신규 등록량으로 나눈 값입니다. 거래소 등록 기간이 72시간이라 3일에 가까울수록 안 팔리고 돌아올 위험이 큽니다.</p><p class="tiny">${MK_LIQ_TIP} · 주 최대는 전부 팔렸을 때의 값</p>${L.length?`<div class="mlist one">${L.map(mkTradeRow).join('')}</div>`:'<div class="empty">계산할 수 있는 교환이 없습니다.</div>'}</div>`}
-function mkWatchRow(p){const x=mkPx(p.k),vn=(MK.vars.get(p.k)||[]).length,h=mkHit(p),g=p.t?`목표 ${mkn(p.t)} ${p.d==='up'?'이상':'이하'}${h?' 도달':''}`:'목표가 없음';if(!x)return `<div class="mrow"><span class="mic"></span><span class="mn"><b>${esc(mkName(p.n))}</b><span class="tiny">시세를 불러오는 중입니다.</span></span><span class="mv"><b>—</b><span class="mch">—</span></span></div>`;
- return `<button class="mrow ${h?'mhit':''}" data-mi="${Number(p.k)}">${mkIcon(x)}<span class="mn"><b>${esc(mkName(x.name))}</b><span class="tiny">${vn>1?`★ 등급 ${vn}개 중 최저 · `:''}재고 ${mkn(x.total_count)} · ${g}</span></span><span class="mv"><b>${x.min_price?mkn(x.min_price):'품절'}</b><span class="mch ${mkc(x.pct_change_24h)}">${mkp(x.pct_change_24h)}</span></span></button>`}
-function mkWatchHtml(){return `<div class="panel"><div class="ph"><h2>관심 품목 ${S.mw.length}개</h2><span class="tiny">최대 ${MK_PINS}개 · 이 브라우저에 저장</span></div>${S.mw.length?`<div class="mlist">${S.mw.map(mkWatchRow).join('')}</div>`:'<div class="empty">시세판에서 품목을 눌러 관심 품목에 추가하세요. 목표가를 정하면 도달했을 때 이 페이지 맨 위에 표시합니다.</div>'}</div>`}
+const mxSplit=(L,ok,f,k)=>{const a=L.filter(ok),b=L.filter(o=>!ok(o));return a.length?a.map(f).join('')+(b.length?xMore(k,b.map(f).join(''),`손해 ${b.length}개 보기`):''):b.map(f).join('')};
+const mkLim=b=>b.l.n?`${b.l.srv?'서버 공유 ':''}${b.l.p==='일'?'하루':'주'} ${b.l.n}회`:'제한 없음';
+function mkTradePane(){const o=mxPick('trade',mkTradeData());if(!o)return '';const b=o.b,pay=b.i[1]*o.i.min_price,sell=b.o[1]*o.o.min_price,got=sell*(1-MK_FEE),z=mxNet(o.gain,got);
+ return mxPane(z.k,`<div class="mxn">${esc(b.reg)} ${esc(b.npc)} · ${mkLim(b)}</div><h2>${esc(b.o[0])} ${b.o[1]}개로 바꿔 팔면<br><em>${mkn(Math.abs(Math.round(o.gain)))}</em> ${o.gain>=0?'이익':'손해'}</h2>${mxFlow([{a:b.i[0],c:b.i[1],x:o.i,v:pay}],{x:o.o,n:b.o[0],q:b.o[1],v:sell})}${mxWay([['내는 것',pay,'var(--c)'],['팔고 받는 돈',got,'var(--buy)'],['직접 쓰는 값',sell,'var(--buy)']])}<p class="mxy">받은 것을 직접 쓰면 거래소에서 살 때보다 <b>${mkn(Math.abs(Math.round(o.save)))}</b> ${o.save>=0?'아낍니다':'더 듭니다'}.${o.week?` 모두 팔리면 한 주에 최대 <b>${mkn(Math.round(o.week))}</b> 남습니다(${b.l.srv?'서버 공유':S.bc+'명'}).`:''}</p>${mxLiq(mkLiqOf(o.o),o.gain>0?'판매 위험을 확인하는 중입니다.':'사서 바꾸면 손해라 판매 위험은 조회하지 않습니다.')}`)}
+function mkTradeHtml(){if(!MK.list.length)return mxWait();const L=mkTradeData(),w=L.filter(o=>o.gain>0).length,st=L.filter(o=>o.gain>0&&mkLiqOf(o.o)&&mkLiqLab(mkLiqOf(o.o))[0]==='정체').length,cur=mxPick('trade',L);if(!L.length)return mxNo('계산할 수 있는 교환이 없습니다.');
+ return mxTwo(`<div class="mxhd"><h2>교환 차익 ${L.length}건</h2><span>이익 ${w} · 손해 ${L.length-w}${st?` · 이익 중 판매 정체 ${st}`:''}</span></div>${mxLg([[0,'내는 것'],[2,'팔고 받는 돈'],['h','남는 비율']])}${mxSplit(L,o=>o.gain>0,o=>{const s=o.gain>0&&mkLiqOf(o.o);return mxRow2(o,o.id,o===cur,`<span class="l2">${esc(o.b.i[0])}${o.b.i[1]>1?` <em>x${o.b.i[1]}</em>`:''}</span><span class="l2">→ ${esc(o.b.o[0])}${o.b.o[1]>1?` <em>x${o.b.o[1]}</em>`:''}</span>`,`${esc(o.b.npc)} · ${mkLim(o.b)}${s?` · 판매 ${mkLiqLab(s)[0]}`:''}`,o.gain,o.b.o[1]*o.o.min_price*(1-MK_FEE))},'mk-tloss')}${xMore('mk-trade',`<p class="tiny">내는 것을 거래소에서 사서 교환하고, 받은 것을 팔았을 때의 1회 차익입니다(수수료 15% 반영). 내는 것과 받는 것이 모두 거래소에 있는 교환만 계산합니다.</p><p class="tiny">거래소 자료에는 거래량이 없어서, 이익이 나는 교환만 재고 이력으로 판매 위험을 판단합니다. 평균 머묾은 지금 재고를 최근 24시간 신규 등록량으로 나눈 값입니다. 등록 기간이 72시간이라 3일에 가까울수록 안 팔리고 돌아올 위험이 큽니다. ${MK_LIQ_TIP}</p>`,'계산 기준')}`,mkTradePane())}
+/* ---------- 관심 품목: 지금 가격과 목표가를 같은 자에 놓아 남은 거리를 보인다 ---------- */
+function mkWatchRow(p){const x=mkPx(p.k),vn=(MK.vars.get(p.k)||[]).length,h=mkHit(p);if(!x)return `<div class="mxr"><span class="mxh" style="--k:var(--c)"></span><span><span class="mx1"><b>${esc(mkName(p.n))}</b><span>—</span></span><span class="mx2"><span>시세를 불러오는 중입니다.</span></span></span></div>`;
+ const v=x.min_price,g=p.t&&v?(p.t-v)/v*100:null,k=h?'var(--accent)':'var(--c)';
+ return `<button class="mxr" data-mi="${Number(p.k)}" style="--k:${k}">${mxIc(x,k)}<span><span class="mx1"><b>${esc(mkName(x.name))}</b><span><b style="color:var(--txt)">${v?mkn(v):'품절'}</b></span></span><span class="mx2"><span>${vn>1?`★ 등급 ${vn}개 중 최저 · `:''}재고 ${mkn(x.total_count)}</span><span class="mch ${mkc(x.pct_change_24h)}">${mkp(x.pct_change_24h)}</span></span>${v?p.t?mxAx([[1,v],[2,p.t]],[v,p.t]):mxAx([[1,v]]):'<span class="mxa"></span>'}<span class="mx2"><span>${p.t?`목표 ${mkn(p.t)} ${p.d==='up'?'이상':'이하'}`:'목표가 없음'}</span><span>${h?'<b class="mpos">목표가 도달</b>':g!=null?`${Math.abs(g).toFixed(1)}% ${g>0?'오르면':'내리면'} 도달`:''}</span></span></span></button>`}
+function mkWatchHtml(){return `<section class="mxl"><div class="mxhd"><h2>관심 품목 ${S.mw.length}개</h2><span>최대 ${MK_PINS}개 · 이 브라우저에 저장</span></div>${S.mw.length?mxLg([[1,'지금 가격'],[2,'목표가']])+S.mw.map(mkWatchRow).join(''):mxNo('시세판에서 품목을 눌러 관심 품목에 추가하세요. 목표가를 정하면 도달했을 때 이 페이지 맨 위에 표시합니다.')}</section>`}
 const mkRes=()=>S.mt==='proc'?mkProcHtml():S.mt==='craft'?mkCraftHtml():S.mt==='trade'?mkTradeHtml():S.mt==='watch'?mkWatchHtml():mkBoardHtml();
 const mkChips=(k,a)=>a.map(([v,l])=>`<button class="tabbtn ${String(S[k])===String(v)?'on':''}" data-${k}="${esc(v)}">${esc(l)}</button>`).join('');
-function mkTop(){if(S.mt==='proc')return `<div class="tabs">${mkChips('mb',[['buy','재료를 사서 만들 때'],['own','재료를 이미 갖고 있을 때']])}</div><div class="tabs" style="padding-bottom:0">${mkChips('mpf',[['all','전체'],...PFAC.map(f=>[f,f])])}</div>`;
- if(S.mt==='craft')return `<div class="tabs">${mkChips('mgt',[['잔영','잔영 장비'],['해연','해연 장비']])}</div><div class="tabs">${mkChips('mgp',[['all','전체'],['무기','무기'],['방어구','방어구'],['장신구','장신구']])}</div><div class="tabs" style="padding-bottom:0">${mkChips('mgm',[['use','내가 쓸 때'],['sell','팔 때']])}<button class="tabbtn ${S.mgs?'on':''}" data-mgs="1">영혼석·마력석만 계산</button></div>`;
- if(S.mt==='trade')return `<label class="wslot tiny">캐릭터 수 <select id="bc" style="width:76px">${Array.from({length:20},(_,i)=>`<option value="${i+1}" ${S.bc===i+1?'selected':''}>${i+1}명</option>`).join('')}</select></label>`;
+function mkTop(){if(S.mt==='proc')return `<div class="mxf">${mxSeg('mb',[['buy','재료를 사서 만들 때'],['own','재료를 이미 갖고 있을 때']],'재료 기준')}${mxSeg('mpf',[['all','전체'],...PFAC.map(f=>[f,f])],'시설')}</div>`;
+ if(S.mt==='craft')return `<div class="mxgd" role="group" aria-label="장비 등급">${['잔영','서리','해연','혹한'].map(t=>`<button data-mgt="${t}" style="--g:${MX_G[t]}" aria-pressed="${S.mgt===t}"><svg viewBox="-9 -14 18 28" aria-hidden="true">${mxGem(0,0,MX_G[t])}</svg>${t}${mkRcp(t)?'<small>레시피 있음</small>':''}</button>`).join('')}</div><div class="mxf">${mxSeg('mgp',[['all','전체'],['무기','무기'],['방어구','방어구'],['장신구','장신구']],'부위')}${mxSeg('mgm',[['use','내가 쓸 때'],['sell','팔 때']],'목적')}<div class="mxs ck" role="group" aria-label="계산 설정">${mkRcp(S.mgt)?`<button data-mgx="1" aria-pressed="${!S.mgx}">레시피 포함</button>`:''}<button data-mgs="1" aria-pressed="${!!S.mgs}">영혼석·마력석만</button></div></div>`;
+ if(S.mt==='trade')return `<div class="mxf"><label class="wslot tiny">캐릭터 수 <select id="bc" style="width:76px">${Array.from({length:20},(_,i)=>`<option value="${i+1}" ${S.bc===i+1?'selected':''}>${i+1}명</option>`).join('')}</select></label></div>`;
  if(S.mt==='watch')return '';
- return `<div class="mktools"><div class="tabs">${mkChips('mr',MK_SORT)}</div><input type="search" id="mq" placeholder="거래소 전 품목 검색" value="${esc(S.mq)}"></div><div class="tabs" style="padding-bottom:0">${mkChips('mc',[['all','전체'],...MK_CATS.map(c=>[c,c])])}</div>`}
-function mkSetup(){const c=[['시세판','급등·급락·품귀·재입고 순위와 전 품목 검색, 장비 제작 재료 시세'],['시세 상세','최대 90일 가격·재고 차트, 지금 가격이 싼 편인지 판단, 최근 월드 채팅 언급'],['가공 수익','레시피별 1회 순이익과 재료를 사서 만들 때의 손익'],['장비 제작비','잔영·해연 장비 76종의 제작비와 완제품 시세 비교'],['교환 차익','물물교환으로 얻는 차익과 캐릭터 수별 주간 최대치'],['관심 품목','품목을 고정하고 목표가에 닿으면 표시']];
- return `<div class="panel hl"><h2>거래소 연결</h2><p class="hint">시세는 모비라이프 OpenAPI에서 받아옵니다. 키는 이 브라우저에만 저장되고 모비라이프로만 전송됩니다. 다른 기기에서는 그 기기에서 한 번 더 넣어 주세요.</p>
+ return `<div class="mxf"><div class="mxq"><input type="search" id="mq" placeholder="거래소 전 품목 검색" aria-label="거래소 전 품목 검색" value="${esc(S.mq)}"></div>${mxSeg('mr',MK_SORT,'순위 기준')}${mxSeg('mc',[['all','전체'],...MK_CATS.map(c=>[c,c])],'분류')}</div>`}
+function mkSetup(){const c=[['시세판','급등·급락·품귀·재입고 순위와 전 품목 검색, 장비 제작 재료 시세'],['시세 상세','최대 90일 가격·재고 차트, 지금 가격이 싼 편인지 판단, 최근 월드 채팅 언급'],['가공 수익','레시피별 1회 순이익과 재료를 사서 만들 때의 손익'],['장비 제작비','잔영·서리·해연·혹한 장비 152종을 레시피 유무까지 나눠 완제품 시세와 비교'],['교환 차익','물물교환으로 얻는 차익과 캐릭터 수별 주간 최대치'],['관심 품목','품목을 고정하고 목표가에 닿으면 표시']];
+ return `<div class="mx"><div class="mxpi"><h2>거래소 연결</h2><p class="hint">시세는 모비라이프 OpenAPI에서 받아옵니다. 키는 이 브라우저에만 저장되고 모비라이프로만 전송됩니다. 다른 기기에서는 그 기기에서 한 번 더 넣어 주세요.</p>
  <ol class="hint"><li><a href="https://mabimobi.life/openapi" target="_blank" rel="noopener">모비라이프 OpenAPI</a>에서 로그인하고 API 키를 발급합니다.</li><li>키를 아래에 붙여넣고 연결을 누릅니다.</li></ol>
  <div class="mkkey"><input type="password" id="mkk" placeholder="ml_로 시작하는 API 키" autocomplete="off" spellcheck="false" aria-label="모비라이프 API 키"><button class="btn primary" data-mkc="connect">연결</button></div><p class="tiny" id="mkm" role="status"></p></div>
- <div class="tgrid">${c.map(([t,d])=>`<div class="tcard"><div class="tt"><b>${t}</b></div><div class="tiny">${d}</div></div>`).join('')}</div>`}
+ <div class="mxfe">${c.map(([t,d])=>`<div><b>${t}</b><span>${d}</span></div>`).join('')}</div></div>`}
 function pgMarket(){if(!mkk())return mkSetup();
- return `<div class="panel"><div class="mkhead"><span class="tiny" id="mstat">${esc(mkStat())}</span><div class="row"><button class="btn sm" data-mkc="refresh">새로고침</button><button class="btn sm" data-mkc="off">키 해제</button></div></div><div id="merr">${mkErr()}${mkAlert()}</div><div class="tabs" id="mtabs">${mkTabs()}</div><div id="mtop">${mkTop()}</div></div><div id="mres">${mkRes()}</div><p class="tiny">시세 출처: <a href="https://mabimobi.life/openapi" target="_blank" rel="noopener">모비라이프 OpenAPI</a> · 시세는 실제보다 10~20분 늦을 수 있습니다 · 재배포 금지 약관에 따라 시세는 이 브라우저에만 저장합니다.</p>`}
+ return `<div class="mx"${S.mt==='craft'?` style="--c:${MX_G[S.mgt]}"`:''}><div class="mxst"><span id="mstat">${esc(mkStat())}</span><div><button data-mkc="refresh">새로고침</button><button data-mkc="off">키 해제</button></div></div><div id="merr">${mkErr()}${mkAlert()}</div><div class="mxt" id="mtabs" role="navigation" aria-label="거래소 화면">${mkTabs()}</div><div id="mtop">${mkTop()}</div><div id="mres">${mkRes()}</div><p class="tiny mt10">시세 출처: <a href="https://mabimobi.life/openapi" target="_blank" rel="noopener">모비라이프 OpenAPI</a> · 시세는 실제보다 10~20분 늦을 수 있습니다 · 재배포 금지 약관에 따라 시세는 이 브라우저에만 저장합니다.</p></div>`}
 /* 시세 상세 창 */
 function mkDlg(){let d=$('mdlg');if(!d){d=document.createElement('dialog');d.id='mdlg';d.className='mdlg';document.body.appendChild(d)}return d}
 function mkPin(k){const p=S.mw.find(w=>w.k===k);return `<button class="btn sm ${p?'primary':''}" data-mpin="${k}">${p?'★ 관심 품목':'☆ 관심 품목에 추가'}</button>${p?`<label class="wslot tiny">목표가 <input id="mtg" inputmode="numeric" value="${p.t||''}" placeholder="데카" style="width:96px;height:30px"></label><span class="row" style="gap:6px">${[['down','이하'],['up','이상']].map(([v,l])=>`<button class="tabbtn ${(p.d||'down')===v?'on':''}" data-mdir="${v}">${l}</button>`).join('')}</span>`:''}`}
@@ -3967,48 +4073,84 @@ const S3SCH=[
 ['2027-01-01T06:00:00+09:00','2027-01-01(금) 06:00','퀘스트','던바튼 마누스의 신규 히든 퀘스트',[['News/Update/3605161','12/17 업데이트 노트']]],
 ['2027-01-14T06:00:00+09:00','2027-01-14(목) 05:59','상점','시몬 의상점 \'꿈을 비추는 거울 조각\' 교환 종료(이후 고양이 선장에서 황금 주괴 더미로만)',[['News/Update/3605161','12/17 업데이트 노트'],['News/Notice/3599459','시즌3 콘텐츠 변경 안내']]],
 ['2027-01-14T06:00:00+09:00','2027-01-14(목) 점검 후','나이트메어 드릴','다음 시즌 시작',[['News/Update/3605161','12/17 업데이트 노트'],['News/Notice/3599459','시즌3 콘텐츠 변경 안내']]]];/*@end:season3-schedule*/
-/*@data:mado-gear-s3*/const MG3_DATE='2026-12-17',MG3_SRC='News/Notice/3604750';
+/*@data:mado-gear-s3*/const MG3_DATE='2026-12-24',MG3_SRC='News/Notice/3604750';
 const MG3=[
-['서리','무기','전사 계열',[['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
-['혹한','무기','전사 계열',[['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
-['서리','무기','궁수 계열',[['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
-['혹한','무기','궁수 계열',[['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
-['서리','무기','마법사 계열',[['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
-['혹한','무기','마법사 계열',[['탐닉의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
-['서리','무기','힐러 계열',[['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
-['혹한','무기','힐러 계열',[['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
-['서리','무기','음유시인 계열',[['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
-['혹한','무기','음유시인 계열',[['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
-['서리','무기','도적 계열',[['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
-['혹한','무기','도적 계열',[['탐닉의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
-['서리','장신구','목걸이',[['복수의 영혼석',4],['모독의 영혼석',4],['파동의 영혼석',10],['한파의 영혼석',14]]],
-['혹한','장신구','목걸이',[['망집의 마력석',5],['복종의 마력석',5],['복수의 영혼석',30],['모독의 영혼석',30],['파동의 영혼석',50],['한파의 영혼석',75]]],
-['서리','장신구','반지',[['모독의 영혼석',6],['야생의 영혼석',8],['동토의 영혼석',12]]],
-['혹한','장신구','반지',[['탐닉의 마력석',8],['모독의 영혼석',55],['야생의 영혼석',40],['동토의 영혼석',60]]],
-['서리','중갑','모자',[['복수의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
-['혹한','중갑','모자',[['탐닉의 마력석',8],['복수의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
-['서리','중갑','상의',[['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
-['혹한','중갑','상의',[['망집의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
-['서리','중갑','하의',[['모독의 영혼석',5],['삼림의 영혼석',7],['동토의 영혼석',12]]],
-['혹한','중갑','하의',[['복종의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['동토의 영혼석',55]]],
-['서리','중갑','장갑·신발',[['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
-['혹한','중갑','장갑·신발',[['탐닉의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
-['서리','경갑','모자',[['복수의 영혼석',5],['삼림의 영혼석',7],['동토의 영혼석',12]]],
-['혹한','경갑','모자',[['탐닉의 마력석',8],['복수의 영혼석',40],['삼림의 영혼석',35],['동토의 영혼석',55]]],
-['서리','경갑','상의',[['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
-['혹한','경갑','상의',[['망집의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
-['서리','경갑','하의',[['모독의 영혼석',5],['야생의 영혼석',7],['한파의 영혼석',12]]],
-['혹한','경갑','하의',[['복종의 마력석',8],['모독의 영혼석',40],['야생의 영혼석',35],['한파의 영혼석',55]]],
-['서리','경갑','장갑·신발',[['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
-['혹한','경갑','장갑·신발',[['망집의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
-['서리','천옷','모자',[['복수의 영혼석',5],['야생의 영혼석',7],['동토의 영혼석',12]]],
-['혹한','천옷','모자',[['탐닉의 마력석',8],['복수의 영혼석',40],['야생의 영혼석',35],['동토의 영혼석',55]]],
-['서리','천옷','상의',[['모독의 영혼석',5],['야생의 영혼석',7],['동토의 영혼석',12]]],
-['혹한','천옷','상의',[['망집의 마력석',8],['모독의 영혼석',40],['야생의 영혼석',35],['동토의 영혼석',55]]],
-['서리','천옷','하의',[['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
-['혹한','천옷','하의',[['복종의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
-['서리','천옷','장갑·신발',[['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
-['혹한','천옷','장갑·신발',[['복종의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]]];
+['서리','무기','전사','브로드 소드',[['흑철강괴',3],['특급 목재',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','대검전사','자이언트 블레이드',[['흑철강괴',3],['특급 목재',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','검술사','커브드 엣지소드',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','기사','샤프 트라이던트',[['흑철강괴',3],['특급 목재',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','궁수','커브드 보우',[['특급 목재+',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','장궁병','콤파운드 롱보우',[['특급 목재+',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','석궁사수','켈틱 크로스보우',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','마법사','커브드 완드',[['특급 목재+',3],['특급 가죽',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','빙결술사','프로스트 오브',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','화염술사','해머헤드 케인',[['흑철강괴',3],['특급 목재',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','전격술사','썬더스톰 코일',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','힐러','커브드 힐링 완드',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','사제','심볼 크로스 스태프',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','수도사','클래식 쿼터스태프',[['흑철강괴',3],['특급 목재',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','암흑술사','페더드 의식용 단검',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','음유시인','롱 류트',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','악사','라운드 하프',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','댄서','스파이크 탬버린',[['특급 목재+',3],['백금강괴',3],['복수의 영혼석',9],['파동의 영혼석',15],['동토의 영혼석',16]]],
+['서리','무기','도적','런들 대거',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','듀얼블레이드','커브드 듀얼소드',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','무기','격투가','비스트 너클',[['흑철강괴',3],['특급 가죽',3],['복수의 영혼석',9],['공명의 영혼석',15],['한파의 영혼석',16]]],
+['서리','장신구','목걸이','티어 가넷 네크리스',[['세공된 가넷ZZ',1],['흑철강괴',2],['복수의 영혼석',4],['모독의 영혼석',4],['파동의 영혼석',10],['한파의 영혼석',14]]],
+['서리','장신구','반지','티어 가넷 링',[['세공된 가넷ZZ',1],['흑철강괴',2],['모독의 영혼석',6],['야생의 영혼석',8],['동토의 영혼석',12]]],
+['서리','중갑','투구','철판 갑옷 투구',[['흑철강괴',2],['특급 가죽',2],['복수의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
+['서리','중갑','상의','철판 갑옷 상의',[['흑철강괴',3],['특급 옷감',3],['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
+['서리','중갑','장갑','철판 갑옷 장갑',[['흑철강괴',2],['특급 실크',3],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['서리','중갑','하의','철판 갑옷 하의',[['흑철강괴',3],['특급 옷감',3],['모독의 영혼석',5],['삼림의 영혼석',7],['동토의 영혼석',12]]],
+['서리','중갑','신발','철판 갑옷 신발',[['흑철강괴',2],['특급 가죽',2],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['서리','경갑','투구','징박은 가죽 갑옷 투구',[['특급 가죽+',2],['백금강괴',2],['복수의 영혼석',5],['삼림의 영혼석',7],['동토의 영혼석',12]]],
+['서리','경갑','상의','징박은 가죽 갑옷 상의',[['특급 가죽+',3],['특급 옷감',3],['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
+['서리','경갑','장갑','징박은 가죽 갑옷 장갑',[['특급 가죽+',2],['특급 실크',3],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['서리','경갑','하의','징박은 가죽 갑옷 하의',[['특급 가죽+',3],['특급 옷감',3],['모독의 영혼석',5],['야생의 영혼석',7],['한파의 영혼석',12]]],
+['서리','경갑','신발','징박은 가죽 갑옷 신발',[['특급 가죽+',2],['백금강괴',2],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['서리','천옷','투구','누비 전투복 투구',[['특급 옷감+',2],['특급 가죽',2],['복수의 영혼석',5],['야생의 영혼석',7],['동토의 영혼석',12]]],
+['서리','천옷','상의','누비 전투복 상의',[['특급 옷감+',3],['백금강괴',3],['모독의 영혼석',5],['야생의 영혼석',7],['동토의 영혼석',12]]],
+['서리','천옷','장갑','누비 전투복 장갑',[['특급 옷감+',2],['특급 실크',3],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['서리','천옷','하의','누비 전투복 하의',[['특급 옷감+',3],['특급 가죽',3],['모독의 영혼석',5],['삼림의 영혼석',7],['한파의 영혼석',12]]],
+['서리','천옷','신발','누비 전투복 신발',[['특급 옷감+',2],['백금강괴',2],['복수의 영혼석',5],['동토의 영혼석',7],['한파의 영혼석',7]]],
+['혹한','무기','전사','브로드 소드',[['흑철강괴',5],['특급 목재+',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','대검전사','자이언트 블레이드',[['흑철강괴',5],['특급 목재+',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','검술사','커브드 엣지소드',[['흑철강괴',5],['특급 가죽+',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','기사','샤프 트라이던트',[['흑철강괴',5],['특급 목재+',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','궁수','커브드 보우',[['특급 목재+',5],['특급 가죽+',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','장궁병','콤파운드 롱보우',[['특급 목재+',5],['특급 가죽+',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','석궁사수','켈틱 크로스보우',[['특급 목재+',5],['흑철강괴',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','마법사','커브드 완드',[['특급 목재+',5],['특급 가죽+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','빙결술사','프로스트 오브',[['특급 목재+',5],['흑철강괴',5],['탐닉의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','화염술사','해머헤드 케인',[['흑철강괴',5],['특급 목재+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','전격술사','썬더스톰 코일',[['흑철강괴',5],['특급 가죽+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','힐러','커브드 힐링 완드',[['특급 목재+',5],['흑철강괴',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','사제','심볼 크로스 스태프',[['특급 목재+',5],['흑철강괴',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','수도사','클래식 쿼터스태프',[['흑철강괴',5],['특급 목재+',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','암흑술사','페더드 의식용 단검',[['흑철강괴',5],['특급 가죽+',5],['망집의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','음유시인','롱 류트',[['특급 목재+',5],['흑철강괴',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','악사','라운드 하프',[['특급 목재+',5],['흑철강괴',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','댄서','스파이크 탬버린',[['특급 목재+',5],['흑철강괴',5],['복종의 마력석',15],['복수의 영혼석',80],['파동의 영혼석',75],['동토의 영혼석',90]]],
+['혹한','무기','도적','런들 대거',[['흑철강괴',5],['특급 가죽+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','듀얼블레이드','커브드 듀얼소드',[['흑철강괴',5],['특급 가죽+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','무기','격투가','비스트 너클',[['흑철강괴',5],['특급 가죽+',5],['탐닉의 마력석',15],['복수의 영혼석',80],['공명의 영혼석',75],['한파의 영혼석',90]]],
+['혹한','장신구','목걸이','티어 가넷 네크리스',[['세공된 가넷ZZ',1],['흑철강괴',4],['망집의 마력석',5],['복종의 마력석',5],['복수의 영혼석',30],['모독의 영혼석',30],['파동의 영혼석',50],['한파의 영혼석',75]]],
+['혹한','장신구','반지','티어 가넷 링',[['세공된 가넷ZZ',1],['흑철강괴',4],['탐닉의 마력석',8],['모독의 영혼석',55],['야생의 영혼석',40],['동토의 영혼석',60]]],
+['혹한','중갑','투구','철판 갑옷 투구',[['흑철강괴',4],['특급 가죽+',4],['탐닉의 마력석',8],['복수의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
+['혹한','중갑','상의','철판 갑옷 상의',[['흑철강괴',5],['특급 옷감+',5],['망집의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
+['혹한','중갑','장갑','철판 갑옷 장갑',[['흑철강괴',4],['특급 실크',6],['탐닉의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
+['혹한','중갑','하의','철판 갑옷 하의',[['흑철강괴',5],['특급 옷감+',5],['복종의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['동토의 영혼석',55]]],
+['혹한','중갑','신발','철판 갑옷 신발',[['흑철강괴',4],['특급 가죽+',4],['탐닉의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
+['혹한','경갑','투구','징박은 가죽 갑옷 투구',[['특급 가죽+',4],['흑철강괴',4],['탐닉의 마력석',8],['복수의 영혼석',40],['삼림의 영혼석',35],['동토의 영혼석',55]]],
+['혹한','경갑','상의','징박은 가죽 갑옷 상의',[['특급 가죽+',5],['특급 옷감+',5],['망집의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
+['혹한','경갑','장갑','징박은 가죽 갑옷 장갑',[['특급 가죽+',4],['특급 실크',6],['망집의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
+['혹한','경갑','하의','징박은 가죽 갑옷 하의',[['특급 가죽+',5],['특급 옷감+',5],['복종의 마력석',8],['모독의 영혼석',40],['야생의 영혼석',35],['한파의 영혼석',55]]],
+['혹한','경갑','신발','징박은 가죽 갑옷 신발',[['특급 가죽+',4],['흑철강괴',4],['망집의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
+['혹한','천옷','투구','누비 전투복 투구',[['특급 옷감+',4],['특급 가죽+',4],['탐닉의 마력석',8],['복수의 영혼석',40],['야생의 영혼석',35],['동토의 영혼석',55]]],
+['혹한','천옷','상의','누비 전투복 상의',[['특급 옷감+',5],['흑철강괴',5],['망집의 마력석',8],['모독의 영혼석',40],['야생의 영혼석',35],['동토의 영혼석',55]]],
+['혹한','천옷','장갑','누비 전투복 장갑',[['특급 옷감+',4],['특급 실크',6],['복종의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]],
+['혹한','천옷','하의','누비 전투복 하의',[['특급 옷감+',5],['특급 가죽+',5],['복종의 마력석',8],['모독의 영혼석',40],['삼림의 영혼석',35],['한파의 영혼석',55]]],
+['혹한','천옷','신발','누비 전투복 신발',[['특급 옷감+',4],['흑철강괴',4],['복종의 마력석',8],['복수의 영혼석',40],['동토의 영혼석',35],['한파의 영혼석',35]]]];
 const MG3S=[
 ['동토의 영혼석','영혼석',1,'서리 계곡 1층',''],
 ['한파의 영혼석','영혼석',1,'서리 계곡 2층',''],
@@ -4021,6 +4163,7 @@ const MG3S=[
 ['탐닉의 마력석','마력석',1,'룬다 어비스 해저에 버려진 신전','2026-12-21T06:00:00+09:00'],
 ['망집의 마력석','마력석',1,'룬다 어비스 환영의 닻','2026-12-21T06:00:00+09:00'],
 ['복종의 마력석','마력석',1,'룬다 어비스 진홍의 요람','2026-12-21T06:00:00+09:00']];/*@end:mado-gear-s3*/
+for(const r of MG3)CRAFT.push([r[0],r[3],r[1]==='무기'||r[1]==='장신구'?r[1]:'방어구',r[4].map(m=>m.join(' x')).join(' + ')]);
 const S3CLS=[
 ['전사','맹위','연속 베기가 전방으로 검기를 쏘는 기술로 바뀜. 검기가 맞을 때마다 재사용 대기 감소, 투지 최고조면 브레이크되지 않은 적에게 더 센 검기',['꺼지지 않는 희망','격노'],'카운터 어택의 아마란스 킥 발동 50→15%, 대신 아마란스 킥 피해 +42%·강타 피해 10% 버프 추가. 패기 적용 전장의 함성 다음 스킬 피해 70→50%'],
 ['대검전사','대지 파괴자','가르기가 짓뭉개기로 바뀜. 쓸 때마다 3단계까지 강해지고, 최고 단계에서 액티브 스킬 피해 증가',['버텨내기','큰곰자리'],'무자비+ 처단이 캐스팅·차지 피해 증가를 받지 않던 오류 수정'],
@@ -4095,7 +4238,7 @@ let TABS={};
 const PAGES={todo:['과제 알리미','오늘 할 일일·주간·주말 과제를 한국 시간에 맞춰 보여 줍니다. 페이지를 켜 둔 채 06:00이 지나면 목록과 체크가 저절로 바뀝니다.',pgTodo],mado:['마도 저항','',pgMado],codex:['룬 도감','',pgCodex],perf:['성능 개선','성능 개선을 하면 무엇이 바뀌고 무엇이 남는지, 헷갈리는 경우를 공식 근거와 예시로 정리합니다.',pgPerf],mem:['기억 각인','기억 각인으로 무엇이 바뀌고 남는지, 어떤 장비에 쓸 수 있는지, 헷갈리는 경우를 시즌 2 기준 공식 근거와 예시로 정리합니다.',pgMem],pal:['팔라딘 아티팩트','직업별 추천 5개 조합, 변신 누킹 세팅과의 기대 피해 비교, 아티팩트 35종 도감을 게임 설명 기준으로 보여 줍니다.',pgPal],gem:['보석 세공','스타프리즘 세공을 가장 적은 세공기로 끝내는 순서를 NEXON NOW 확률표와 공식 규칙으로 계산합니다. 은행 태그 바꾸기까지 고려합니다.',pgGem],lvc:['레벨업 카드','레벨업 보너스 카드 99장을 직업별 보조 능력치 순위로 고릅니다. 일반 카드 8가지 묶음과 특수 카드 20장을 게임 화면 기준으로 정리했습니다.',pgLvc],guide:['신규 육성 준비물','100레벨까지 키우는 스토리 과정의 필수 재료를 같은 재료끼리 합치고, 지금 가진 수량으로 어디까지 멈춤 없이 갈 수 있는지 계산합니다.',pgGuide],market:['거래소','거래소 전 품목의 시세와 급등·급락·품귀를 보고, 가공 수익과 장비 제작비, 물물교환 차익을 현재 시세로 계산합니다.',pgMarket],pet:['에픽 펫 추천','21개 직업별로 가장 효율 좋은 에픽 펫과 대안을 스탯 목표 근거와 함께 보여 줍니다.',pgPet],fbt:['필드 보스 칭호','필드 보스 7종 막타 칭호의 보조 능력치(치명타·강타 강화 등) 효과와, 21개 직업에 가장 효율적인 칭호를 근거와 함께 보여 줍니다.',pgFbt],barter:['물물교환',`가성비 좋은 교환 순위와 NPC 물물교환 ${BARTER.length}건, 골드 주간 상점 ${SHOP.length}건을 아이템·NPC·지역으로 찾고, 가공 대신 교환으로 얻는 재료를 캐릭터 수에 맞춰 계산합니다.`,pgBarter],class:['직업 정보','21개 직업의 주·부 스탯·개조·세공·장신구 세팅과 부위별 룬 사용 순위를 한눈에 봅니다.',pgClass],rune:['룬 역검색','룬을 고르면 어떤 직업이 몇 위로 쓰는지 자동으로 정리합니다.',pgRune],cmp:['직업 비교','두 직업의 세팅과 룬 TOP3를 나란히 비교하고 공통 룬을 찾습니다.',pgCmp],week:['주간 체크리스트','매주 월요일 06:00에 자동으로 초기화되는 주간 숙제입니다. 공식 가이드·업데이트 노트로 확인된 항목만 담았습니다.',pgWeek],link:['숙련 연계','공식 보너스표를 성급·강화 단계별로 조회하고, 무기 수치로 숙련 연계 추가 공격력을 자동 계산합니다.',pgLink],soul:['소울스트림','게임 화면의 소울 값 몇 개만 옮겨 적으면 주당 생산량, 다음 구간까지 남은 합계, 이번 주 구매 비용을 계산합니다.',pgSoul],proc:['가공 레시피','6개 가공 시설의 레시피 91개를 검색하고, 재료를 눌러 가공 단계를 따라갑니다.',pgProc],gath:['채집 바로찾기','아이템을 검색하면 어느 채집물에서 몇 레벨부터 얻는지 자동으로 정리합니다.',pgGath],vg:['유효 채집물 분류','보관함 정리용 판정: 정리 · 조금만 · 보관',pgVg],diag:['내 캐릭터 진단','룬·칭호·펫을 고르면, 직업별 룬 사용 순위·교체 신호·빌드·추천 칭호·에픽 펫과 비교합니다.',pgDiag],about:['출처 · 갱신','데이터 출처, 기준일, 갱신 방법입니다.',pgAbout]};
 function render(){if(!PAGES[S.page])S.page='class';const P=PAGES[S.page];$('pt').textContent=P[0];$('ps').textContent=P[1];$('dtg').style.display=P[1]?'':'none';$('page').innerHTML=P[2]();if(S.page==='link')linkCalc();if(S.page==='soul')soulCalc();if(S.page==='guide')qPaint();if(S.page==='mado')mdEnter();if(S.page==='gem')gmPaint();if(S.page==='pal')paPaint();if(S.page==='market'){mkEnter();mkLiqRun()}else if(S.page==='proc'||S.page==='barter'){mkLoad();mkLiqRun()}
  document.querySelectorAll('.nav[data-nav],.tab[data-nav]').forEach(b=>b.classList.toggle('on',b.dataset.nav===S.page));$('morebtn').classList.toggle('on',!TABS[S.page]);$('eb').textContent=NAV.find(n=>n[0]===S.page)[1];$('hole').classList.toggle('cp',S.page!=='todo');$('stale').innerHTML=staleHtml()}
-function go(p){if(p!==S.page&&PAGES[S.page])S.rec=[S.page,...(Array.isArray(S.rec)?S.rec:[]).filter(x=>x!==S.page&&x!==p)].slice(0,4);S.page=p;save();if(location.hash!=='#'+p)history.pushState(null,'','#'+p);$('sheet').hidden=true;render();window.scrollTo({top:0});if($('page').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('page').animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,easing:'cubic-bezier(.2,.7,.2,1)'})}
+function go(p){if(p!==S.page&&PAGES[S.page])S.rec=[S.page,...(Array.isArray(S.rec)?S.rec:[]).filter(x=>x!==S.page&&x!==p)].slice(0,4);S.page=p;save();if(location.hash!=='#'+p)history.pushState(null,'','#'+p);$('sheet').hidden=true;MK.sh=false;render();window.scrollTo({top:0});if($('page').animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)$('page').animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,easing:'cubic-bezier(.2,.7,.2,1)'})}
 
 /* ===== 어비스 구멍 타이머 ===== */
 /* 15분 열리고 닫힌 뒤 36시간 후 다시 열린다(주기·확인일은 data/datasets/abyss-hole.json). 점검이 끝나면 시각이 바뀌므로 점검 이후 회차는 계산하지 않고 새 기준 시각을 받는다
@@ -4240,7 +4383,7 @@ document.addEventListener('click',e=>{const t=e.target;let el;
  
  
  if(el=t.closest('#mdhb'))return mdHist();
- if(el=t.closest('[data-act="mdcraft"]')){S.mt='craft';S.mgt=el.dataset.t;S.mgp='all';return go('market')}
+ if(el=t.closest('[data-act="mdcraft"]')){S.mt='craft';MK.cw=MK.cm=null;MK.sh=false;S.mgt=el.dataset.t;S.mgp='all';return go('market')}
  if(el=t.closest('[data-cxv]')){S.cxv=el.dataset.cxv;S.cxsel='';save();return render()}
  if(t.closest('#rnd')){if(t.id==='rnd')return rnClose();if(el=t.closest('[data-cxo]'))return el.dataset.cxo?rnOpen(el.dataset.cxo):rnClose();if(el=t.closest('[data-cbadd]')){rnClose();cbAdd(el.dataset.cbadd);if(S.cxv==='b')cbPaint(1);else if(S.cxv==='c')cmPaint();return}if(t.closest('[data-cxs]'))return;if(t.closest('[data-cmls],[data-cxu]'))rnClose()}
  if((el=t.closest('[data-rk]'))&&!el.closest('.cmc'))return rnOpen(el.dataset.rk);
@@ -4297,17 +4440,22 @@ document.addEventListener('click',e=>{const t=e.target;let el;
  if(el=t.closest('[data-mclose]')){$('mdlg').close();return}
  if(el=t.closest('[data-mi]')){mkOpen(+el.dataset.mi,MK.rows.get(+el.dataset.mr));return}
  if(el=t.closest('[data-mchat]')){if(MK.selR)mkChat(MK.sel,MK.selR.name);return}
- if(el=t.closest('[data-cr]')){const k=el.dataset.cr;MK.co.has(k)?MK.co.delete(k):MK.co.add(k);return}
- if(el=t.closest('[data-mgt]')){S.mgt=el.dataset.mgt;save();return render()}
- if(el=t.closest('[data-mgp]')){S.mgp=el.dataset.mgp;save();return render()}
- if(el=t.closest('[data-mgm]')){S.mgm=el.dataset.mgm;save();return render()}
- if(el=t.closest('[data-mgs]')){S.mgs=S.mgs?0:1;save();return render()}
+ if(el=t.closest('[data-csx]'))return mxSheet(false);
+ if(el=t.closest('[data-cs]'))return mxSel(el.dataset.cs,1);
+ if(el=t.closest('[data-cw]')){MK.cw=+el.dataset.cw;return mxRp()}
+ if(el=t.closest('[data-cm]')){const i=+el.dataset.cm;MK.cm=MK.cm===i?null:i;return mxRp()}
+ if(el=t.closest('[data-mgx]')){S.mgx=S.mgx?0:1;return mkRr(el)}
+ if(el=t.closest('[data-mgt]')){S.mgt=el.dataset.mgt;MK.cw=MK.cm=null;return mkRr(el)}
+ if(el=t.closest('[data-mgp]')){S.mgp=el.dataset.mgp;return mkRr(el)}
+ if(el=t.closest('[data-mgm]')){S.mgm=el.dataset.mgm;return mkRr(el)}
+ if(el=t.closest('[data-mgr]')){S.mgr=S.mgr?0:1;save();return render()}
+ if(el=t.closest('[data-mgs]')){S.mgs=S.mgs?0:1;return mkRr(el)}
  if(el=t.closest('[data-mkc]')){const a=el.dataset.mkc;if(a==='connect')return mkConnect();if(a==='off')return mkOff();MK.q.clear();MK.at=0;mkLoad(true);if(S.mt==='board')mkBoard();if(S.mt==='craft')mkCraft();return}
- if(el=t.closest('[data-mt]')){S.mt=el.dataset.mt;save();return render()}
- if(el=t.closest('[data-mr]')){S.mr=el.dataset.mr;S.mq='';save();return render()}
- if(el=t.closest('[data-mc]')){S.mc=el.dataset.mc;save();return render()}
- if(el=t.closest('[data-mpf]')){S.mpf=el.dataset.mpf;save();return render()}
- if(el=t.closest('[data-mb]')){S.mb=el.dataset.mb;save();return render()}
+ if(el=t.closest('[data-mt]')){S.mt=el.dataset.mt;MK.sh=false;MK.cw=MK.cm=null;return mkRr(el)}
+ if(el=t.closest('[data-mr]')){S.mr=el.dataset.mr;S.mq='';return mkRr(el)}
+ if(el=t.closest('[data-mc]')){S.mc=el.dataset.mc;return mkRr(el)}
+ if(el=t.closest('[data-mpf]')){S.mpf=el.dataset.mpf;return mkRr(el)}
+ if(el=t.closest('[data-mb]')){S.mb=el.dataset.mb;return mkRr(el)}
  if(el=t.closest('[data-mrg]')){S.mrg=+el.dataset.mrg;save();$('mrgs').innerHTML=mkChips('mrg',MK_RG);mkHist(MK.sel);return}
  if(el=t.closest('[data-mpat]')){el.disabled=true;mkPatHr(MK.sel);return}
  if(el=t.closest('[data-mpin]')){const k=+el.dataset.mpin,i=S.mw.findIndex(w=>w.k===k),x=MK.seen[k];if(i>=0)S.mw.splice(i,1);else if(S.mw.length>=MK_PINS)toast('관심 품목은 최대 '+MK_PINS+'개입니다.');else if(x)S.mw.push({k,n:x.name,t:0,d:'down'});save();$('mpin').innerHTML=mkPin(k);mkPaint();return}
@@ -4364,7 +4512,10 @@ document.addEventListener('change',e=>{const el=e.target;if(el.id==='vgb'||el.id
  
  if(el.dataset&&el.dataset.mdi){const[i,f]=el.dataset.mdi.split('.'),r=S.md.inv[+i];if(!r)return;if(f==='p'&&MD_PN.includes(el.value))r.p=el.value;if(f==='t'&&MD_TY.includes(el.value))r.t=el.value;if(f==='tr')r.tr=el.checked?1:0;if(f==='o')r.o=el.checked?1:0;save();if(f==='p'){$('mdinv').innerHTML=mdInvHtml();document.querySelector(`[data-mdi="${i}.p"]`)?.focus()}return mdPaint()}
  {const L={mdc:[MD_CLS,'c']}[el.id];if(L&&L[0].includes(el.value)){S.md[L[1]]=el.value;mdKind();save();const k=document.getElementById('mdkind');if(k)k.innerHTML=mdKindTxt();mdPaint()}}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.cxsel&&$('cxw')){S.cxsel='';save();cxSel();return}if(e.key==='Enter'&&e.target.classList?.contains('ccard'))e.target.click();if(e.key==='Enter'&&e.target.id==='mkk')mkConnect();if(e.key==='Enter'&&e.target.id==='hbi'){e.preventDefault();holeSet()}if(e.key==='Enter'&&e.target.id==='hbk'){e.preventDefault();holeTk(false)}if(e.key==='Escape')$('sheet').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MK.sh&&$('mxg')&&!$('mdlg')?.open)return mxSheet(false);
+ const mg=e.target.closest?.('.mxv g[role=button]');if(mg&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mg.dispatchEvent(new MouseEvent('click',{bubbles:true}));return}
+ const mr=e.target.closest?.('.mxr[data-cs]');if(mr&&/^Arrow(Up|Down)$/.test(e.key)){const n=e.key==='ArrowDown'?mr.nextElementSibling:mr.previousElementSibling;if(n&&n.matches('.mxr')){e.preventDefault();n.focus();if(innerWidth>=1200)mxSel(n.dataset.cs)}return}
+ if(e.key==='Escape'&&S.cxsel&&$('cxw')){S.cxsel='';save();cxSel();return}if(e.key==='Enter'&&e.target.classList?.contains('ccard'))e.target.click();if(e.key==='Enter'&&e.target.id==='mkk')mkConnect();if(e.key==='Enter'&&e.target.id==='hbi'){e.preventDefault();holeSet()}if(e.key==='Enter'&&e.target.id==='hbk'){e.preventDefault();holeTk(false)}if(e.key==='Escape')$('sheet').hidden=true});
 
 /* ===== 시작 ===== */
 const navBtn=([id,,lb])=>`<button class="nav" data-nav="${id}">${svg(id)}<span>${lb}</span></button>`;

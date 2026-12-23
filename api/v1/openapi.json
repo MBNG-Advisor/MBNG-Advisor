@@ -706,7 +706,7 @@
     "/v1/mado-gear-s3.json": {
       "get": {
         "summary": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
-        "description": "서리의 장비·혹한의 장비를 만드는 데 드는 영혼석·마력석 수량(무기는 클래스 계열별, 장신구·방어구는 부위별)과 재료를 얻는 곳",
+        "description": "서리의 장비·혹한의 장비 76종을 만드는 데 드는 재료 전체와, 공지에 나온 영혼석·마력석 수량(무기는 클래스 계열별, 장신구·방어구는 부위별), 재료를 얻는 곳",
         "tags": [
           "데이터"
         ],
@@ -791,6 +791,12 @@
                     "data": {
                       "type": "object",
                       "properties": {
+                        "equipment": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/MadoGearS3Equipment"
+                          }
+                        },
                         "recipes": {
                           "type": "array",
                           "items": {
@@ -1995,6 +2001,83 @@
             "type": "integer",
             "minimum": 0,
             "description": "아군 회복에 적용될 때 일반 값 대신 쓰이는 값"
+          },
+          "src": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "출처 id 목록(sources.json)"
+          }
+        }
+      },
+      "MadoGearS3Equipment": {
+        "type": "object",
+        "required": [
+          "grade",
+          "type",
+          "class",
+          "slot",
+          "item",
+          "materials",
+          "src"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "grade": {
+            "type": "string",
+            "enum": [
+              "서리",
+              "혹한"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "무기",
+              "장신구",
+              "중갑",
+              "경갑",
+              "천옷"
+            ]
+          },
+          "class": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "무기를 쓰는 클래스. 무기가 아니면 null"
+          },
+          "slot": {
+            "type": "string",
+            "description": "무기·목걸이·반지·투구·상의·장갑·하의·신발"
+          },
+          "item": {
+            "type": "string",
+            "description": "장비 이름(앞의 \"서리의\"·\"혹한의\"는 뺌)"
+          },
+          "materials": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "qty"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "qty": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
           },
           "src": {
             "type": "array",

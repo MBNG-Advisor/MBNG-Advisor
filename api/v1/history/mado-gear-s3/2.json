@@ -1,0 +1,3774 @@
+{
+  "api": "MBNG Advisor 데이터 API",
+  "version": "v1",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
+  },
+  "attribution": "MBNG Advisor (https://mbng-advisor.github.io/MBNG-Advisor/)",
+  "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
+  "dataset": "mado-gear-s3",
+  "title": "시즌 3 마도 저항 장비(서리·혹한) 제작 재료",
+  "revision": 2,
+  "date": "2026-12-24",
+  "summary": "서리·혹한 장비 76종의 재료 전체 추가: 금속·목재·가죽·옷감·실크·보석",
+  "hash": "d9531592cb8ee9cd",
+  "params": {
+    "season": 3,
+    "recipe_stone_ratio": 0.5
+  },
+  "data": {
+    "equipment": [
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "전사",
+        "slot": "무기",
+        "item": "브로드 소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 목재",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "대검전사",
+        "slot": "무기",
+        "item": "자이언트 블레이드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 목재",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "검술사",
+        "slot": "무기",
+        "item": "커브드 엣지소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "기사",
+        "slot": "무기",
+        "item": "샤프 트라이던트",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 목재",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "궁수",
+        "slot": "무기",
+        "item": "커브드 보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "장궁병",
+        "slot": "무기",
+        "item": "콤파운드 롱보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "석궁사수",
+        "slot": "무기",
+        "item": "켈틱 크로스보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "마법사",
+        "slot": "무기",
+        "item": "커브드 완드",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "빙결술사",
+        "slot": "무기",
+        "item": "프로스트 오브",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "화염술사",
+        "slot": "무기",
+        "item": "해머헤드 케인",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 목재",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "전격술사",
+        "slot": "무기",
+        "item": "썬더스톰 코일",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "힐러",
+        "slot": "무기",
+        "item": "커브드 힐링 완드",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "사제",
+        "slot": "무기",
+        "item": "심볼 크로스 스태프",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "수도사",
+        "slot": "무기",
+        "item": "클래식 쿼터스태프",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 목재",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "암흑술사",
+        "slot": "무기",
+        "item": "페더드 의식용 단검",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "음유시인",
+        "slot": "무기",
+        "item": "롱 류트",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "악사",
+        "slot": "무기",
+        "item": "라운드 하프",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "댄서",
+        "slot": "무기",
+        "item": "스파이크 탬버린",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "도적",
+        "slot": "무기",
+        "item": "런들 대거",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "듀얼블레이드",
+        "slot": "무기",
+        "item": "커브드 듀얼소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "class": "격투가",
+        "slot": "무기",
+        "item": "비스트 너클",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "장신구",
+        "class": null,
+        "slot": "목걸이",
+        "item": "티어 가넷 네크리스",
+        "materials": [
+          {
+            "name": "세공된 가넷ZZ",
+            "qty": 1
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 4
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 4
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 10
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 14
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "장신구",
+        "class": null,
+        "slot": "반지",
+        "item": "티어 가넷 링",
+        "materials": [
+          {
+            "name": "세공된 가넷ZZ",
+            "qty": 1
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 2
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 6
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 8
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "class": null,
+        "slot": "투구",
+        "item": "철판 갑옷 투구",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 2
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "class": null,
+        "slot": "상의",
+        "item": "철판 갑옷 상의",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 옷감",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "class": null,
+        "slot": "장갑",
+        "item": "철판 갑옷 장갑",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 2
+          },
+          {
+            "name": "특급 실크",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "class": null,
+        "slot": "하의",
+        "item": "철판 갑옷 하의",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 3
+          },
+          {
+            "name": "특급 옷감",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "class": null,
+        "slot": "신발",
+        "item": "철판 갑옷 신발",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 2
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "class": null,
+        "slot": "투구",
+        "item": "징박은 가죽 갑옷 투구",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 2
+          },
+          {
+            "name": "백금강괴",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "class": null,
+        "slot": "상의",
+        "item": "징박은 가죽 갑옷 상의",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 3
+          },
+          {
+            "name": "특급 옷감",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "class": null,
+        "slot": "장갑",
+        "item": "징박은 가죽 갑옷 장갑",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 2
+          },
+          {
+            "name": "특급 실크",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "class": null,
+        "slot": "하의",
+        "item": "징박은 가죽 갑옷 하의",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 3
+          },
+          {
+            "name": "특급 옷감",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "class": null,
+        "slot": "신발",
+        "item": "징박은 가죽 갑옷 신발",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 2
+          },
+          {
+            "name": "백금강괴",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "class": null,
+        "slot": "투구",
+        "item": "누비 전투복 투구",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 2
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "class": null,
+        "slot": "상의",
+        "item": "누비 전투복 상의",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 3
+          },
+          {
+            "name": "백금강괴",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "class": null,
+        "slot": "장갑",
+        "item": "누비 전투복 장갑",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 2
+          },
+          {
+            "name": "특급 실크",
+            "qty": 3
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "class": null,
+        "slot": "하의",
+        "item": "누비 전투복 하의",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 3
+          },
+          {
+            "name": "특급 가죽",
+            "qty": 3
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "class": null,
+        "slot": "신발",
+        "item": "누비 전투복 신발",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 2
+          },
+          {
+            "name": "백금강괴",
+            "qty": 2
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "전사",
+        "slot": "무기",
+        "item": "브로드 소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "대검전사",
+        "slot": "무기",
+        "item": "자이언트 블레이드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "검술사",
+        "slot": "무기",
+        "item": "커브드 엣지소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "기사",
+        "slot": "무기",
+        "item": "샤프 트라이던트",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "궁수",
+        "slot": "무기",
+        "item": "커브드 보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "장궁병",
+        "slot": "무기",
+        "item": "콤파운드 롱보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "석궁사수",
+        "slot": "무기",
+        "item": "켈틱 크로스보우",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "마법사",
+        "slot": "무기",
+        "item": "커브드 완드",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "빙결술사",
+        "slot": "무기",
+        "item": "프로스트 오브",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "화염술사",
+        "slot": "무기",
+        "item": "해머헤드 케인",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "전격술사",
+        "slot": "무기",
+        "item": "썬더스톰 코일",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "힐러",
+        "slot": "무기",
+        "item": "커브드 힐링 완드",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "사제",
+        "slot": "무기",
+        "item": "심볼 크로스 스태프",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "수도사",
+        "slot": "무기",
+        "item": "클래식 쿼터스태프",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "암흑술사",
+        "slot": "무기",
+        "item": "페더드 의식용 단검",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "음유시인",
+        "slot": "무기",
+        "item": "롱 류트",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "악사",
+        "slot": "무기",
+        "item": "라운드 하프",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "댄서",
+        "slot": "무기",
+        "item": "스파이크 탬버린",
+        "materials": [
+          {
+            "name": "특급 목재+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "도적",
+        "slot": "무기",
+        "item": "런들 대거",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "듀얼블레이드",
+        "slot": "무기",
+        "item": "커브드 듀얼소드",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "class": "격투가",
+        "slot": "무기",
+        "item": "비스트 너클",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "장신구",
+        "class": null,
+        "slot": "목걸이",
+        "item": "티어 가넷 네크리스",
+        "materials": [
+          {
+            "name": "세공된 가넷ZZ",
+            "qty": 1
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 5
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 30
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 30
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 50
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 75
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "장신구",
+        "class": null,
+        "slot": "반지",
+        "item": "티어 가넷 링",
+        "materials": [
+          {
+            "name": "세공된 가넷ZZ",
+            "qty": 1
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 55
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 60
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "class": null,
+        "slot": "투구",
+        "item": "철판 갑옷 투구",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "class": null,
+        "slot": "상의",
+        "item": "철판 갑옷 상의",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "class": null,
+        "slot": "장갑",
+        "item": "철판 갑옷 장갑",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "특급 실크",
+            "qty": 6
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "class": null,
+        "slot": "하의",
+        "item": "철판 갑옷 하의",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "class": null,
+        "slot": "신발",
+        "item": "철판 갑옷 신발",
+        "materials": [
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "class": null,
+        "slot": "투구",
+        "item": "징박은 가죽 갑옷 투구",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "class": null,
+        "slot": "상의",
+        "item": "징박은 가죽 갑옷 상의",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "class": null,
+        "slot": "장갑",
+        "item": "징박은 가죽 갑옷 장갑",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "특급 실크",
+            "qty": 6
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "class": null,
+        "slot": "하의",
+        "item": "징박은 가죽 갑옷 하의",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "class": null,
+        "slot": "신발",
+        "item": "징박은 가죽 갑옷 신발",
+        "materials": [
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "class": null,
+        "slot": "투구",
+        "item": "누비 전투복 투구",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 4
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 4
+          },
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "class": null,
+        "slot": "상의",
+        "item": "누비 전투복 상의",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 5
+          },
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "class": null,
+        "slot": "장갑",
+        "item": "누비 전투복 장갑",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 4
+          },
+          {
+            "name": "특급 실크",
+            "qty": 6
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "class": null,
+        "slot": "하의",
+        "item": "누비 전투복 하의",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 5
+          },
+          {
+            "name": "특급 가죽+",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "class": null,
+        "slot": "신발",
+        "item": "누비 전투복 신발",
+        "materials": [
+          {
+            "name": "특급 옷감+",
+            "qty": 4
+          },
+          {
+            "name": "흑철강괴",
+            "qty": 4
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ingame-mado-s3-craft",
+          "ntc-3604750"
+        ]
+      }
+    ],
+    "recipes": [
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "전사 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "전사 계열",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "궁수 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "궁수 계열",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "마법사 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "마법사 계열",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "힐러 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "힐러 계열",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "음유시인 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "음유시인 계열",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "무기",
+        "target": "도적 계열",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 9
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 15
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 16
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "무기",
+        "target": "도적 계열",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 15
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 80
+          },
+          {
+            "name": "공명의 영혼석",
+            "qty": 75
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 90
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "장신구",
+        "target": "목걸이",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 4
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 4
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 10
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 14
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "장신구",
+        "target": "목걸이",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 5
+          },
+          {
+            "name": "복종의 마력석",
+            "qty": 5
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 30
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 30
+          },
+          {
+            "name": "파동의 영혼석",
+            "qty": 50
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 75
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "장신구",
+        "target": "반지",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 6
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 8
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "장신구",
+        "target": "반지",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 55
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 60
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "중갑",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "중갑",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "경갑",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "경갑",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "target": "모자",
+        "materials": [
+          {
+            "name": "탐닉의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "target": "상의",
+        "materials": [
+          {
+            "name": "망집의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "야생의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "모독의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 12
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "target": "하의",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "모독의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "삼림의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 55
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "서리",
+        "type": "천옷",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "복수의 영혼석",
+            "qty": 5
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 7
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 7
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "grade": "혹한",
+        "type": "천옷",
+        "target": "장갑·신발",
+        "materials": [
+          {
+            "name": "복종의 마력석",
+            "qty": 8
+          },
+          {
+            "name": "복수의 영혼석",
+            "qty": 40
+          },
+          {
+            "name": "동토의 영혼석",
+            "qty": 35
+          },
+          {
+            "name": "한파의 영혼석",
+            "qty": 35
+          }
+        ],
+        "src": [
+          "ntc-3604750"
+        ]
+      }
+    ],
+    "stones": [
+      {
+        "name": "동토의 영혼석",
+        "kind": "영혼석",
+        "new": true,
+        "where": "서리 계곡 1층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "한파의 영혼석",
+        "kind": "영혼석",
+        "new": true,
+        "where": "서리 계곡 2층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "복수의 영혼석",
+        "kind": "영혼석",
+        "new": true,
+        "where": "페론 고분 심층 1층, 심층 던전 매우 어려움",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "모독의 영혼석",
+        "kind": "영혼석",
+        "new": true,
+        "where": "페론 고분 심층 2층, 심층 던전 매우 어려움",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "야생의 영혼석",
+        "kind": "영혼석",
+        "new": false,
+        "where": "피오드 던전 1층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "삼림의 영혼석",
+        "kind": "영혼석",
+        "new": false,
+        "where": "피오드 던전 2층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "공명의 영혼석",
+        "kind": "영혼석",
+        "new": false,
+        "where": "룬다 던전 1층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "파동의 영혼석",
+        "kind": "영혼석",
+        "new": false,
+        "where": "룬다 던전 2층",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "탐닉의 마력석",
+        "kind": "마력석",
+        "new": true,
+        "where": "룬다 어비스 해저에 버려진 신전",
+        "from": "2026-12-21T06:00:00+09:00",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "망집의 마력석",
+        "kind": "마력석",
+        "new": true,
+        "where": "룬다 어비스 환영의 닻",
+        "from": "2026-12-21T06:00:00+09:00",
+        "src": [
+          "ntc-3604750"
+        ]
+      },
+      {
+        "name": "복종의 마력석",
+        "kind": "마력석",
+        "new": true,
+        "where": "룬다 어비스 진홍의 요람",
+        "from": "2026-12-21T06:00:00+09:00",
+        "src": [
+          "ntc-3604750"
+        ]
+      }
+    ]
+  }
+}

@@ -250,7 +250,7 @@ const APPGEN = {
   },
   'summon-barrier': d => `const OMEN_START=${d.tables.schedule[0].start_minute};`,
   'mado-resist': d => `const MD_CAP=${d.params.cap_pct},MD_FX=${js(d.tables.examples.map(e => [e.over, e.final_damage_pct]))};\nconst MD_PRESS=${rowsJs(d.tables.content_pressure.map(p => [p.content, p.difficulty, p.from || '', p.need_power, p.rec_power, p.over_power, p.need_resist, p.pressure]))};`,
-  'mado-gear-s3': d => `const MG3_DATE=${js(d.verified_at)},MG3_SRC=${js(relPath(d.tables.recipes[0].src[0]))};\nconst MG3=${rowsJs(d.tables.recipes.map(r => [r.grade, r.type, r.target, r.materials.map(m => [m.name, m.qty])]))};\nconst MG3S=${rowsJs(d.tables.stones.map(s => [s.name, s.kind, s.new ? 1 : 0, s.where, s.from || '']))};`,
+  'mado-gear-s3': d => `const MG3_DATE=${js(sources[d.tables.equipment[0].src[0]].checked)},MG3_SRC=${js(relPath(d.tables.recipes[0].src[0]))};\nconst MG3=${rowsJs(d.tables.equipment.map(r => [r.grade, r.type, r.class || r.slot, r.item, r.materials.map(m => [m.name, m.qty])]))};\nconst MG3S=${rowsJs(d.tables.stones.map(s => [s.name, s.kind, s.new ? 1 : 0, s.where, s.from || '']))};`,
   'season3-schedule': d => `const S3_DATE=${js(d.verified_at)};\nconst S3SCH=${rowsJs(d.tables.changes.map(c => [c.at, c.when, c.area, c.change, c.src.map(k => [relPath(k), label(k)])]))};`,
   'rune-engraving-rate': d => `const RUNE_RATE=${js(d.tables.rates.map(r => [r.grade, r.stars, r.rate_pct]))},RUNE_EMB=${d.params.emblem_rate_pct};`,
   'abyss-hole': d => { const c = d.tables.cycle[0]; return `const HOLE_OPEN=${c.open_minutes}*6e4,HOLE_CY=${c.cycle_minutes}*6e4,HOLE_DATE=${js(d.verified_at)};` },

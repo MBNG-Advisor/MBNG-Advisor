@@ -78,9 +78,10 @@
       "auto": false,
       "verified_at": "2026-12-17",
       "state": "ok",
-      "revision": 1,
+      "revision": 2,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json",
       "tables": {
+        "equipment": 76,
         "recipes": 40,
         "stones": 11
       }
