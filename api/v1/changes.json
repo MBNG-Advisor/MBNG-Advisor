@@ -9,6 +9,21 @@
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "changes": [
     {
+      "date": "2026-12-23",
+      "at": "2026-12-23T01:25:20Z",
+      "auto": true,
+      "datasets": [
+        "maintenance"
+      ],
+      "summary": "점검 일정: 12/23 정기점검 06:00~09:00 완료",
+      "details": [
+        "(완료) 12/23(수) 정기점검 안내 (06:00 ~ 09:00) (https://mabinogimobile.nexon.com/News/Notice/3609746)"
+      ],
+      "src": [
+        "board-notice"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "datasets": [
         "season3-schedule",

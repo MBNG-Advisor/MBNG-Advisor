@@ -106,7 +106,7 @@
       "auto": true,
       "verified_at": "2026-12-23",
       "state": "ok",
-      "revision": 14,
+      "revision": 15,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
         "schedule": 25

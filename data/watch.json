@@ -80,8 +80,9 @@
         "3607019": "(수정) 카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내",
         "3607031": "12/17(목) 운영정책 위반 계정 조사 안내",
         "3607117": "(완료) 12/18(금) 임시점검 안내(06:00 ~ 09:30)",
-        "3609746": "12/23(수) 정기점검 안내 (06:00 ~ 11:30)",
-        "3609856": "12/23(수) 신규 스페셜 패키지 안내"
+        "3609746": "(완료) 12/23(수) 정기점검 안내 (06:00 ~ 09:00)",
+        "3609856": "12/23(수) 신규 스페셜 패키지 안내",
+        "3610262": "1월 라이브 방송 사전 설문조사 안내"
       }
     },
     "News/Update": {
@@ -101,7 +102,7 @@
         "3586879": "11/26(목) 업데이트 노트",
         "3592472": "12/3(목) 업데이트 노트",
         "3605161": "(추가) 12/17(목) 업데이트 노트",
-        "3609839": "12/23(수) 업데이트 노트"
+        "3609839": "(추가) 12/23(수) 업데이트 노트"
       }
     }
   },
@@ -3426,6 +3427,53 @@
           "클리어 전리품"
         ]
       }
+    },
+    {
+      "key": "notice-3610262",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3610262",
+      "title": "1월 라이브 방송 사전 설문조사 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3610262",
+      "date": "2026-12-23",
+      "detected_at": "2026-12-23T01:25:15Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
+    },
+    {
+      "key": "update-3609839-8009f8",
+      "kind": "post-edited",
+      "board": "News/Update",
+      "post_id": "3609839",
+      "title": "(추가) 12/23(수) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+      "date": "2026-12-23",
+      "detected_at": "2026-12-23T01:25:10Z",
+      "datasets": [
+        "leveling-materials",
+        "season3-schedule",
+        "weekly"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "season3-schedule": [
+          "시즌3",
+          "시즌 3",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ],
+        "weekly": [
+          "클리어 전리품"
+        ]
+      }
     }
   ],
   "posts": {
@@ -3605,11 +3653,11 @@
       "checked": "2026-12-22"
     },
     "News/Notice/3609746": {
-      "hash": "719c745c8cb59afe3fd45537dc8dda7476f3a3bb9165764a79e91e97922584dd",
+      "hash": "ae94b6bcf3fed5af7168b7d27f3e3be80d2fdf0d2d994d476f957cdb30c9c841",
       "date": "2026-12-21",
-      "title": "12/23(수) 정기점검 안내 (06:00 ~ 11:30)",
+      "title": "(완료) 12/23(수) 정기점검 안내 (06:00 ~ 09:00)",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3609746",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     "News/Notice/3609856": {
       "hash": "3184a018301c90f89ae5bc32eb0503b732bd504957b32447f28ec9addcc18848",
@@ -3617,6 +3665,13 @@
       "title": "12/23(수) 신규 스페셜 패키지 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3609856",
       "checked": "2026-12-22"
+    },
+    "News/Notice/3610262": {
+      "hash": "7e7900f1f1b1c70e7de5208d4cebccd25183383536d6dc234dcd0e021923c598",
+      "date": "2026-12-23",
+      "title": "1월 라이브 방송 사전 설문조사 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3610262",
+      "checked": "2026-12-23"
     },
     "News/Update/3605161": {
       "hash": "ca7cb7558b018126aa2a28b953aa8d73025f8f01dbcea50a601494f1e00785a2",
@@ -3626,11 +3681,11 @@
       "checked": "2026-12-22"
     },
     "News/Update/3609839": {
-      "hash": "34ab772d26e9f930e748ae73843f63a0271ea00cf43d4474f79fca092728f2c3",
+      "hash": "bf2d9945da77e162846450c19b7a2816111ba5b0021453f4819aea3f10f9dff4",
       "date": "2026-12-22",
-      "title": "12/23(수) 업데이트 노트",
+      "title": "(추가) 12/23(수) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     }
   }
 }

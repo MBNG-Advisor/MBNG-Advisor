@@ -27,6 +27,31 @@
           "나이트메어 드릴",
           "룬다 어비스"
         ]
+      },
+      {
+        "key": "notice-3610262",
+        "kind": "post",
+        "title": "1월 라이브 방송 사전 설문조사 안내",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3610262",
+        "date": "2026-12-23",
+        "detected_at": "2026-12-23T01:25:15Z",
+        "matched": [
+          "시즌3"
+        ]
+      },
+      {
+        "key": "update-3609839-8009f8",
+        "kind": "post-edited",
+        "title": "(추가) 12/23(수) 업데이트 노트",
+        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+        "date": "2026-12-23",
+        "detected_at": "2026-12-23T01:25:10Z",
+        "matched": [
+          "시즌3",
+          "시즌 3",
+          "나이트메어 드릴",
+          "룬다 어비스"
+        ]
       }
     ]
   },

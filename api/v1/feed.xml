@@ -6,7 +6,16 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Tue, 22 Dec 2026 09:57:59 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:25:20 GMT</lastBuildDate>
+<item>
+<title>점검 일정 · 점검 일정: 12/23 정기점검 06:00~09:00 완료</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-d5391672131440ef</guid>
+<pubDate>Wed, 23 Dec 2026 01:25:20 GMT</pubDate>
+<category>maintenance</category>
+<description>(완료) 12/23(수) 정기점검 안내 (06:00 ~ 09:00) (https://mabinogimobile.nexon.com/News/Notice/3609746)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 추가 4건</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
@@ -571,21 +580,6 @@ NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(�
 출처: 11/5(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3575034
 출처: 뱅가드 브리치 가이드 https://mabinogimobile.nexon.com/Info/Guide/3344477
 출처: 레이드 가이드 https://mabinogimobile.nexon.com/Info/Guide/2839865</description>
-</item>
-<item>
-<title>숙련 연계 각인 룬 보너스·주간 숙제·소울스트림 생산·주간 구매·신규 육성 스토리 필수 재료·불길한 소환의 결계 시간·마도 저항 초과 피해·룬 각인 성공률(시즌 2) · API 첫 공개</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json</link>
-<guid isPermaLink="false">mbng-a519bb3547b65f4c</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
-<category>link-bonus</category>
-<category>weekly</category>
-<category>soulstream</category>
-<category>leveling-materials</category>
-<category>summon-barrier</category>
-<category>mado-resist</category>
-<category>rune-engraving-rate</category>
-<description>넥슨 공식 공개 글과 게임 화면 직접 확인만 근거로 하는 7종을 공개
-값은 앱에 쓰던 값과 같고, 데이터마다 기존 확인일을 그대로 verified_at으로 둠</description>
 </item>
 </channel>
 </rss>
