@@ -12,8 +12,20 @@
   "description": "숙련 연계 대상 무기의 ★와 각인 강화 단계별 각인 룬 값, 아군 회복에 적용될 때의 대체 값, 추가 공격력 계산식",
   "verified_at": "2026-10-27",
   "status": {
-    "state": "ok",
-    "pending": []
+    "state": "check_needed",
+    "pending": [
+      {
+        "key": "notice-3595154-bbc7a84",
+        "kind": "post-body-changed",
+        "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
+        "date": "2026-12-23",
+        "detected_at": "2026-12-23T12:17:12Z",
+        "matched": [
+          "숙련 연계"
+        ]
+      }
+    ]
   },
   "params": {
     "diff_rate": 0.4,

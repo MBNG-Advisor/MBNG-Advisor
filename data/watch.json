@@ -3429,6 +3429,41 @@
       }
     },
     {
+      "key": "notice-3595154-bbc7a84",
+      "kind": "post-body-changed",
+      "board": "News/Notice",
+      "post_id": "3595154",
+      "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
+      "date": "2026-12-23",
+      "detected_at": "2026-12-23T12:17:12Z",
+      "datasets": [
+        "link-bonus",
+        "season3-schedule",
+        "soulstream",
+        "weekly"
+      ],
+      "matched": {
+        "link-bonus": [
+          "숙련 연계"
+        ],
+        "season3-schedule": [
+          "나이트메어 드릴"
+        ],
+        "soulstream": [
+          "소울스트림",
+          "소울 구매"
+        ],
+        "weekly": [
+          "주간 보상",
+          "주간 미션",
+          "펫 원정대",
+          "아르바이트",
+          "협동 미션"
+        ]
+      }
+    },
+    {
       "key": "notice-3610262",
       "kind": "post",
       "board": "News/Notice",
@@ -3521,7 +3556,7 @@
       "checked": "2026-12-21"
     },
     "News/Notice/3595154": {
-      "hash": "5bd55c5906ad1ce00bb81a02f1d02b6bd0a3c56b2f3918c230c6805f16a40681",
+      "hash": "bc7a8477b3b7c680a4a97f0f70b75ca2e8f5bd65535ca235bcd13a8a35e642e6",
       "date": "2026-12-16",
       "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",

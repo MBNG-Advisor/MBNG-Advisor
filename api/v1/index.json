@@ -64,7 +64,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/link-bonus.json",
       "auto": false,
       "verified_at": "2026-10-27",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json",
       "tables": {
@@ -144,7 +144,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/soulstream.json",
       "auto": false,
       "verified_at": "2026-11-10",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
       "tables": {
