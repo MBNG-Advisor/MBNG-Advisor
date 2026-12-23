@@ -268,17 +268,16 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 .cxs{display:flex;align-items:center;gap:10px;height:46px;padding:0 16px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01)),var(--bg2);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:border-color .15s}
 .cxs:focus-within{border-color:var(--accent)}.cxs svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round}
 .cxs input{flex:1;height:auto;border:0;background:none;padding:0;box-shadow:none}.cxs input:focus{box-shadow:none}
-.cxf{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.cxg{display:flex;gap:2px;padding:3px;border:1px solid var(--line);background:rgba(255,255,255,.02);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
-.cxc{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border:0;border-radius:2px;background:none;color:var(--muted);font-size:12.5px;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
+.cxf{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;margin:12px 0 4px}.cxg{display:flex;min-width:0;gap:2px;padding:3px;border:1px solid var(--line);background:rgba(255,255,255,.02);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.cxc{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:28px;padding:0 5px;border:0;border-radius:2px;background:none;color:var(--muted);font-size:12.5px;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
 .cxc i{font-style:normal;font-size:10.5px;font-weight:600;color:var(--subtle);font-variant-numeric:tabular-nums}.cxc:hover:not(:disabled){color:var(--txt);background:var(--bg3)}
 .cxc.on{color:var(--on-accent);background:var(--accent)}.cxc.on i{color:var(--on-accent);opacity:.7}.cxc:disabled{opacity:.35;cursor:default}
 .cxc.cx-l:not(.on){color:var(--cxl)}.cxc.cx-a:not(.on){color:var(--cxa)}.cxc.cx-d:not(.on){color:var(--cxd)}
-.cxhd{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:12px 2px 4px;font-size:12.5px;color:var(--subtle)}.cxhd b{color:var(--txt);font-variant-numeric:tabular-nums}
+.cxhd{display:flex;align-items:center;min-height:26px;flex-wrap:wrap;gap:6px 12px;margin:12px 2px 4px;font-size:12.5px;color:var(--subtle)}.cxhd b{color:var(--txt);font-variant-numeric:tabular-nums}
 .cxpill{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border:1px solid var(--accent-l);border-radius:99px;background:var(--accent-w);color:var(--accent);font-size:12px;font-weight:600}.cxpill i{font-style:normal;opacity:.8}
 .cxsec{margin-top:16px}.cxsec h4{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--muted)}
 .cxsec h4 span::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;transform:rotate(45deg) translateY(-1px);border:1.5px solid var(--accent)}
 .cxsec h4::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}.cxsec h4 i{font-style:normal;font-weight:600;letter-spacing:0;color:var(--subtle);font-variant-numeric:tabular-nums}
-.cxlg{display:flex;flex-wrap:wrap;gap:4px 16px;margin:12px 2px 0;font-size:11.5px;color:var(--subtle)}.cxlg span{display:inline-flex;align-items:center;gap:4px}.cxlg b{font-weight:650;color:var(--muted)}
 .cxmh{display:inline-block;width:10px;height:11.5px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c)}.cxmh.my{background:linear-gradient(135deg,#ffe7a8,#ff9d3c);margin-right:2px}
 .cxband{margin-top:12px}.cxbl{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:11.5px;font-weight:650;color:var(--muted)}.cxbl i{font-style:normal;font-weight:500;color:var(--subtle);font-variant-numeric:tabular-nums}
 .cxbl span{padding:2px 10px;background:rgba(255,255,255,.05);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}.cxband.my .cxbl span{color:#1a1206;background:linear-gradient(90deg,#ffe7a8,#ffb766)}
@@ -328,18 +327,28 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 .cxbar s{display:block;height:100%;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 35%,transparent),var(--c));clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
 .cxbar b{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}.cxbar.cx-my{--c:var(--gold)}
 .cxgo{margin-top:12px}
+.syg p i{font-style:normal;font-weight:700;color:var(--sy)}
+[data-t=S],[data-sy=S]{--sy:#6fe3c1}[data-t=A],[data-sy=A]{--sy:#79bdff}[data-t=M],[data-sy=M]{--sy:#ffd166}[data-t=B],[data-sy=B]{--sy:#d5dae3}[data-t=C],[data-sy=C]{--sy:#a7afbd}[data-t=X],[data-sy=X]{--sy:#ff7b7b}
+.cxt[data-sy]{background:var(--sy);animation:none}.cxt[data-sy]::before{inset:2.5px}.cxt[data-sy=B]::before,.cxt[data-sy=C]::before{inset:1.5px}
+.cxt[data-sy=X]::before{background:repeating-linear-gradient(135deg,rgba(255,90,90,.26) 0 5px,transparent 5px 11px),var(--bg2)}
+.cxt[data-sy] .cxtg{display:none}.cxt[data-sy]::after{content:attr(data-syl);position:relative;font-size:10px;font-weight:750;line-height:13px;color:var(--sy)}
+.sy{margin-top:4px}.sy select{width:100%;height:34px;font-size:12.5px;margin-bottom:8px}.sy .syo{width:100%;margin-bottom:4px}.syhd{display:flex;align-items:center;gap:16px;margin-top:14px}.syhd>div:first-child{flex:none}.syhd h4{margin:0;font-size:17px;font-weight:700;word-break:keep-all}.syhd p{display:flex;flex-wrap:wrap;gap:3px 12px;margin:5px 0 9px;font-size:12.5px;font-variant-numeric:tabular-nums}.syhd p i{font-style:normal;font-weight:700;color:var(--sy)}.cxsec.syx h4 span{color:#ff7b7b}.cxsec.syx h4 span::before{border-color:#ff7b7b}
+.syg{margin-top:8px;padding:9px 11px 10px;background:rgba(255,255,255,.025);border-left:2px solid var(--sy)}.syg p{margin:0;font-size:12.5px;line-height:1.55;color:var(--txt)}.syg p i{margin-right:7px;font-size:11.5px}
+.sycs{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}.syc{min-height:26px;padding:3px 10px;border:0;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);clip-path:polygon(6px 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,6px 100%,0 50%)}.syc:hover,.syc:focus-visible{background:color-mix(in srgb,var(--c) 28%,transparent)}.syc small{margin-right:4px;font-size:10.5px;font-weight:500;color:var(--muted)}
+.syn{margin-top:7px;font-size:11.5px;line-height:1.5;color:var(--subtle)}.syb{margin-top:6px;font-size:12px;font-weight:600;color:var(--muted)}.sy .tiny{margin:10px 0 0}
+.cxt{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#cxlist .cxt{grid-template-rows:14px 30px 16px;gap:0}#cxlist .cxt>*{align-self:center}#cxlist .cxtg{margin:0;align-self:end}#cxlist .cxt::after{align-self:end}.cxt.prs{transform:scale(.93);filter:brightness(1.3);transition:transform .45s linear,filter .45s linear}
 @media(min-width:1200px){.cx{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}.cxp{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin}.cxbg,.cxx{display:none}}
 @media(max-width:1199px){.cxp{position:fixed;left:0;right:0;bottom:0;z-index:46;max-width:560px;margin:0 auto;max-height:84vh;overflow:auto;padding:0 8px calc(8px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .3s var(--ease),visibility 0s .3s}
  .cx.sel .cxp{transform:none;visibility:visible;transition:transform .3s var(--ease)}.cxpi{border-radius:22px 22px 16px 16px}
  .cxbg{position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.6);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .2s}.cx.sel .cxbg{opacity:1;pointer-events:auto}}
-@media(max-width:620px){.cxt b{font-size:11.5px}.cxlg{gap:3px 12px}
- .cxf{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:10px -16px 2px;padding:0 16px;-webkit-mask:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 24px),transparent)}.cxf::-webkit-scrollbar{display:none}.cxg{flex:none}}
+@media(max-width:620px){.cxt b{font-size:11.5px}
+ .cxf{gap:6px}.cxc{flex:1 1 0;flex-direction:column;gap:0;height:40px;padding:0 2px;font-size:12px;line-height:1.3}.cxc i{font-size:10px;line-height:1.2}}
 @media(prefers-reduced-motion:reduce){.cxr1,.cxr2,.cxt.my{animation:none}}
 /* 1단계 디자인: 벌집·육각 문장·대칭 비교·육각 게이지 */
 .hxem{flex:none;overflow:visible}.hxem .o{fill:color-mix(in srgb,var(--c) 12%,transparent);stroke:var(--c);stroke-width:1.6;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--c) 45%,transparent))}
 .hxem .i{fill:none;stroke:var(--c);stroke-width:.8;opacity:.45;stroke-dasharray:2 3}.hxem text{fill:var(--txt);font-size:15px;font-weight:750;text-anchor:middle;dominant-baseline:middle;font-variant-numeric:tabular-nums}
 .hclg{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 2px 12px;font-size:11.5px;color:var(--muted)}.hclg span{display:inline-flex;align-items:center;gap:5px}
-#clist .cxhc{margin:0 auto}.hcl .hcs{font-size:10.5px;font-weight:600;color:var(--c);opacity:.9;white-space:nowrap}.hcl b{font-size:12.5px}
+#cxlist{scroll-margin-top:84px}#clist .cxhc{margin:0 auto}.hcl .hcs{font-size:10.5px;font-weight:600;color:var(--c);opacity:.9;white-space:nowrap}.hcl b{font-size:12.5px}
 .rvp{position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--c) 35%,var(--line));background:radial-gradient(120% 50% at 0 0,color-mix(in srgb,var(--c) 12%,transparent),transparent 60%),var(--bg1)}
 .rvh{display:flex;align-items:center;gap:14px}.rvt{display:grid;gap:2px;min-width:0}.rvt em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--c)}.rvt h3{margin:0;font-size:24px;font-weight:750;letter-spacing:-.02em}
 .cxst.rv3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -2367,8 +2376,249 @@ const CDX=[
 const CDX_K={A:'고대',P:'원형',S:'시즌1 신화'},CDX_T={빛:'l',어둠:'a',용:'d'};
 const CDX_F=[['p','부위',['무기','방어구','엠블럼','장신구']],['k','종류',['A','P','S']],['t','속성',['빛','어둠','용']],['g','등급',['신화','전설']]];
 const cxIdx=CDX.map((r,i)=>({i,r,s:ns([r[4],r[5],r[6],r[0],CDX_K[r[2]],r[3]].join(' '))}));
+/* ===== 데이터: 룬 시너지 규칙 (2026-12-23) =====
+   근거: 룬 도감 카드 효과 문구(CDX, 게임 캡처 2026-12-21)를 읽고 정리한 앱의 해석. 피해량 계산이나 게임 시험이 아님. 공개 API에는 넣지 않음
+   이름은 '+'를 뺀 표기, 장신구는 '직업:이름'. '@빛'은 그 계열 룬 전체(개수만 채우는 관계라 짝 목록·벌집 강조에서 뺌)
+   SYR [관계, 왼쪽 룬들, 오른쪽 룬들, 이유, 주의] · SYC [직업, 관계, 왼쪽, 오른쪽, 이유] · SYX [왼쪽, 오른쪽, 깎아먹는 이유]
+   관계: S 지목(카드가 상대를 직접 말함) A 조건(발동 조건을 채움) M 곱셈(치명타 확률×피해) B 가속(횟수·중첩을 늘림) C 동시(한 계기로 함께 켜짐) */
+const SY_DATE='2026-12-23';
+const SYR=[
+["S","환영 까마귀,망령 군마,유령 용","볼록 거울,순은 거울,오목 거울","거울이 형상 룬의 효과 수치를 직접 바꿉니다.","거울은 1개만 장착"],
+["S","사라진 봄,여름,스치는 가을,마지막 겨울","다섯 번째 계절","원소의 힘을 키우고, 강력한 공격 주기를 15초에서 10초로 줄이고, 원소 피해를 30% 올립니다.","살아있는 원소는 최대 3개"],
+["B","사라진 봄,여름,스치는 가을,마지막 겨울","사라진 봄,여름,스치는 가을,마지막 겨울","엠블럼과 함께 쓸 때 개수가 늘수록 원소의 힘 합계가 커집니다.","엠블럼이 없으면 단순 합산이라 시너지가 아님"],
+["A","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개","얼음 발톱,잠들지 않는 불","문장 지속 10초가 20초가 되어 재사용 대기 20초와 같아집니다. 이론상 가동률 50% → 100%.","용의 문장 룬은 무기를 포함해 최대 2개"],
+["A","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개","돌 심장,번개 숨결","돌 심장·번개 숨결은 스스로 문장을 켜지 못합니다. 켜는 룬이 있어야 효과가 생깁니다.","최대 2개라 지속 연장까지는 함께 못 넣음. 가동률 50%"],
+["B","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개","한 번 켜지면 두 룬의 문장 효과가 같이 적용됩니다.","재사용 대기가 따로 돌아 엇갈려 켜지는지는 게임 확인 필요"],
+["A","강철 감각","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개,얼음 발톱,잠들지 않는 불","문장이 켜진 동안 2초마다 힘을 충전하고 끝날 때 폭발합니다. 10초면 5중첩, 20초면 10중첩(최대).","연장 룬만으로는 안 켜지므로 켜는 룬이 꼭 필요. 문장이 끊기지 않고 갱신되면 폭발이 안 나올 수 있어 게임 확인 필요"],
+["S","성운,신성,혜성","눈부신 파멸,불완전한 끝,사멸","종말이 최대 중첩인 탄생 효과를 전부 소모합니다. 이때 탄생의 \"5중첩 이상에서 모두 소멸하면\" 강화가 바로 켜집니다. 두 재사용 대기가 모두 20초입니다.","종말 룬의 단독 피해(15초마다)는 사라짐. 종말의 \"소모\"를 탄생의 \"소멸\"로 읽은 해석이라 게임 확인 필요"],
+["B","혜성","깃털 달린 뱀,숲 길잡이","같은 이동으로 혜성 중첩(3m), 재사용 감소·피해 증가(5m)가 함께 쌓입니다."],
+["S","스며드는 그림자,죄어오는 한기,금 간 봉인,무너진 경계,잿빛 장막,흐릿한 형상","영원한 밤","영원한 밤이 오염(모든 효과 상실) 15초를 약 10초로 줄입니다."],
+["S","스며드는 그림자,죄어오는 한기,금 간 봉인,무너진 경계,잿빛 장막,흐릿한 형상","삼키는 모래","침식이 약한 구간(수치 100 미만)과 오염 구간에 연타 피해 17%가 켜져 빈틈을 메웁니다.","연타를 쓰는 직업에서만 의미가 큼"],
+["S","스며드는 그림자,죄어오는 한기,금 간 봉인,무너진 경계,잿빛 장막,흐릿한 형상","무형","5초마다 타겟 방향에 피해를 줍니다.","대신 무형의 기본 효과(공격력 29%)는 사라짐. 저주 룬을 같이 끼면 저주 쪽만 적용"],
+["C","스며드는 그림자,죄어오는 한기,금 간 봉인,무너진 경계,잿빛 장막,흐릿한 형상","스며드는 그림자,죄어오는 한기,금 간 봉인,무너진 경계,잿빛 장막,흐릿한 형상","모두 같은 침식 수치를 보고 켜집니다. 100 이상 구간에서 함께 두 배가 됩니다.","룬 수만큼 수치가 빨리 쌓이는지, 오염도 겹치는지는 카드에 없음"],
+["S","저물지 않는 낮,억눌린 충동,오랜 광기,끓는 피,날 선 적의","무형","주는 피해 30%가 켜지고 저주 룬의 이동 속도 감소가 사라집니다.","받는 피해도 30% 증가"],
+["S","대지를 뒤덮는 날개,역린,별바라기,용암 비늘,황동 날개,얼음 발톱,잠들지 않는 불,돌 심장,번개 숨결","무형","스킬 피해가 27% 증가합니다.","공격력 29%가 대신 사라지므로 이득이 작거나 없을 수 있음. 저주·침식 룬이 없어야 적용"],
+["S","태고","오팔 성배,황혼 숨결,쐐기돌,순수한 어둠,찬란함,작열,이면","태고 한 개가 빛·어둠·용을 1개씩 채웁니다. 쐐기돌의 3계열 조건은 태고 하나로 끝납니다.","저물지 않는 낮은 어둠 3개부터 손해라 태고가 불리할 수 있음"],
+["A","오팔 성배,쐐기돌","쐐기돌,오팔 성배","오팔 성배 조건(각 2개)을 맞추면 쐐기돌 최대치도 함께 채워집니다."],
+["A","찬란함","@용","용 5개 이상이면 공격력 16%·스킬 사용 속도 12%. 찬란함 자신이 용이라 4개만 더 채우면 됩니다."],
+["A","찬란함","@빛","빛 5개 이상이면 치명타 확률 13%·재사용 회복 12%. 찬란함은 용이라 나머지 6칸 중 5칸이 빛이어야 합니다.","빛 5개와 용 5개를 동시에 채울 수는 없음(태고를 써도 불가능)"],
+["A","순수한 어둠","@어둠","어둠 6개 이상이면 공격력 24%·궁극기 피해 8%. 자신이 어둠이라 나머지 6칸 중 5칸이 어둠이어야 합니다."],
+["A","작열","@빛","빛 룬 수에 따라 치명타 확률이 3/7/12/18%로 커집니다.","기본 공격을 써야 켜짐"],
+["A","황혼 숨결","@용","용 2개 이상이어야 켜집니다. 자신이 용이라 1개만 더 있으면 됩니다."],
+["S","악의","어둠이 내린 바다,유폐된 어둠,닫힌 운명,마지막 겨울,긍지,등대지기,사멸","방어구 파괴도 약화 효과라 악의의 \"약화 효과 1개당 4%\"를 1개 채웁니다.","사멸은 별의 탄생 룬과 함께일 때만 방어구 파괴를 줌"],
+["S","악의","궁수:매,석궁사수:고압,장궁병:내상,격투가:약점,전격술사:도관,음유시인:기만,음유시인:환희,악사:매혹,악사:공명,악사:순환,힐러:광륜,암흑술사:구속,기사:끝없는 공세","직업 스킬의 약화 효과가 악의 중첩을 올립니다(최대 5개·20%)."],
+["S","악사:종장","어둠이 내린 바다,유폐된 어둠,닫힌 운명,마지막 겨울,긍지,등대지기,사멸","종장은 타겟의 약화 효과가 많을수록 강해집니다. 공용 룬의 방어구 파괴도 1개로 셀 수 있습니다.","다른 효과의 약화까지 세는지는 게임 확인 필요"],
+["S","광채","폭염,황혼 숨결,댄서:전환,전사:참격,빙결술사:수정,석궁사수:감전,석궁사수:전류,마법사:낙뢰","광채+의 치명타 피해 15% 조건을 채웁니다."],
+["S","암운","아귀,사라진 봄,황혼 숨결,장궁병:비연,장궁병:내상,장궁병:유도,전사:극점,검술사:피바람,기사:결의,도적:폭발,도적:독무,도적:독성","암운+의 범위 피해와 스킬 피해 10% 조건을 채웁니다."],
+["S","세상을 삼키는 악의","폭염,메아리치는 진노,댄서:전환,전사:참격,빙결술사:수정,석궁사수:감전,석궁사수:전류,마법사:낙뢰","원소 지속 피해를 가진 적에게 피해 16%가 켜집니다.","시즌 1 신화라 100레벨 이상 어비스·레이드에서 꺼짐"],
+["S","하얀 폭군","메아리치는 진노,빙결술사:수정,댄서:전환","빙결 조건(피해 5%)을 채웁니다."],
+["S","하얀 폭군","어둠이 내린 바다,사멸,격투가:순발력,힐러:서약","이동 속도 감소 조건(피해 6%)을 채웁니다. 빙결과 둘 다 채우면 추가타 확률 7%가 더 붙습니다."],
+["A","눈부신 파멸,여름","빛바랜 별,세상을 삼키는 악의,선봉장,역린,위엄,아귀,사슬로 묶은 법전,간교함,등대지기,빛살","브레이크로 생긴 무방비 시간에 무방비 피해·무방비 적중 효과가 켜집니다.","눈부신 파멸은 별의 탄생 룬이 있어야 브레이크를 줌"],
+["C","빛바랜 별,세상을 삼키는 악의,선봉장,역린,위엄,아귀,사슬로 묶은 법전","간교함,등대지기,빛살","같은 무방비 시간에 함께 켜집니다."],
+["A","눈부신 파멸,여름,역린","돌비늘 독사,선봉장","브레이크시키면 침투독이 폭발하고, 선봉장은 브레이크를 처치로 셉니다."],
+["C","칼바람","서광,선봉장,빛바랜 별,역린,위엄,돌비늘 독사","브레이크 스킬을 쓰는 순간과 이어지는 무방비에 효과가 몰립니다."],
+["A","장궁병:무너짐,대검전사:분노,대검전사:반격","빛바랜 별,세상을 삼키는 악의,선봉장,역린,위엄,아귀,사슬로 묶은 법전,간교함,등대지기,빛살,돌비늘 독사","장신구가 브레이크를 앞당겨 무방비 효과를 자주 켭니다."],
+["A","듀얼블레이드:보름달,사제:심판","눈부신 파멸,여름,역린","보름달+는 브레이크된 적에게 재사용이 초기화되고, 심판+은 추가 피해를 줍니다."],
+["C","선봉장,기사단장,승전,은빛 찬가,정복자","선봉장,기사단장,승전,은빛 찬가,정복자","같은 처치 수로 모두 최대까지 올라갑니다. 60초 안에 추가 처치가 없으면 초기화된다는 문구는 선봉장에만 있습니다.","잡몹이 많은 콘텐츠용. 보스 단독전에서는 안 켜짐"],
+["C","선봉장,기사단장,승전,은빛 찬가,정복자","거두는 손길,폭식,무덤지기","처치할 때 누적·재발동·지속 연장이 함께 일어납니다."],
+["B","영혼 약탈자","선봉장,기사단장,승전,은빛 찬가,정복자,거두는 손길,폭식","20초마다 나오는 영혼 파편 4개가 처치로 인정되면 보스 단독전에서도 처치 룬이 돕니다.","인정 여부는 카드에 없음. 게임 확인 가치가 가장 큰 항목"],
+["C","대검전사:무자비,궁수:추적","선봉장,기사단장,승전,은빛 찬가,정복자,거두는 손길,폭식","처치할 때 무자비+는 처단 사용, 추적+는 호크 샷 초기화가 같이 일어납니다."],
+["B","결의에 찬,급속 성장,대군주,괴수 사냥꾼","결의에 찬,타오르는 영광,가라앉은 왕국,황동 날개,쏟아지는 별","궁극기를 자주 써서 \"궁극기 사용 시\" 효과를 더 많이 켭니다."],
+["B","결의에 찬,급속 성장,대군주,괴수 사냥꾼","순수한 어둠,창백한 기수,대군주,수호자,가라앉은 왕국,괴수 사냥꾼","궁극기 횟수와 한 번의 피해가 서로 곱해집니다.","창백한 기수·수호자는 게이지 20% 감소가 붙어 일부 상쇄"],
+["C","결의에 찬,타오르는 영광,가라앉은 왕국,황동 날개,쏟아지는 별","순수한 어둠,대군주,가라앉은 왕국,괴수 사냥꾼","궁극기 한 번에 피해 증가와 사용 효과가 함께 걸립니다."],
+["B","석궁사수:산탄,음유시인:기만","결의에 찬,타오르는 영광,가라앉은 왕국,황동 날개,쏟아지는 별,순수한 어둠,창백한 기수,대군주,수호자,가라앉은 왕국,괴수 사냥꾼","산탄+·기만+가 게이지를 더 벌어 궁극기 효과를 자주 켭니다."],
+["B","힐러:가호","결의에 찬,급속 성장,대군주,괴수 사냥꾼","궁극기 게이지를 얻을 때마다 다음 빛무리가 강해집니다."],
+["C","고결함,침묵,해방,위대함,태초,첫 번째 서약,교차하는 사슬,잊힌 맹약,맹약의 잔,유폐된 어둠","고결함,침묵,해방,위대함,태초,첫 번째 서약,교차하는 사슬,잊힌 맹약,맹약의 잔,유폐된 어둠","밤의 축복을 한 번 켜면 모두 함께 켜집니다. 강타 직업은 위대함+첫 번째 서약, 연타 직업은 해방+교차하는 사슬이 방향이 같습니다."],
+["S","용 사냥꾼","맹약의 잔,검게 물든 후광","물약·붕대가 2개씩 늘고, 같은 사용으로 맹약의 잔(15초 스킬 속도)과 후광(받는 피해 무효)이 켜집니다.","맹약의 잔은 전투마다 한 번, 밤의 축복이 켜진 동안만"],
+["A","명사수","축복받은,숲 길잡이,흰 까마귀","이동 속도 증가 1%마다 피해 0.4%. 축복받은(50%)이면 20%, 숲 길잡이(15%)면 6%가 더해집니다.","축복받은은 서 있을 때 쌓이고 움직이면 3초 뒤 사라짐"],
+["C","혜성,깃털 달린 뱀,숲 길잡이,전령,어둠이 내린 바다","혜성,깃털 달린 뱀,숲 길잡이,전령,어둠이 내린 바다","같은 이동으로 함께 켜집니다."],
+["B","격투가:도약,격투가:전진,격투가:승천,격투가:투혼,대검전사:봉쇄,댄서:나비,댄서:다가옴,댄서:가벼운 몸놀림,궁수:잔상,궁수:닻,궁수:날렵함,전사:돌격,전사:돌진,전사:검투사,듀얼블레이드:강습,도적:찰나,마법사:깜빡임,기사:끝없는 공세","혜성,깃털 달린 뱀,숲 길잡이","이동하며 공격하는 스킬이 이동 거리 조건을 채웁니다.","스킬 이동을 거리로 세는지는 게임 확인 필요. 전령은 스킬의 \"이동\" 태그가 따로 필요"],
+["M","축복받은,찬란함,영원한 밤,이면,작열,첫 번째 서약,금 간 봉인,잠들지 않는 불,여름,용 사냥꾼,바위 칼날,날 선 적의,스며드는 그림자,대지를 뒤덮는 날개,망령 군마","용 사냥꾼,사라진 봄,검호,가시 돋친 수의,승전,오팔 성배,칼바람,스며드는 그림자,과격함,흉포함,초월,죽음,광채,억눌린 충동","치명타 확률과 치명타 피해는 서로 곱해져 한쪽이 높을수록 다른 쪽의 가치가 커집니다.","확률이 100%를 넘으면 낭비. 망령 군마는 순은 거울과 함께일 때 31%. 이면은 빛 룬이 홀수일 때, 찬란함은 빛 5개 이상일 때만 확률이 오름"],
+["B","축복받은,찬란함,영원한 밤,이면,작열,첫 번째 서약,금 간 봉인,잠들지 않는 불,여름,용 사냥꾼,바위 칼날,날 선 적의,스며드는 그림자,대지를 뒤덮는 날개","핏빛 사냥개,검호,가시 돋친 수의,초월","치명타가 끊기면 중첩이 풀리거나 줄어드는 룬이라 확률이 높을수록 효과가 커집니다.","핏빛 사냥개는 중첩당 확률이 8% 줄어 추가 확률이 특히 중요"],
+["B","석궁사수:감전,도적:치밀함,격투가:약점,대검전사:회심,빙결술사:수정","핏빛 사냥개,검호,가시 돋친 수의,초월","장신구가 주는 치명타 확률이 중첩 유지에 쓰입니다."],
+["M","석궁사수:감전,도적:치밀함,격투가:약점,대검전사:회심,빙결술사:수정","용 사냥꾼,사라진 봄,검호,가시 돋친 수의,승전,오팔 성배,칼바람,스며드는 그림자,과격함,흉포함,초월,죽음,광채,억눌린 충동","장신구가 올린 치명타 확률에 치명타 피해가 곱해집니다."],
+["B","석궁사수:연쇄,도적:투척,검술사:일도양단,빙결술사:수정","축복받은,찬란함,영원한 밤,이면,작열,첫 번째 서약,금 간 봉인,잠들지 않는 불,여름,용 사냥꾼,바위 칼날,날 선 적의,스며드는 그림자,대지를 뒤덮는 날개,망령 군마","연쇄+(번개 줄기), 투척+(재사용 감소), 일도양단(집중력 회복), 수정+(빙결)이 치명타로 켜집니다.","망령 군마는 순은 거울과 함께면 치명타 확률 31%"],
+["B","순은 거울","검호,가시 돋친 수의,초월","망령 군마의 치명타 확률이 4%에서 31%로 바뀌어 중첩 유지가 쉬워집니다.","무기가 망령 군마일 때만 성립하는 3개 조합"],
+["B","영원한 밤,이면,신성,마지막 겨울,무너진 경계,교차하는 사슬,얼음 발톱,하얀 폭군,날 선 적의,스며드는 그림자,저물지 않는 낮,백금 천칭","비틀린 송곳니,초월","추가타 발생으로 충전되는 룬이라 확률이 높을수록 중첩이 빨리 쌓이고 오래 유지됩니다.","비틀린 송곳니는 중첩당 확률이 3% 줄어듦. 백금 천칭은 기본 공격 추가타만"],
+["B","전격술사:장막","비틀린 송곳니,초월","망토가 켜진 동안 스킬 추가타 확률이 오릅니다."],
+["C","눈부신 잔영,두 갈래 뿔,무한,백금 천칭,열의,작열,영원","눈부신 잔영,두 갈래 뿔,무한,백금 천칭,열의,작열,영원","기본 공격과 스킬을 번갈아 쓰는 구성에서 서로의 조건을 켭니다. 백금 천칭은 두 조건이 모두 켜지면 1.5배입니다."],
+["B","성운,전령,기사단장,오랜 광기,흰 까마귀","눈부신 잔영,두 갈래 뿔,무한,백금 천칭,열의,작열,영원","기본 공격 횟수가 늘어 기본 공격 효과가 자주 켜집니다."],
+["B","듀얼블레이드:기본,수도사:인과,기사:용기,기사:끝없는 공세,댄서:산뜻함,도적:덫","눈부신 잔영,두 갈래 뿔,무한,백금 천칭,열의,작열,영원","기본+는 스핀 러시 판정이, 인과+는 쇄도가 기본 공격으로 취급됩니다. 용기+·산뜻함+·덫+·끝없는 공세도 기본 공격을 강하게 하거나 횟수를 활용합니다."],
+["B","봉인술사","계시,죄어오는 한기,빛살,번개 숨결,잊힌 맹약,오랜 광기,공성 전차,흰 까마귀","피해가 커진 캐스팅·차지 스킬을 더 자주 씁니다."],
+["A","장궁병:집중,장궁병:초음파,대검전사:반격,대검전사:탄력,대검전사:회심,기사:격돌,전격술사:벼락,전격술사:천둥","봉인술사","차징이 되는 스킬이라 피해 25%를 받습니다. 집중+·격돌+·반격+·탄력+은 원래 안 되던 차징을 새로 만들어 줍니다."],
+["B","장궁병:집중,장궁병:초음파,대검전사:반격,대검전사:탄력,대검전사:회심,기사:격돌,전격술사:벼락,전격술사:천둥","계시,죄어오는 한기,빛살,번개 숨결,잊힌 맹약,오랜 광기,공성 전차,흰 까마귀","최대 차징까지 걸리는 시간이 줄어듭니다."],
+["A","마법사:종말,전격술사:환기,전격술사:섬광,암흑술사:타락","바다뱀","채널링 스킬 피해 31%를 받습니다.","종말·섬광+의 \"정신 집중\"이 채널링으로 분류되는지는 게임 확인 필요"],
+["B","간교함,태초,햇살,섭정,은빛 찬가,돌 심장,잊힌 맹약,깃털 달린 뱀,가라앉은 왕국,무한,고결함,불꽃으로 새긴 문장,공허,찬란함,흰 까마귀","공세,계승자,공허,바스러지는 빛,오팔 성배,끓는 피,악몽","스킬을 더 자주 써서 \"스킬 사용 시\" 중첩이 빨리 쌓이고 끊기지 않습니다.","계승자는 최대 5중첩을 넘기면 초기화"],
+["B","도적:땅거미,듀얼블레이드:속행,기사:명예,악사:속주,전사:극점,음유시인:합주","공세,계승자,공허,바스러지는 빛,오팔 성배,끓는 피,악몽","다른 스킬의 재사용까지 줄여 중첩을 빨리 쌓습니다."],
+["B","궁수:재빠른,장궁병:유도,도적:찰나,빙결술사:북풍,화염술사:불기둥,화염술사:폭격,전격술사:섬광,악사:이중주,대검전사:절단,힐러:물결,댄서:가벼운 몸놀림","산울림","5초 안에 같은 스킬을 다시 쓰면 피해가 6%씩 최대 3번 오릅니다. 사용 횟수가 늘어난 스킬이 조건을 채웁니다."],
+["B","간교함,태초,햇살,섭정,은빛 찬가,돌 심장,잊힌 맹약,깃털 달린 뱀,가라앉은 왕국,무한,고결함,불꽃으로 새긴 문장,공허,찬란함,흰 까마귀","불을 머금은 망치,뼈 인장,네 갈래 창","칸 전용 스킬을 더 자주 씁니다. 망치는 5중첩, 네 갈래 창은 4회 주기라 횟수가 중요합니다."],
+["A","궁수:재빠른,도적:찰나,빙결술사:북풍,화염술사:불기둥,전격술사:섬광,듀얼블레이드:보름달,댄서:가벼운 몸놀림,전사:붕괴,대검전사:반격,화염술사:열풍,검술사:중검,수도사:염원,악사:박애","불을 머금은 망치","2번 스킬의 횟수나 위력을 올리는 장신구입니다. 망치는 5중첩에 피해 32.5%."],
+["A","힐러:물결,힐러:고동침,힐러:개화,댄서:다가옴,대검전사:봉쇄,댄서:발걸음,전격술사:무한한 힘,마법사:빙창,마법사:서리가시,암흑술사:심연,화염술사:화력,화염술사:청염,석궁사수:방해","뼈 인장","3번 스킬의 횟수나 위력을 올리는 장신구입니다. 뼈 인장은 피해 53%. 힐러 개화+는 1번 칸이지만 3번 생명의 고동을 초기화합니다."],
+["A","악사:이중주,궁수:추적,전사:극점,대검전사:탄력,대검전사:대지 파괴자,빙결술사:겨울,검술사:낙화,장궁병:무너짐,암흑술사:나락,기사:격돌,듀얼블레이드:강화","네 갈래 창","4번 스킬의 횟수나 위력을 올리는 장신구입니다. 4회마다 피해 66%."],
+["A","화염술사:화력,화염술사:청염,화염술사:분출,화염술사:불타는 별,빙결술사:설원,검술사:평정,사제:성전,사제:집행,수도사:업화,수도사:등불,수도사:염원,전격술사:벼락","무한한 탐욕","자원 소모 스킬 피해 38%를 받습니다."],
+["A","화염술사:화력,화염술사:청염,화염술사:분출,화염술사:불타는 별,빙결술사:설원,검술사:평정,사제:성전,사제:집행,수도사:업화,수도사:등불,수도사:염원,전격술사:벼락","그믐달","자원이 50% 미만으로 자주 내려가 공격력 10%가 켜집니다.","자원을 높게 유지해야 하는 운용과는 맞지 않음"],
+["C","무한한 탐욕","그믐달","자원을 쓰는 스킬이 강해지고, 쓰고 난 뒤 50% 미만 조건도 켜집니다."],
+["A","오랜 광기,끓는 피,맹약의 잔","맹세","체력 50% 이하 조건을 스스로 만듭니다.","끓는 피는 남은 체력 30% 이상에서만 발동해 30~50% 구간이 맞물림"],
+["A","오랜 광기,끓는 피,맹약의 잔","암흑술사:착취,빙결술사:고드름","착취+는 위력이 오르고, 고드름+은 자동 발동 조건에 가까워집니다.","생존 위험이 큼"],
+["A","암흑술사:심연,사제:희생","맹세","심연+·희생+의 체력 소모로 맹세+ 조건을 만듭니다."],
+["C","역린","복수","피격 한 번으로 용의 문장과 공격력 중첩이 함께 켜집니다."],
+["C","빙결술사:파편,대검전사:반격","역린,복수","파편+(반격 피해), 반격+(최대 차징)과 같은 피격으로 켜집니다."],
+["C","비늘 덮인 현자,사슬로 묶은 법전,검게 물든 후광","비늘 덮인 현자,사슬로 묶은 법전,검게 물든 후광","한 번의 치유로 공격력 20%(현자)·25%(법전)와 후광의 받는 피해 무효가 함께 켜집니다."],
+["A","힐러:서약,힐러:물결,힐러:광륜,힐러:가호,힐러:영광,사제:심판,사제:날개,사제:결속,사제:희생,수도사:업화,음유시인:합주,기사:헌신","비늘 덮인 현자,사슬로 묶은 법전,검게 물든 후광","치유하는 스킬이 늘어 조건이 끊기지 않습니다."],
+["A","마법사:우레,전격술사:폭풍우,힐러:개화,힐러:빛무리,힐러:가호,힐러:영광,사제:결속,사제:축복,사제:날개,암흑술사:텅 빈 제단","소환사","소환 태그 스킬 3회마다 균열 피해가 나갑니다.","스킬에 \"소환\" 태그가 있는지 게임에서 확인 필요(카드 문구의 \"소환\"만 보고 고름)"],
+["A","성운","위대함,해방","성운이 소멸할 때 6초 동안 강타 23%·연타 23%가 켜져, 밤의 축복 15초와 겹치면 몰아치기가 됩니다."],
+["C","메아리치는 진노","성운,잠든 땅,영원한 밤","강타와 연타 양쪽에 반응하는 무기라 둘을 함께 올리는 룬과 맞습니다.","시즌 1 신화 제한 있음"]];
+const SYC=[
+["전사","A","붕괴","포효,극점,검투사,맹위","붕괴+가 투지를 많이 벌어 \"투지가 최고조일 때\" 효과를 빨리 켭니다"],
+["전사","A","패기","붕괴,돌격","패기+의 \"다음 스킬 피해 대폭 증가\"를 한 방이 큰 스킬에 싣습니다"],
+["전사","B","맹공","붕괴,돌격","맹공+의 공격력 증가 시간에 큰 스킬을 넣습니다"],
+["검술사","A","일도양단","평정","치명타로 회복한 집중을 평정+의 피해 증가에 씁니다"],
+["검술사","A","일도양단","일섬,무희","집중 회복이 빨라 집중 상태 효과(간파 초기화·스킬 속도)를 자주 켭니다"],
+["검술사","B","평정","맹렬","두 피해 증가 시간을 겹칩니다"],
+["검술사","B","낙화","관통,압박,무희,중검","서로 다른 비검을 모두 쓰는 낙화+ 조건을 채우는 스킬들입니다"],
+["대검전사","S","탄력","반격,회심","탄력+이 가르기를 뺀 차징 스킬의 단계를 올려 줍니다"],
+["대검전사","S","대지 파괴자","절단,회전,반격,봉쇄,분노","최고 단계 버프가 회전 베기·라이징 스매시·어깨치기를 직접 지목합니다"],
+["대검전사","A","대지 파괴자","광전사","짓뭉개기는 템포를 높이지 않아 템포 0 조건(생기폭발)과 맞습니다"],
+["기사","A","끝없는 공세","격돌,결의,헌신,지진,고갈","쌓은 연계를 \"강화된 스킬\"이 소모해 피해가 커집니다"],
+["기사","A","끝없는 공세","용기","기본 공격 적중으로 연계를 쌓고, 용기+가 그 기본 공격을 강화합니다"],
+["기사","A","명예","돌파,끝없는 공세,헌신,고갈,맹약,지진,결의,격돌","사기 진작 다음 스킬의 재사용을 초기화해 두 번 씁니다"],
+["기사","C","결의","지진","끌어당기기와 범위 피해가 이어집니다"],
+["힐러","S","개화","고동침,물결,감쌈,광륜","생명의 고동 초기화와 고동·프로텍션 위력 증가를 직접 받습니다"],
+["힐러","S","서약","물결,빛무리","두 룬 모두 라이프 링크 대상을 직접 이용합니다"],
+["힐러","A","영광","물결,광륜,빛무리,가호","아군 회복 횟수로 래디언트 오브가 강화되어 바로 발사됩니다"],
+["사제","A","결속","집행","결속+으로 회복한 신성력을 베네딕션이 크게 소모합니다"],
+["사제","A","희생","집행","두 배의 신성력 지속 회복이 베네딕션 소모를 받칩니다"],
+["사제","A","성전","집행,날개","성역 안에서 신성력 소모 스킬의 피해가 오릅니다"],
+["사제","S","집행","심판,수레바퀴","베네딕션이 켈틱 크로스를 직접 강화합니다"],
+["사제","S","축복,결속","빛나는 손길","디바인 블레싱이 서먼 링커로 연결된 아군을 대상으로 합니다"],
+["수도사","S","뇌정","해일","뇌정+가 깨달음을 바로 켜고, 해일+는 깨달음 중 쇄도가 대폭 강해집니다"],
+["수도사","A","인과","응보","진언이 많을수록 인과+가, 세 진언이 모두 켜지면 응보+가 켜집니다"],
+["수도사","A","등불","업화,염원","신성력을 전부 쓰는 스킬이 등불+의 파쇄격 소모량을 채웁니다"],
+["암흑술사","S","광기","심연,절제","황혼의 시간으로 빙의 상태를 유지해 빙의 전용 강화가 계속 켜집니다"],
+["암흑술사","B","나락","심연,절제","뒤틀린 서약이 한계까지 잠식시켜 빙의에 가까워집니다(빙의 진입 여부는 게임 확인 필요)"],
+["암흑술사","A","착취","심연","심연의 창이 체력을 써서 착취+ 위력이 오릅니다"],
+["암흑술사","S","구속","착취,절제","검은 사슬에 걸린 적을 생명력 흡수로 때리면 추가 피해가 나갑니다"],
+["암흑술사","B","제사장","타락,나락","의식 스킬의 공격력·캐스팅 속도 증가 시간에 씁니다"],
+["마법사","A","산사태","낙뢰,우레,운석,종말,서리가시,빙창","산사태+의 원소 피해 증가를 받는 원소 스킬입니다"],
+["마법사","A","증폭","낙뢰","증폭+의 엘리멘탈 지속 피해가 낙뢰+의 감전을 키웁니다"],
+["마법사","B","증폭","산사태","원소 피해와 원소 지속 피해 증가를 겹칩니다"],
+["빙결술사","S","빙하","수정,북풍","빙결 부여(수정+)와 잦은 적중(북풍+)이 프리징 필드의 추가 피해 횟수를 채웁니다"],
+["빙결술사","B","빙하","빙검,얼어붙은 바람","잦은 스킬 적중으로 프리징 필드 횟수를 채웁니다"],
+["빙결술사","B","수정","북풍","잦은 공격으로 빙결 유지와 치명타 확률 조건을 받칩니다"],
+["화염술사","A","열풍,불씨","화력,청염,분출,불타는 별","벌어 둔 열기를 소모형 스킬에 씁니다"],
+["화염술사","A","발화","화력,청염,분출,불타는 별","폭발로 번 열기를 소모형 스킬에 씁니다"],
+["화염술사","A","폭격","발화,청염,불타는 별,불기둥","다른 스킬의 폭발이 래피드 파이어 재사용을 줄이고 피해를 올립니다"],
+["전격술사","S","폭풍우","환기,방전","번개 구름이 과충전 효과를 실시간으로 반영합니다"],
+["전격술사","A","도관","천둥,섬광,폭풍우,역장","도관이 걸린 적을 여러 번 때려 추가 범위 피해와 마나 회복을 늘립니다"],
+["전격술사","A","도관","벼락","늘어난 마나 소모를 도관의 마나 회복이 받칩니다"],
+["전격술사","C","역장","폭풍우,천둥","적을 끌어모은 곳에 범위 공격을 넣습니다"],
+["전격술사","B","환기","섬광,무한한 힘,벼락","과충전 중첩으로 스킬 피해를 올립니다"],
+["궁수","B","몰아침","치명적","바람을 최대로 채워 질주하는 바람 상태에 가까워집니다"],
+["궁수","B","몰아침","닻,매","피해 증가 시간에 다른 스킬을 겹칩니다"],
+["궁수","A","잔상","재빠른,추적","페이드 샷의 부가 효과를 부르는 스킬(매그넘 샷·호크 샷)을 더 자주 씁니다"],
+["석궁사수","A","감전","연쇄","오른 치명타 확률이 연쇄+의 치명타 번개를 자주 켭니다"],
+["석궁사수","A","반전","산탄,전류","한 번에 2개 장전한 탄창을 스프레딩 볼트가 씁니다"],
+["석궁사수","A","균열","반전,전류","균열+는 장전을 못 하므로 반전+의 장전, 전류+의 소모 없는 발사가 빈자리를 메웁니다"],
+["석궁사수","B","고압","연쇄,산탄","고압 전류가 걸린 적에게 적중 횟수를 늘려 뇌격을 부릅니다"],
+["장궁병","S","비연","내상,유도","비연 하트 시커에는 상처 폭발이 있어(12/17 공식 노트) 상처를 거는 스킬과 이어집니다"],
+["장궁병","C","내상","유도","상처를 함께 겁니다"],
+["장궁병","A","돌개","호응,파쇄,끈질김,집중","적을 한곳에 모은 뒤 범위 피해를 넣습니다"],
+["장궁병","B","파쇄","호응,초음파,집중,무너짐,유도","파쇄+의 받는 피해 증가 뒤에 이어 넣습니다"],
+["악사","S","종장","공명,매혹,순환","약화 효과(현혹·여운·일식/월식)가 많을수록 종장+ 피해가 커집니다"],
+["악사","A","조율","종장,절정,이중주,속주","조율+가 기교 스킬(크레센도·클라이맥스) 위력을 올립니다"],
+["악사","S","박애","이중주,속주","박애+는 크레센도로 강화할 때 위력이 대폭 오릅니다"],
+["악사","S","속주","공명,매혹,순환,흥성","속주+가 연주 스킬들의 재사용을 줄입니다"],
+["악사","A","순환","조율,절정,이중주","론도가 연주·기교 스킬을 강화합니다"],
+["음유시인","S","환희","기만","스테이지 다이빙이 서프라이즈 샷을 초기화하고, 넘어진 상태가 서프라이즈 샷의 사용 조건을 만듭니다"],
+["음유시인","A","재치","변주,무아,화음","맞은 척 하기가 떠올린 악상이 각 룬의 악상 조건을 채웁니다"],
+["음유시인","A","급습","즉흥,화음","연주에 이어 쓰면 스트링 샷 재사용이 줄어듭니다"],
+["음유시인","A","합주","변주,즉흥","합주+의 \"일부 타격 스킬 초기화\"를 타격 취급 스킬이 받을 수 있습니다(대상 여부 게임 확인 필요)"],
+["댄서","S","전환","발걸음","상태를 전환해 정열 상태에 들어가면 강화 프론트 스텝이 열립니다"],
+["댄서","B","정열","전환,발걸음","정열 상태·정열 타입 스킬이 윈드밀의 지속 피해를 늘립니다"],
+["댄서","A","간결함","발걸음,가벼운 몸놀림,나비","피루엣 다음 스킬 피해 증가를 큰 스킬에 싣습니다"],
+["도적","S","폭발","주입","둘 다 포이즌 익스플로전을 직접 강화합니다"],
+["도적","A","독성,독무","주입,폭발","중독을 걸어 포이즌 익스플로전에 쓸 재료를 만듭니다"],
+["도적","S","치밀함","교활함","오버 차지 3단계(교활함+)가 치밀함+의 단계별 치명타 확률과 이어집니다(같은 단계를 공유하는지 게임 확인 필요)"],
+["도적","A","치밀함","투척","치명타가 늘어 쓰로잉 봄의 재사용이 줄어듭니다"],
+["도적","B","땅거미","투척,독성,찰나,교활함,폭발,치밀함,독무,덫","은신을 뺀 모든 스킬의 재사용을 줄입니다"],
+["듀얼블레이드","B","강습","천침,회오리,강화,교차","강습의 최종 피해 증가 시간에 큰 스킬을 넣습니다"],
+["듀얼블레이드","A","질주","강화","질풍 자원을 더 얻어 강화 스킬을 자주 쓰고 하울링 피해를 올립니다"],
+["듀얼블레이드","A","교차","천침,열상","빠른 연속 적중이 크로스 스트라이크 조건을 채웁니다"],
+["듀얼블레이드","B","속행","천침,열상,보름달,강습,회오리","하울링 중 다른 액티브의 재사용 회복이 빨라집니다"],
+["격투가","S","전진","투혼","둘 다 연속기·콤보 스킬 피해를 올립니다"],
+["격투가","A","약점","전진,투혼","약점 노출(방어 무시·치명타)을 강화된 콤보 스킬로 소모합니다"]];
+const SYX=[
+["어둠이 내린 바다,유폐된 어둠,닫힌 운명,마지막 겨울,긍지,등대지기,사멸","어둠이 내린 바다,유폐된 어둠,닫힌 운명,마지막 겨울,긍지,등대지기,사멸","방어구 파괴는 중복 적용되지 않습니다. 두 번째 룬의 그 줄은 낭비입니다. 파티원이 이미 걸고 있어도 같습니다."],
+["검호,공성 전차,괴수 사냥꾼,명사수","위엄,긍지","네 룬은 전투 숙련을 다른 스킬로 바꿉니다. 위엄(전투 숙련: 수호)·긍지(전투 숙련: 지원)는 전투 숙련이 있어야 켜집니다."],
+["죽음","여신,녹슨 방패","죽음은 행동 불능 방지 룬의 효과를 받지 못하게 합니다."],
+["여신","녹슨 방패","행동 불능 저항 효과가 재사용 대기(180초)를 공유합니다."],
+["무명 기사","빛바랜 별,세상을 삼키는 악의,선봉장,역린,위엄,아귀,사슬로 묶은 법전,간교함,등대지기,빛살","무방비 적중 때 무명 기사의 피해 증가가 절반이 됩니다."],
+["저물지 않는 낮","순수한 어둠","어둠 3개부터 추가타 확률이 절반으로 줄어듭니다."],
+["급속 성장","결의에 찬,황동 날개","게이지는 빨리 차지만 궁극기 뒤 15초 동안 주는 피해가 15% 줄어, 궁극기 뒤에 몰아치는 룬과 부분 충돌합니다."],
+["추적자","공허,태초,간교함","스킬 8회마다 6초 동안 강타 피해가 20% 줄어 자주 쓸수록 손해 구간이 잦아집니다."],
+["신기루","역린,복수","맞을 때마다 신기루 중첩이 줄어듭니다."],
+["잠든 땅","무덤지기,무리 군주,비늘 덮인 현자","받는 회복량이 60% 줄어듭니다."],
+["억눌린 충동,날 선 적의","명사수","이동 속도가 줄어 명사수 효과를 깎을 수 있습니다. 무형을 함께 쓰면 감소가 사라집니다."],
+["거대한 분노","해방,삼키는 모래","강타가 아닌 공격이 맞으면 중첩이 바로 풀립니다."],
+["창백한 기수,수호자","결의에 찬,황동 날개,가라앉은 왕국","게이지가 20% 덜 차서 궁극기 사용 효과가 드물어집니다."],
+["전사:패기","전사:극점,전사:검투사,전사:맹위","패기+는 전장의 함성의 투지 상승을 없앱니다. 붕괴+로 투지를 따로 벌어야 합니다."],
+["전사:맹위","눈부신 파멸,여름,역린","강한 검기는 브레이크되지 않은 적에게 더 큰 피해를 줍니다."],
+["격투가:강격","격투가:전진,격투가:투혼","섬머솔트의 연속기 동작이 사라져 연속기 피해 증가를 못 받습니다."],
+["격투가:약점","봉인술사","차징 피스트의 차징이 사라집니다."],
+["장궁병:비연","봉인술사","하트 시커의 차징이 사라집니다."],
+["음유시인:즉흥","음유시인:재치","즉흥+은 떠오른 악상이 없어야 강한 연주가 나옵니다."],
+["전격술사:방전","전격술사:무한한 힘,전격술사:섬광","방전+은 다른 스킬 피해를 올리는 과충전 효과를 없앱니다."],
+["힐러:고동침","눈부신 파멸,여름,역린","고동침+은 브레이크가 아니어도 항상 증가된 피해라 브레이크를 노릴 가치가 낮습니다."],
+["사제:날개","사제:집행","베네딕션이 강화하는 디바인 윙이 헤븐즈 도어로 바뀝니다(강화 유지 여부 게임 확인 필요)."],
+["궁수:닻,궁수:나선","궁수:잔상","페이드 샷이 지목한 이스케이프 스텝·애로우 리볼버가 다른 스킬로 바뀝니다(부가 효과 유지 여부 게임 확인 필요)."],
+["듀얼블레이드:기본","혜성,깃털 달린 뱀,숲 길잡이","스핀 러시의 이동이 사라집니다."]];
+const SYT={S:['지목','카드가 상대 룬을 직접 말함'],A:['조건','발동 조건을 채워 줌'],M:['곱셈','서로 곱해지는 능력치'],B:['가속','발동 횟수·중첩을 늘림'],C:['동시','한 계기로 함께 켜짐'],X:['충돌','서로 깎아먹음']},SYO='SAMBCX';
+const SY_ONE=['거울','별의 탄생','별의 종말','패시브 스킬: 3'],SY_EXC={'검호':'검술사','공성 전차':'대검전사','괴수 사냥꾼':'장궁병','명사수':'궁수'},SY_ONLY={'두 영웅':['듀얼블레이드','댄서','격투가']};
+const syCls=r=>r[0]==='장신구'?r[5].split(' ')[0]:'',syKey=r=>(r[0]==='장신구'?syCls(r)+':':'')+r[4].replace(/\+$/,'');
+let SYM=null;
+/* 함께 낄 수 있는 두 룬인지: 무기·엠블럼 1칸, 장신구는 같은 직업의 다른 스킬 칸, 1개 제한 묶음, 직업 제외 */
+function syOk(a,b){if(!a||!b||a===b)return false;if(a[0]===b[0]&&(a[0]==='무기'||a[0]==='엠블럼'))return false;const x=syCls(a),y=syCls(b);if(x&&y&&(x!==y||a[5]===b[5]))return false;if(a[5]&&a[5]===b[5]&&SY_ONE.includes(a[5]))return false;return !(x&&!syFit(b,x))&&!(y&&!syFit(a,y))}
+const syFit=(r,c)=>{const x=syCls(r),n=r[4];return x?x===c:SY_EXC[n]!==c&&(!SY_ONLY[n]||SY_ONLY[n].includes(c))};
+function syIx(){if(SYM)return SYM;const by=new Map(CDX.map(r=>[syKey(r),r])),M=new Map(CDX.map(r=>[cxKey(r),[]]));
+ const add=(t,l,r,w,n,bulk)=>{const at=(a,b,big)=>{for(const k of a){const p=[...new Set(b)].filter(z=>syOk(by.get(k),by.get(z))).map(z=>by.get(z));if(!p.length)continue;const L=M.get(cxKey(by.get(k))),o=L.find(g=>g.t===t&&g.w===w);if(o)p.forEach(z=>o.p.includes(z)||o.p.push(z));else L.push({t,w,n,p,bulk,big})}};at(l,r,bulk);at(r,l,0)};
+ const ls=s=>s.split(',');
+ SYR.forEach(([t,l,r,w,n])=>add(t,ls(l),r[0]==='@'?CDX.filter(z=>z[3]===r.slice(1)&&z[0]!=='장신구').map(syKey):ls(r),w,n||'',r[0]==='@'?r.slice(1):''));
+ SYC.forEach(([c,t,l,r,w])=>add(t,ls(l).map(z=>c+':'+z),ls(r).map(z=>c+':'+z),w,''));
+ SYX.forEach(([l,r,w])=>add('X',ls(l),ls(r),w,''));
+ M.forEach(L=>L.sort((a,b)=>!!a.bulk-!!b.bulk||SYO.indexOf(a.t)-SYO.indexOf(b.t)));return SYM=M}
+/* 고른 룬의 짝: 도감 키 → 가장 확실한 관계. 직업을 고르면 그 직업이 낄 수 있는 룬만 */
+const syC=()=>CLS.some(c=>c[0]===S.cxc)?S.cxc:'';
+function sySet(key){const m=new Map(),c=syC(),r=CDX.find(z=>cxKey(z)===key);if(!r)return m;(syIx().get(key)||[]).forEach(g=>{if(!g.bulk)g.p.forEach(z=>{if(c&&!syCls(r)&&!syFit(z,c))return;const k=cxKey(z);if(!m.has(k))m.set(k,g.t)})});return m}
+const cxOnly=()=>S.cxlt&&CDX.find(r=>cxKey(r)===S.cxlt)||null;let CXO=null,cxBk=null;
+function syPane(r){const key=cxKey(r),c=syC(),own=syCls(r),G=(syIx().get(key)||[]).map(g=>({...g,p:g.p.filter(z=>!c||own||syFit(z,c))})).filter(g=>g.p.length),Y=G.filter(g=>g.t!=='X'),X=G.filter(g=>g.t==='X'),m=[...sySet(key).values()],n=m.filter(t=>t!=='X').length;
+ const acc=!own&&(syIx().get(key)||[]).some(g=>g.p.some(syCls));
+ const chip=z=>`<button class="syc cx-${CDX_T[z[3]]||'n'}"${syCls(z)?` style="--c:${CF[findC(syCls(z))[1]][1]}"`:''} data-cxo="${esc(cxKey(z))}">${syCls(z)&&!own&&!c?`<small>${syCls(z)}</small>`:''}${esc(z[4])}</button>`;
+ const grp=g=>`<div class="syg" data-t="${g.t}"><p><i title="${SYT[g.t][1]}">${SYT[g.t][0]}</i>${esc(g.w)}</p>${g.big?`<div class="syb">${g.big} 계열 룬 전체</div>`:`<div class="sycs">${g.p.map(chip).join('')}</div>`}${g.n?`<div class="syn">${esc(g.n)}</div>`:''}</div>`;
+ return `<div class="sy"><div class="cxsub">시너지 <span>${n?`짝 ${n}종`:Y.length?'계열 수 조건만':'짝 없음'}${X.length?' · 충돌 있음':''}</span></div>
+ ${acc?`<select id="cxc" aria-label="장신구 짝을 볼 직업"><option value="">장신구 짝: 모든 직업</option>${CLS.map(z=>`<option${z[0]===c?' selected':''}>${z[0]}</option>`).join('')}</select>`:''}
+ ${m.length?`<button class="btn sm syo" data-cxlt="${esc(key)}" aria-pressed="${S.cxlt===key}" title="벌집에서 룬을 꾹 눌러도 됩니다">${S.cxlt===key?'전체 도감으로':'벌집에서 짝만 보기'}</button>`:''}
+ ${Y.length?Y.slice(0,3).map(grp).join('')+(Y.length>3?`<details class="more"><summary>시너지 ${Y.length-3}묶음 더 보기</summary>${Y.slice(3).map(grp).join('')}</details>`:''):`<p class="hint">${c&&G.length!==(syIx().get(key)||[]).length?'고른 직업에는 맞는 짝이 없습니다.':'효과 문구에 다른 룬과 얽히는 조건이 없습니다. 혼자 작동하는 룬입니다.'}</p>`}
+ ${X.map(grp).join('')}<p class="tiny">카드 문구로 따진 이론 조합(${SY_DATE})입니다. 피해량 계산이 아닙니다.</p></div>`}
+/* 시너지 보기(S.cxlt = 꾹 눌러 켠 룬): 짝과 충돌 룬만 모아 부위 → 관계 순으로 다시 정렬. 끄면 필터와 보던 위치를 되돌림 */
+function syPaint(){const L=$('cxlist');if(!L)return;const m=cxOnly()?sySet(S.cxlt):null;
+ L.querySelectorAll('.cxt').forEach(b=>{const t=m&&m.get(b.dataset.cxo);if(t){b.dataset.sy=t;b.dataset.syl=SYT[t][0]}})}
+function syList(on,L,G){const m=sySet(S.cxlt),v=[...m.values()],T=r=>m.get(cxKey(r)),ci=r=>CLS.findIndex(c=>c[0]===syCls(r)),A=L.filter(x=>cxKey(x.r)!==S.cxlt).sort((a,b)=>ci(a.r)-ci(b.r)||SYO.indexOf(T(a.r))-SYO.indexOf(T(b.r))||cxSort(a,b)),lab=r=>syCls(r)?syCls(r)+' '+cxSlot(r):'';
+ const sec=[...CDX_F[0][2].map(p=>[p,A.filter(x=>x.r[0]===p&&T(x.r)!=='X'),lab]),['충돌',A.filter(x=>T(x.r)==='X'),r=>lab(r)||r[0]]].filter(z=>z[1].length);
+ return `<div class="syhd"><div style="--w:${G.w}px">${cxTile({r:on})}</div><div><h4>${esc(on[4])} 시너지</h4><p>${[...SYO].map(t=>[t,v.filter(z=>z===t).length]).filter(z=>z[1]).map(([t,n])=>`<span data-t="${t}" title="${SYT[t][1]}"><i>${SYT[t][0]}</i> ${n}</span>`).join('')}</p><button class="cxpill" data-cxlt="">전체 도감으로 <i aria-hidden="true">×</i></button></div></div>
+ ${sec.length?sec.map(([p,a,f])=>`<section class="cxsec${p==='충돌'?' syx':''}"><h4><span>${p}</span><i>${a.length}</i></h4>${cxComb(a,G,f)}</section>`).join(''):'<div class="empty">조건에 맞는 짝이 없습니다.</div>'}`}
+function syToggle(k){const r=CDX.find(z=>cxKey(z)===k),L=$('cxlist');if(k&&S.cxlt!==k&&(!r||!sySet(k).size))return toast('이 룬은 효과 문구에 짝이 되는 조건이 없습니다.');const on=k&&S.cxlt!==k,q=v=>{S.cxq=v;if($('cxq'))$('cxq').value=v};
+ if(on){if(!S.cxlt)cxBk={cx:S.cx,q:S.cxq||'',y:scrollY};S.cxlt=k;S.cx={};q('')}else{S.cxlt='';if(cxBk){S.cx=cxBk.cx;q(cxBk.q)}}
+ save();cxPaint();if(!L)return;if(on){const y=L.getBoundingClientRect().top;if(y<60||y>innerHeight*.5)L.scrollIntoView({block:'start',behavior:'instant'})}else{if(cxBk)scrollTo({top:cxBk.y,behavior:'instant'});cxBk=null}}
+/* 꾹 누르기(0.45초): 시너지 켜기·끄기. 움직이거나 일찍 떼면 취소되고 보통 누르기로 처리 */
+{let tm=0,el=null,x=0,y=0,done=0;const off=()=>{clearTimeout(tm);if(el)el.classList.remove('prs');el=null};
+ document.addEventListener('pointerdown',e=>{off();done=0;const b=e.target.closest&&e.target.closest('.cxt[data-cxo]');if(!b||e.button||!e.isPrimary)return;el=b;x=e.clientX;y=e.clientY;b.classList.add('prs');tm=setTimeout(()=>{const k=b.dataset.cxo;off();done=1;if(navigator.vibrate)navigator.vibrate(12);syToggle(k)},450)});
+ document.addEventListener('pointermove',e=>{if(el&&Math.hypot(e.clientX-x,e.clientY-y)>10)off()});
+ ['pointerup','pointercancel'].forEach(n=>document.addEventListener(n,()=>{off();if(done)setTimeout(()=>done=0,60)}));
+ document.addEventListener('scroll',off,true);
+ document.addEventListener('click',e=>{if(done){done=0;e.preventDefault();e.stopImmediatePropagation()}},true);
+ document.addEventListener('contextmenu',e=>{if((el||done)&&e.target.closest('.cxt'))e.preventDefault()})}
 function cxF(){if(!S.cx||typeof S.cx!=='object')S.cx={};return S.cx}
-function cxMatch(x,skip){const f=cxF(),q=ns(S.cxq||''),r=x.r;if(q&&!x.s.includes(q))return false;if(f.set&&r[5]!==f.set)return false;
+function cxMatch(x,skip){const f=cxF(),q=ns(S.cxq||''),r=x.r;if(CXO&&!CXO.has(cxKey(r)))return false;if(q&&!x.s.includes(q))return false;if(f.set&&r[5]!==f.set)return false;
  for(const[k]of CDX_F){if(k===skip||!f[k])continue;const v=k==='p'?r[0]:k==='k'?r[2]:k==='t'?r[3]:r[1];if(v!==f[k])return false}return true}
 const cxNum=s=>esc(s).replace(/(\d[\d,.]*\s?%?)/g,'<b>$1</b>');
 let CXU=null;function cxUse(n){if(!CXU){CXU=new Map();runeStats('all').forEach(x=>CXU.set(x.n.replace(/\+$/,''),x))}return CXU.get(n.replace(/\+$/,''))}
@@ -2376,31 +2626,31 @@ const CXI={빛:'<circle cx="12" cy="12" r="3.6"/><path d="M12 3v3.2M12 17.8V21M3
 const cxKey=r=>r[0]+'|'+r[4],cxPick=()=>S.cxsel?CDX.find(r=>cxKey(r)===S.cxsel)||null:null;
 const cxHex=(r,a=0)=>[0,1,2,3,4,5].map(i=>{const t=(60*i+a)*Math.PI/180;return(100+r*Math.cos(t)).toFixed(1)+','+(100+r*Math.sin(t)).toFixed(1)}).join(' ');
 const cxNarrow=()=>matchMedia('(max-width:1199px)').matches;let cxOpen=0;
-function cxChips(){const f=cxF();return CDX_F.map(([k,lb,vs])=>`<div class="cxg" role="group" aria-label="${lb}">${vs.map(v=>{const n=cxIdx.filter(x=>cxMatch(x,k)&&(k==='p'?x.r[0]:k==='k'?x.r[2]:k==='t'?x.r[3]:x.r[1])===v).length,on=f[k]===v;
+function cxChips(){cxOS();const f=cxF();return ['p','g','k','t'].map(k=>CDX_F.find(z=>z[0]===k)).map(([k,lb,vs])=>`<div class="cxg" role="group" aria-label="${lb}">${vs.map(v=>{const n=cxIdx.filter(x=>cxMatch(x,k)&&(k==='p'?x.r[0]:k==='k'?x.r[2]:k==='t'?x.r[3]:x.r[1])===v).length,on=f[k]===v;
  return `<button class="cxc${on?' on':''}${k==='t'?' cx-'+CDX_T[v]:''}" data-cxf="${k}|${esc(v)}" aria-pressed="${on}"${n||on?'':' disabled'}>${k==='k'?CDX_K[v]:esc(v)}<i>${n}</i></button>`}).join('')}</div>`).join('')}
 const CX_TO={빛:0,어둠:1,용:2,'':3},CX_KO={A:0,P:1,S:2};
 const cxSort=(a,b)=>CX_TO[a.r[3]]-CX_TO[b.r[3]]||CX_KO[a.r[2]]-CX_KO[b.r[2]]||a.r[4].localeCompare(b.r[4],'ko');
-function cxTile(x){const r=x.r,key=cxKey(r);
- return `<button class="cxt cx-${CDX_T[r[3]]||'n'}${r[1]==='신화'?' my':''}${S.cxsel===key?' on':''}" data-cxo="${esc(key)}"${r[0]==='장신구'?` style="--c:${CF[findC(r[5].split(' ')[0])[1]][1]}"`:''} title="${esc(r[4])} — ${esc(r[6].split('\n')[0])}" aria-label="${esc(r[4])}, ${r[0]} ${CDX_K[r[2]]} ${r[1]}${r[3]?', '+r[3]:''}"><span class="cxk">${r[0]==='장신구'?'스킬 '+cxSlot(r):r[2]==='S'?'시즌1':CDX_K[r[2]]}</span><b>${esc(r[4])}</b><svg class="cxtg" viewBox="0 0 24 24" aria-hidden="true">${CXI[r[3]]}</svg></button>`}
+function cxTile(x,lab){const r=x.r,key=cxKey(r);
+ return `<button class="cxt cx-${CDX_T[r[3]]||'n'}${r[1]==='신화'?' my':''}${S.cxsel===key?' on':''}" data-cxo="${esc(key)}"${r[0]==='장신구'?` style="--c:${CF[findC(r[5].split(' ')[0])[1]][1]}"`:''} title="${esc(r[4])} — ${esc(r[6].split('\n')[0])}" aria-label="${esc(r[4])}, ${r[0]} ${CDX_K[r[2]]} ${r[1]}${r[3]?', '+r[3]:''}"><span class="cxk">${lab?lab:r[0]==='장신구'?'스킬 '+cxSlot(r):r[2]==='S'?'시즌1':CDX_K[r[2]]}</span><b>${esc(r[4])}</b><svg class="cxtg" viewBox="0 0 24 24" aria-hidden="true">${CXI[r[3]]}</svg></button>`}
 let CXW=0;function cxGeo(){const el=$('cxlist'),W=Math.max(240,(el&&el.clientWidth)||CXW||Math.min(innerWidth-48,900));CXW=W;const g=W<520?4:6;let C=Math.max(3,Math.floor((W+g)/(92+g)));const w=Math.min(116,Math.floor((W-(C-1)*g)/C));return{C,w,g}}
-function cxComb(a,G){const{C,w,g}=G,rows=[];let i=0,k=0;while(i<a.length){const n=k%2?C-1:C;rows.push(a.slice(i,i+n));i+=n;k++}
- return `<div class="cxhc" style="--w:${w}px;--g:${g}px;width:${C*w+(C-1)*g}px">${rows.map((r,j)=>`<div class="cxrow${j%2?' odd':''}">${r.map(cxTile).join('')}</div>`).join('')}</div>`}
+function cxComb(a,G,f){const{C,w,g}=G,rows=[];let i=0,k=0;while(i<a.length){const n=k%2?C-1:C;rows.push(a.slice(i,i+n));i+=n;k++}
+ return `<div class="cxhc" style="--w:${w}px;--g:${g}px;width:${C*w+(C-1)*g}px">${rows.map((r,j)=>`<div class="cxrow${j%2?' odd':''}">${r.map(x=>cxTile(x,f?f(x.r):'')).join('')}</div>`).join('')}</div>`}
 const cxSlot=r=>+((r[5].match(/(\d+)$/)||[])[1]||0);
 const cxBands=(p,a)=>p==='장신구'?CLS.map(c=>[c[0],a.filter(x=>x.r[5].startsWith(c[0]+' ')).sort((x,y)=>cxSlot(x.r)-cxSlot(y.r)||x.r[4].localeCompare(y.r[4],'ko')),CF[c[1]][1]]).filter(z=>z[1].length):CX_BAND.map(([bl,fn])=>[bl,a.filter(fn).sort(cxSort),'']).filter(z=>z[1].length);
 const CX_BAND=[['신화',x=>x.r[1]==='신화'],['고대',x=>x.r[1]!=='신화'&&x.r[2]==='A'],['원형',x=>x.r[1]!=='신화'&&x.r[2]==='P']];
-function cxList(){const f=cxF(),L=cxIdx.filter(x=>cxMatch(x)),any=S.cxq||f.set||CDX_F.some(([k])=>f[k]),G=cxGeo();
+const cxOS=()=>{const o=cxOnly();CXO=o?new Set([S.cxlt,...sySet(S.cxlt).keys()]):null;return o};
+function cxList(){const on=cxOS(),f=cxF(),L=cxIdx.filter(x=>cxMatch(x)),any=S.cxq||f.set||CDX_F.some(([k])=>f[k]),G=cxGeo();if(on)return syList(on,L,G);
  const sec=CDX_F[0][2].map(p=>[p,L.filter(x=>x.r[0]===p)]).filter(z=>z[1].length);
  return `<div class="cxhd"><span><b>${L.length}</b> / ${CDX.length}종</span>${f.set?`<button class="cxpill" data-cxs="">◆ ${esc(f.set)} <i aria-hidden="true">×</i></button>`:''}${any?'<button class="linkbtn" data-cxr="1">필터 초기화</button>':''}</div>
  ${sec.length?sec.map(([p,a])=>`<section class="cxsec"><h4><span>${p}</span><i>${a.length}</i></h4>${cxBands(p,a).map(([bl,b,c])=>`<div class="cxband${bl==='신화'?' my':''}"><div class="cxbl"${c?` style="color:${c}"`:''}><span>${bl}${c?' 전용':bl==='신화'?'':' 전설'}</span><i>${b.length}</i></div>${cxComb(b,G)}</div>`).join('')}</section>`).join(''):'<div class="empty">조건에 맞는 룬이 없습니다.</div>'}`}
-const cxLegend=()=>`<div class="cxlg" aria-label="읽는 법"><span><i class="cxmh cx-l"></i><i class="cxmh cx-a"></i><i class="cxmh cx-d"></i><i class="cxmh cx-n"></i>색 = 속성(빛·어둠·용·없음)</span><span><i class="cxmh my"></i>금테 = 신화</span><span>장신구는 직업 계열 색</span><span><b>위 글씨</b> = 종류</span><span><b>순서</b> 부위 → 신화·고대·원형 → 속성 → 이름 · 장신구는 직업 → 스킬 칸</span></div>`;
-const cxRO=new ResizeObserver(()=>{clearTimeout(cxLay.t);cxLay.t=setTimeout(cxLay,80)});function cxLay(){if(!$('cxlist'))return;const G=cxGeo(),c=document.querySelector('.cxhc');if(c&&c.style.getPropertyValue('--w')===G.w+'px'&&c.style.width===(G.C*G.w+(G.C-1)*G.g)+'px')return;$('cxlist').innerHTML=cxList()}
+const cxRO=new ResizeObserver(()=>{clearTimeout(cxLay.t);cxLay.t=setTimeout(cxLay,80)});function cxLay(){if(!$('cxlist'))return;const G=cxGeo(),c=document.querySelector('.cxhc');if(c&&c.style.getPropertyValue('--w')===G.w+'px'&&c.style.width===(G.C*G.w+(G.C-1)*G.g)+'px')return;$('cxlist').innerHTML=cxList();syPaint()}
 function cxHero(t,my){return `<svg class="cxhx" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="cxhg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--c);stop-opacity:.5"/><stop offset="1" style="stop-color:var(--c);stop-opacity:.04"/></linearGradient></defs>
  <g class="cxr1"><polygon points="${cxHex(92)}" class="cxo"/>${cxHex(92).split(' ').map(p=>`<circle cx="${p.split(',')[0]}" cy="${p.split(',')[1]}" r="2.6"/>`).join('')}</g>
  <g class="cxr2"><polygon points="${cxHex(74,30)}" class="cxm2"/></g><polygon points="${cxHex(56)}" fill="url(#cxhg)" class="cxin${my?' my':''}"/>
  <g transform="translate(76 76) scale(2)" class="cxgl2">${CXI[t]}</g></svg>`}
 function cxPane(r){
  if(!r){const L=cxIdx.filter(x=>cxMatch(x)),n=L.length||1,bars=[['빛','l'],['어둠','a'],['용','d'],['','n']].map(([t,c])=>[t||'속성 없음',c,L.filter(x=>x.r[3]===t).length]).filter(z=>z[2]||z[1]!=='n');
-  return `<div class="cxpi cx-n"><div class="cxhero">${cxHero('',0)}</div><div class="cxpt"><em>RUNE CODEX</em><h3>룬을 골라 보세요</h3><p class="cxlead">격자에서 룬을 누르면 효과 전문과 묶음, 직업별 사용률이 여기 나타납니다.</p></div>
+  return `<div class="cxpi cx-n"><div class="cxhero">${cxHero('',0)}</div><div class="cxpt"><em>RUNE CODEX</em><h3>룬을 골라 보세요</h3><p class="cxlead">격자에서 룬을 누르면 효과 전문과 묶음, 직업별 사용률이 여기 나타납니다. 꾹 누르면 시너지·충돌 룬만 모아 보여 줍니다.</p></div>
   <div class="cxsub">지금 목록 · ${L.length}종</div>${bars.map(([t,c,v])=>`<div class="cxbar cx-${c}"><span>${t}</span><i><s style="width:${(v/n*100).toFixed(1)}%"></s></i><b>${v}</b></div>`).join('')}
   <div class="cxbar cx-my"><span>신화</span><i><s style="width:${(L.filter(x=>x.r[1]==='신화').length/n*100).toFixed(1)}%"></s></i><b>${L.filter(x=>x.r[1]==='신화').length}</b></div></div>`}
  const[p,g,k,t,n,lb,ef,note,cu,st]=r,u=cxUse(n),rows=u?u.rows.filter(z=>z.p>0).sort((a,b)=>b.p-a.p):[];
@@ -2409,14 +2659,15 @@ function cxPane(r){
  <div class="cxpt"><em>${g==='신화'?'MYTHIC':'LEGEND'} · ${g}${st?' ★'+st:''}</em><h3>${esc(n)}</h3><div class="cxbd"><span>${p}</span><span>${CDX_K[k]}</span><span>${k==='S'?'시즌 1':'시즌 3'}</span>${t?`<span class="t">${t}</span>`:''}</div></div>
  ${lb?`<button class="cxset" data-cxs="${esc(lb)}" title="${k==='P'&&p==='장신구'?'같은 스킬 칸 룬만 보기':'같은 묶음 룬만 보기'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 20 12 12 20 4 12z"/></svg>${esc(lb)}<i>${CDX.filter(z=>z[5]===lb).length}종</i></button>`:''}
  <ul class="cxfx">${ef.split('\n').map(s=>`<li>${cxNum(s)}</li>`).join('')}</ul>${note?`<p class="cxw">${esc(note)}</p>`:''}
+ ${syPane(r)}
  <div class="cxst"><div><i>저주 확률</i><b>${esc(cu||'—')}</b></div><div><i>사용 직업</i><b>${rows.length?rows.length+'<small>/21</small>':'—'}</b></div></div>
  ${rows.length?`<div class="cxsub">직업별 사용률 <span>${RUNE_SRC} ${DATA_DATE} 주</span></div>${rows.slice(0,5).map(z=>`<div class="cxbar"><span>${esc(z.c)}</span><i><s style="width:${Math.min(100,z.p)}%"></s></i><b>${z.p}%</b></div>`).join('')}<button class="linkbtn cxgo" data-cxu="${esc(u.id||u.n)}" data-cxn="${esc(u.n)}">룬 역검색에서 전체 보기 →</button>`:''}</div>`}
-function cxSel(){const w=$('cxw');if(!w)return;const r=cxPick();w.classList.toggle('sel',!!r);$('cxp').innerHTML=cxPane(r);document.querySelectorAll('.cxt').forEach(b=>b.classList.toggle('on',b.dataset.cxo===S.cxsel))}
+function cxSel(){const w=$('cxw');if(!w)return;const r=cxPick();w.classList.toggle('sel',!!r);$('cxp').innerHTML=cxPane(r);document.querySelectorAll('.cxt').forEach(b=>b.classList.toggle('on',b.dataset.cxo===S.cxsel));syPaint()}
 function cxPaint(){if($('cxf'))$('cxf').innerHTML=cxChips();if($('cxlist'))$('cxlist').innerHTML=cxList();cxSel()}
-function pgCodex(){if(cxNarrow()&&!cxOpen)S.cxsel='';cxOpen=0;const r=cxPick();requestAnimationFrame(()=>{cxLay();cxRO.disconnect();if($('cxlist'))cxRO.observe($('cxlist'))});
+function pgCodex(){S.cxlt='';cxBk=null;if(cxNarrow()&&!cxOpen)S.cxsel='';cxOpen=0;const r=cxPick();requestAnimationFrame(()=>{cxLay();syPaint();cxRO.disconnect();if($('cxlist'))cxRO.observe($('cxlist'))});
  return `<div class="cx${r?' sel':''}" id="cxw"><div class="panel cxmain"><label class="cxs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="cxq" placeholder="룬 이름·효과·묶음 검색 — 예: 추가타, 별의 탄생" value="${esc(S.cxq||'')}" autocomplete="off" aria-label="룬 도감 검색"></label>
- <div class="cxf" id="cxf">${cxChips()}</div>${cxLegend()}<div id="cxlist">${cxList()}</div>
- ${xSrc('cx-src',`<p class="tiny">사용자 게임 캡처(${CDX_DATE}) — 룬 화면과 기억 중인 룬 카드에서 효과 글만 옮겼습니다(마도 저항·방어력 등 스펙 제외). ★10 고대 룬 66종, ★10 원형 룬 87종(무기·방어구·엠블럼), 원형 룬이 없는 시즌 1 신화 룬 12종, 장신구 원형 룬 210종(21개 직업마다 액티브 스킬 1~5번 칸에 2종씩)입니다.</p><p class="tiny">공식 업데이트 노트(12/17)의 종수와 맞춰 봤습니다. 방어구 전설 원형 룬만 공지 54종, 게임 55종(쐐기돌)입니다. '101228의 피해' 같은 고정 수치는 캡처한 격투가 캐릭터 기준이라 캐릭터마다 다를 수 있습니다. 사용률은 룬 역검색과 같은 ${RUNE_SRC} ${DATA_DATE} 주 자료입니다.</p>`,CDX_DATE)}</div>
+ <div class="cxf" id="cxf">${cxChips()}</div><div id="cxlist">${cxList()}</div>
+ ${xSrc('cx-src',`<p class="tiny">사용자 게임 캡처(${CDX_DATE}) — 룬 화면과 기억 중인 룬 카드에서 효과 글만 옮겼습니다(마도 저항·방어력 등 스펙 제외). ★10 고대 룬 66종, ★10 원형 룬 87종(무기·방어구·엠블럼), 원형 룬이 없는 시즌 1 신화 룬 12종, 장신구 원형 룬 210종(21개 직업마다 액티브 스킬 1~5번 칸에 2종씩)입니다.</p><p class="tiny">공식 업데이트 노트(12/17)의 종수와 맞춰 봤습니다. 방어구 전설 원형 룬만 공지 54종, 게임 55종(쐐기돌)입니다. '101228의 피해' 같은 고정 수치는 캡처한 격투가 캐릭터 기준이라 캐릭터마다 다를 수 있습니다. 사용률은 룬 역검색과 같은 ${RUNE_SRC} ${DATA_DATE} 주 자료입니다.</p><p class="tiny">시너지(${SY_DATE})는 위 효과 글을 읽고 정리한 앱의 해석입니다. 피해량을 계산하거나 게임에서 시험한 결과가 아니며, 확실하지 않은 해석에는 \'게임 확인 필요\'를 적었습니다. 공격력처럼 단순히 더해지기만 하는 조합은 넣지 않았습니다.</p>`,CDX_DATE)}</div>
  <aside class="cxp" id="cxp" aria-label="룬 상세">${cxPane(r)}</aside><div class="cxbg" data-cxo=""></div></div>`}
 /* ===== 데이터: 장비 제작 재료 (2026-11-01) =====
    잔영·해연 장비 76종의 재료와 수량. 나오몰리 제작비 화면을 사용자가 직접 녹화·캡처한 자료(2026-11-01)에서 읽음. 화면의 총 제작비와 74건 대조 일치
@@ -3681,10 +3932,11 @@ document.addEventListener('click',e=>{const t=e.target;let el;
  if(el=t.closest('#mdhb'))return mdHist();
  if(el=t.closest('[data-act="mdcraft"]')){S.mt='craft';S.mgt=el.dataset.t;S.mgp='all';return go('market')}
  if(el=t.closest('[data-cxf]')){const[k,v]=el.dataset.cxf.split('|'),f=cxF();f[k]=f[k]===v?'':v;save();return cxPaint()}
- if(el=t.closest('[data-cxgo]')){S.cxq='';S.cx={};S.cxsel=el.dataset.cxgo;cxOpen=1;save();return go('codex')}
- if(el=t.closest('[data-cxo]')){S.cxsel=el.dataset.cxo;save();return cxSel()}
- if(el=t.closest('[data-cxs]')){cxF().set=el.dataset.cxs;if(cxNarrow())S.cxsel='';save();cxPaint();if(el.dataset.cxs&&$('cxlist'))$('cxlist').scrollIntoView({block:'start',behavior:'smooth'});return}
- if(el=t.closest('[data-cxr]')){S.cx={};S.cxq='';if($('cxq'))$('cxq').value='';save();return cxPaint()}
+ if(el=t.closest('[data-cxgo]')){S.cxq='';S.cx={};S.cxlt='';cxBk=null;S.cxsel=el.dataset.cxgo;cxOpen=1;save();return go('codex')}
+ if(el=t.closest('[data-cxlt]')){if(cxNarrow())S.cxsel='';syToggle(el.dataset.cxlt);return}
+ if(el=t.closest('[data-cxo]')){S.cxsel=el.dataset.cxo;save();cxSel();if(!el.classList.contains('cxt')&&$('cxp'))$('cxp').scrollTop=0;return}
+ if(el=t.closest('[data-cxs]')){cxF().set=el.dataset.cxs;S.cxlt='';cxBk=null;if(cxNarrow())S.cxsel='';save();cxPaint();if(el.dataset.cxs&&$('cxlist'))$('cxlist').scrollIntoView({block:'start',behavior:'smooth'});return}
+ if(el=t.closest('[data-cxr]')){S.cx={};S.cxlt='';cxBk=null;S.cxq='';if($('cxq'))$('cxq').value='';save();return cxPaint()}
  if(el=t.closest('[data-cxu]')){S.rp='all';S.rq=el.dataset.cxn;S.rsel=el.dataset.cxu;save();return go('rune')}
  if(el=t.closest('[data-nav]'))return go(el.dataset.nav);
  if(el=t.closest('[data-cls]')){S.sel=el.dataset.cls;save();if(el.dataset.go)return go('class');render();if(innerWidth<1100)$('cdet')?.scrollIntoView({behavior:'smooth'});return}
@@ -3770,6 +4022,7 @@ document.addEventListener('input',e=>{const el=e.target;if(el.dataset&&el.datase
  if(el.dataset.mdi&&el.type!=='checkbox'&&el.tagName==='INPUT'){const[i,f]=el.dataset.mdi.split('.'),r=S.md.inv[+i];if(r&&f==='n'){r.n=Math.min(99,Number(el.value.replace(/\D/g,''))||0);save();return mdLater()}}});
 document.addEventListener('change',e=>{const el=e.target;if(el.id==='vgb'||el.id==='vgs'){S[el.id]=el.checked;save();return render()}if(el.dataset&&el.dataset.tdn){const c=S.todo.chars.find(x=>x.id===el.dataset.tdn);if(c){c.name=el.value.trim().slice(0,12)||c.name;el.value=c.name;save()}return}if(el.id==='gmk'){S.gm.k=el.value;save();gmPaint2();return}if(el.id==='gmc'){S.gm.c=el.value;save();render();return}if(el.id==='ca'||el.id==='cb'){S[el.id]=el.value;save();render()}if(el.id==='lvcs'){S.sel=el.value;save();render()}if(el.id==='lvat'||el.id==='lvpc'){const v=parseFloat(el.value);S[el.id==='lvat'?'lvAtk':'lvPct']=isFinite(v)&&v>(el.id==='lvat'?0:-100)?v:0;save();render()}
  if(el.id==='lst'||el.id==='llv'){linkCalc();S.ls=S.lk.st;save();render()}
+ if(el.id==='cxc'){S.cxc=el.value;save();return cxPaint()}
  if(el.id==='wpet'){S.wpet=+el.value;save();render()}
  if(el.id==='dgj'){const d=S.dg;d.j=RUNES[el.value]?el.value:'';if(d.j)for(const [k] of PARTS)d.r[k]=d.r[k].map(n=>dgMatch(d.j,k,n));save();return dgPaint(1)}
  if(el.dataset.dgr){const [k,i]=el.dataset.dgr.split('.');if(S.dg.r[k]&&i<S.dg.r[k].length){S.dg.r[k][+i]=el.value;save();dgPaint()}return}
@@ -3805,7 +4058,7 @@ function gsFind(q){q=ns(q);if(!q)return[];return gsIdx().filter(e=>e[4].includes
 function gsPaint(el){const box=$(el.id==='gsq'?'gsr':'msr'),v=el.value.trim();GSR=gsFind(v);if(el.id==='msq')$('msn').hidden=!!v;box.hidden=!v;if(!v)return;
  box.innerHTML=GSR.length?GSR.map((e,i)=>`<button class="gsi${i?'':' on'}" data-gs="${i}"><b>${esc(e[1])}</b><span>${e[0]}${e[2]?' · '+esc(e[2]):''}</span></button>`).join(''):'<div class="empty">찾는 결과가 없습니다.</div>'}
 function gsGo(i){const e=GSR[i];if(!e)return;const a=e[3];
- if(a.sel)S.sel=a.sel;if(a.rq!==undefined){S.rp='all';S.rq=a.rq;S.rsel=a.rsel}if(a.pq!==undefined){S.pq=a.pq;S.pf='all';S.pl=0}if(a.gq!==undefined){S.gq=a.gq;S.gs='all'}if(a.cq!==undefined){S.cxq=a.cq;S.cx={};S.cxsel=a.cs||'';cxOpen=1}
+ if(a.sel)S.sel=a.sel;if(a.rq!==undefined){S.rp='all';S.rq=a.rq;S.rsel=a.rsel}if(a.pq!==undefined){S.pq=a.pq;S.pf='all';S.pl=0}if(a.gq!==undefined){S.gq=a.gq;S.gs='all'}if(a.cq!==undefined){S.cxq=a.cq;S.cx={};S.cxlt='';cxBk=null;S.cxsel=a.cs||'';cxOpen=1}
  ['gsq','msq'].forEach(id=>{if($(id))$(id).value=''});$('gsr').hidden=true;go(a.p);document.activeElement?.blur?.()}
 function openSearch(){if(innerWidth>760){$('gsq').focus();$('gsq').select()}else{sheetPaint();$('sheet').hidden=false;$('msq').focus()}}
 document.addEventListener('input',e=>{const el=e.target;if(el.id==='gsq'||el.id==='msq')gsPaint(el)});
