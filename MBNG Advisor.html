@@ -344,7 +344,7 @@ html.omx *{transition:background-color 1.2s ease,border-color 1.2s ease!importan
 @media(max-width:620px){.cxt b{font-size:11.5px}
  .cxf{gap:6px}.cxc{flex:1 1 0;flex-direction:column;gap:0;height:40px;padding:0 2px;font-size:12px;line-height:1.3}.cxc i{font-size:10px;line-height:1.2}}
 @media(prefers-reduced-motion:reduce){.cxr1,.cxr2,.cxt.my{animation:none}}
-/* 룬 조합판 · 관계 색(--sy)은 룬 속성·신화·직업 계열 색과 겹치지 않는 색상대만 쓴다(2026-12-23 사용자 요청) */
+/* 룬 시뮬레이터 · 관계 색(--sy)은 룬 속성·신화·직업 계열 색과 겹치지 않는 색상대만 쓴다(2026-12-23 사용자 요청) */
 .cbv{margin-bottom:12px}.cbv .cxc{height:32px;font-size:13px}@media(min-width:1200px){.cbv{grid-column:1/-1;width:320px;margin:0}}
 .cbtop{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:8px;align-items:center}.cbtop select{width:100%;height:36px;font-size:12px;letter-spacing:-.02em;padding:0 22px 0 8px;background-position:right 7px center}.cbtop .btn{height:36px}
 .cbr{position:relative;width:100%;max-width:440px;aspect-ratio:1/1.16;margin:14px auto 6px;container-type:inline-size;background:radial-gradient(closest-side,rgba(111,227,193,.07),transparent 75%)}
@@ -2657,12 +2657,12 @@ function syList(on,L,G){const m=sySet(S.cxlt),v=[...m.values()],T=r=>m.get(cxKey
 function syToggle(k){const r=CDX.find(z=>cxKey(z)===k),L=$('cxlist');if(k&&S.cxlt!==k&&(!r||!sySet(k).size))return toast('이 룬은 효과 문구에 짝이 되는 조건이 없습니다.');const on=k&&S.cxlt!==k,q=v=>{S.cxq=v;if($('cxq'))$('cxq').value=v};
  if(on){if(!S.cxlt)cxBk={cx:S.cx,q:S.cxq||'',y:scrollY};S.cxlt=k;S.cx={};q('')}else{S.cxlt='';if(cxBk){S.cx=cxBk.cx;q(cxBk.q)}}
  save();cxPaint();if(!L)return;if(on){const y=L.getBoundingClientRect().top;if(y<60||y>innerHeight*.5)L.scrollIntoView({block:'start',behavior:'instant'})}else{if(cxBk)scrollTo({top:cxBk.y,behavior:'instant'});cxBk=null}}
-/* 룬 상세 창: 조합판·핵심 조합에서 룬을 꾹 누르면 그 자리에서 뜬다 */
+/* 룬 상세 창: 시뮬레이터·핵심 조합에서 룬을 꾹 누르면 그 자리에서 뜬다 */
 let rnK='';function rnOpen(k){const r=cbR(k);if(!r)return;rnK=k;let d=$('rnd');if(!d){d=document.createElement('dialog');d.id='rnd';d.className='rnd cx';d.setAttribute('aria-label','룬 상세');d.addEventListener('close',()=>rnK='');document.body.append(d)}d.innerHTML=cxPane(r);if(!d.open)d.showModal();d.scrollTop=0}
 const rnClose=()=>{const d=$('rnd');if(d&&d.open)d.close()};
 /* 꾹 누른 요소가 가리키는 룬 */
 function rnAt(e){if(!e.closest||e.closest('#rnd'))return null;const b=e.closest('[data-rk],[data-cbp],[data-cbs],[data-cm3]');if(!b)return null;const d=b.dataset,k=d.rk||d.cbp||(d.cbs!==undefined?cbB().s[+d.cbs]:cxKey(cmN(d.cm3)));return k?[b,k]:null}
-/* 꾹 누르기(0.45초): 도감은 시너지 켜기·끄기, 조합판·핵심 조합은 룬 상세 창. 움직이거나 일찍 떼면 취소되고 보통 누르기로 처리 */
+/* 꾹 누르기(0.45초): 도감은 시너지 켜기·끄기, 시뮬레이터·핵심 조합은 룬 상세 창. 움직이거나 일찍 떼면 취소되고 보통 누르기로 처리 */
 {let tm=0,el=null,x=0,y=0,done=0;const off=()=>{clearTimeout(tm);if(el)el.classList.remove('prs');el=null};
  document.addEventListener('pointerdown',e=>{off();done=0;const v=rnAt(e.target),b=v?v[0]:e.target.closest&&e.target.closest('.cxt[data-cxo]');if(!b||e.button||!e.isPrimary)return;el=b;x=e.clientX;y=e.clientY;b.classList.add('prs');tm=setTimeout(()=>{off();done=1;if(navigator.vibrate)navigator.vibrate(12);if(v)rnOpen(v[1]);else syToggle(b.dataset.cxo)},450)});
  document.addEventListener('pointermove',e=>{if(el&&Math.hypot(e.clientX-x,e.clientY-y)>10)off()});
@@ -2712,7 +2712,7 @@ function cxPane(r){
  <div class="cxpt"><em>${g==='신화'?'MYTHIC':'LEGEND'} · ${g}${st?' ★'+st:''}</em><h3>${esc(n)}</h3><div class="cxbd"><span>${p}</span><span>${CDX_K[k]}</span><span>${k==='S'?'시즌 1':'시즌 3'}</span>${t?`<span class="t">${t}</span>`:''}</div></div>
  ${lb?`<button class="cxset" data-cxs="${esc(lb)}" title="${k==='P'&&p==='장신구'?'같은 스킬 칸 룬만 보기':'같은 묶음 룬만 보기'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 20 12 12 20 4 12z"/></svg>${esc(lb)}<i>${CDX.filter(z=>z[5]===lb).length}종</i></button>`:''}
  <ul class="cxfx">${ef.split('\n').map(s=>`<li>${cxNum(s)}</li>`).join('')}</ul>${note?`<p class="cxw">${esc(note)}</p>`:''}
- ${syPane(r)}<button class="btn sm syo2" data-cbadd="${esc(cxKey(r))}"${cbB().s.includes(cxKey(r))?' disabled':''}>${cbB().s.includes(cxKey(r))?`조합판 ${S.cbd.i+1}안에 있음`:'조합판에 넣기'}</button>${cmHas(r[4])+cmHasS(r[4])?`<button class="btn sm cmls" data-cmls="${esc(r[4])}">이 룬이 든 핵심 조합 ${cmHas(r[4])+cmHasS(r[4])}개</button>`:''}
+ ${syPane(r)}<button class="btn sm syo2" data-cbadd="${esc(cxKey(r))}"${cbB().s.includes(cxKey(r))?' disabled':''}>${cbB().s.includes(cxKey(r))?`시뮬레이터 ${S.cbd.i+1}안에 있음`:'시뮬레이터에 넣기'}</button>${cmHas(r[4])+cmHasS(r[4])?`<button class="btn sm cmls" data-cmls="${esc(r[4])}">이 룬이 든 핵심 조합 ${cmHas(r[4])+cmHasS(r[4])}개</button>`:''}
  <div class="cxst"><div><i>저주 확률</i><b>${esc(cu||'—')}</b></div><div><i>사용 직업</i><b>${rows.length?rows.length+'<small>/21</small>':'—'}</b></div></div>
  ${rows.length?`<div class="cxsub">직업별 사용률 <span>${RUNE_SRC} ${DATA_DATE} 주</span></div>${rows.slice(0,5).map(z=>`<div class="cxbar"><span>${esc(z.c)}</span><i><s style="width:${Math.min(100,z.p)}%"></s></i><b>${z.p}%</b></div>`).join('')}<button class="linkbtn cxgo" data-cxu="${esc(u.id||u.n)}" data-cxn="${esc(u.n)}">룬 역검색에서 전체 보기 →</button>`:''}</div>`}
 function cxSel(){const w=$('cxw');if(!w||S.cxv)return;const r=cxPick();w.classList.toggle('sel',!!r);$('cxp').innerHTML=cxPane(r);document.querySelectorAll('.cxt').forEach(b=>b.classList.toggle('on',b.dataset.cxo===S.cxsel));syPaint()}
@@ -2722,7 +2722,7 @@ function pgCodex(){if(S.cxv==='b')return pgBoard();if(S.cxv==='c')return pgCore(
  <div class="cxf" id="cxf">${cxChips()}</div><div id="cxlist">${cxList()}</div>
  ${xSrc('cx-src',`<p class="tiny">사용자 게임 캡처(${CDX_DATE}) — 룬 화면과 기억 중인 룬 카드에서 효과 글만 옮겼습니다(마도 저항·방어력 등 스펙 제외). ★10 고대 룬 66종, ★10 원형 룬 87종(무기·방어구·엠블럼), 원형 룬이 없는 시즌 1 신화 룬 12종, 장신구 원형 룬 210종(21개 직업마다 액티브 스킬 1~5번 칸에 2종씩)입니다.</p><p class="tiny">공식 업데이트 노트(12/17)의 종수와 맞춰 봤습니다. 방어구 전설 원형 룬만 공지 54종, 게임 55종(쐐기돌)입니다. '101228의 피해' 같은 고정 수치는 캡처한 격투가 캐릭터 기준이라 캐릭터마다 다를 수 있습니다. 사용률은 룬 역검색과 같은 ${RUNE_SRC} ${DATA_DATE} 주 자료입니다.</p><p class="tiny">시너지(${SY_DATE})는 위 효과 글을 읽고 정리한 앱의 해석입니다. 피해량을 계산하거나 게임에서 시험한 결과가 아니며, 확실하지 않은 해석에는 \'게임 확인 필요\'를 적었습니다. 공격력처럼 단순히 더해지기만 하는 조합은 넣지 않았습니다.</p>`,CDX_DATE)}</div>
  <aside class="cxp" id="cxp" aria-label="룬 상세">${cxPane(r)}</aside><div class="cxbg" data-cxo=""></div></div>`}
-/* ===== 룬 조합판 (2026-12-23) =====
+/* ===== 룬 시뮬레이터 (2026-12-23) =====
    10칸(무기·엠블럼·방어구 5·장신구 3)을 고리로 놓고 두 룬 관계(SYR·SYC·SYX)를 선으로 잇는다. 1안·2안을 브라우저에 저장(S.cbd).
    cbCond는 '함께 낀 룬'만으로 정해지는 카드 조건을 센다. 전투 중 조건·직업 스킬·능력치 조건은 세지 않는다. on: true 켜짐 / false 꺼짐 / null 구성에 따라 효과가 바뀜 */
 const CB_P=['무기','엠블럼','방어구','방어구','방어구','방어구','방어구','장신구','장신구','장신구'],CB_A=[162,18,198,234,270,306,342,126,90,54];
@@ -2776,7 +2776,7 @@ function cbInfo(){const L=cbL(),n=cbCnt(L),C=cbCond(L),chip=r=>`<button class="s
  ${s1.length?`<p class="cxw">${s1.map(r=>esc(r[4])).join(', ')}: ${esc(s1[0][7].replace(/^※ /,''))}</p>`:''}
  <p class="tiny">카드 문구로 따진 이론 조합(${SY_DATE})입니다. 시너지 개수는 세기 순위가 아니며, 전투 중 조건과 능력치 조건은 세지 않습니다.</p>`}
 function cbBar(){const s=cbB().s,r=cbR(s[cbI]),nx=cbNext(cbI),p=CB_P[cbI];
- return `<div class="cbt"><h4>${p}${p==='방어구'||p==='장신구'?' '+(cbI-(p==='방어구'?1:6)):''} 칸<small>${r?esc(r[4]):'비어 있음'}</small></h4><button class="btn sm cbup" data-cbup="1">판 보기</button><button class="btn sm" data-cbx="${cbI}"${r?'':' disabled'}>빼기</button><button class="btn sm primary" data-cbn="${nx}"${nx<0||nx===cbI?' disabled':''}>다음 빈 칸</button></div><p>${r?esc(r[6]).replace(/\n/g,' '):'아래에서 룬을 누르면 이 칸에 들어갑니다. 꾹 누르면 룬 상세 설명이 뜹니다.'}</p>`}
+ return `<div class="cbt"><h4>${p}${p==='방어구'||p==='장신구'?' '+(cbI-(p==='방어구'?1:6)):''} 칸<small>${r?esc(r[4]):'비어 있음'}</small></h4><button class="btn sm cbup" data-cbup="1">고리 보기</button><button class="btn sm" data-cbx="${cbI}"${r?'':' disabled'}>빼기</button><button class="btn sm primary" data-cbn="${nx}"${nx<0||nx===cbI?' disabled':''}>다음 빈 칸</button></div><p>${r?esc(r[6]).replace(/\n/g,' '):'아래에서 룬을 누르면 이 칸에 들어갑니다. 꾹 누르면 룬 상세 설명이 뜹니다.'}</p>`}
 /* 후보: 이 칸을 뺀 나머지 룬과의 관계로 나눔. 조건을 새로 켜면 '조건', 켜져 있던 조건을 끄면 '충돌' */
 function cbCands(){const L=cbL(cbI),b=cbB(),p=CB_P[cbI],q=ns(S.cbq||''),on=C=>C.filter(c=>c.on).map(c=>c.r[4]+c.t),B0=on(cbCond(L)),P=cxIdx.filter(x=>x.r[0]===p),A=[];let cut=0;
  P.forEach(x=>{if(cbWhy(x.r,cbI)){if(!(b.c&&!syFit(x.r,b.c)))cut++;return}if(q&&!x.s.includes(q))return;const m=syRel(cxKey(x.r)),T=L.map(o=>m.get(cxKey(o))).filter(Boolean),B1=on(cbCond([...L,x.r])),up=B1.filter(k=>!B0.includes(k)&&!k.startsWith(x.r[4])).length,dn=B0.some(k=>!B1.includes(k)),y=T.filter(t=>t!=='X');if(up)y.push('A');y.sort((a,c)=>SYO.indexOf(a)-SYO.indexOf(c));A.push({r:x.r,s:x.s,n:y.length,t:dn||T.includes('X')?'X':y[0]||''})});return{A,cut}}
@@ -2791,13 +2791,13 @@ function cbPaint(list){const g=(i,h)=>{if($(i))$(i).innerHTML=h};g('cbring',cbRi
 function cbPick(i,scroll){if(i<0)return;const ch=CB_P[i]!==CB_P[cbI];cbI=i;if(ch){S.cbq='';if($('cbq'))$('cbq').value=''}cbPaint(1);if(scroll&&$('cbpick')){const y=$('cbpick').getBoundingClientRect().top;if(cxNarrow()||y<0)$('cbpick').scrollIntoView({block:'start',behavior:'smooth'})}}
 /* 직업을 바꾸면 그 직업이 못 쓰는 룬만 뺀다 */
 function cbCls(c){const b=cbB();b.c=c;let n=0;b.s=b.s.map(k=>{const r=cbR(k);if(r&&(c?!syFit(r,c):syCls(r))){n++;return''}return k});save();if(n)toast(`${c||'직업 해제'}: 맞지 않는 룬 ${n}개를 뺐습니다.`);cbPaint(1)}
-function cbAdd(k){const r=cbR(k),b=cbB();if(!r)return;const I=CB_P.map((p,i)=>i).filter(i=>CB_P[i]===r[0]);if(b.s.includes(k))return toast('이미 조합판에 있는 룬입니다.');if(I.length>1&&I.every(i=>b.s[i]))return toast(`${r[0]} 칸이 모두 찼습니다. 조합판에서 하나를 빼 주세요.`);const i=I.find(i=>!b.s[i])??I[0],w=cbWhy(r,i);if(w)return toast(w);const old=cbR(b.s[i]);b.s[i]=k;if(syCls(r))b.c=syCls(r);save();toast(`조합판 ${S.cbd.i+1}안에 넣었습니다${old?`(${old[4]} 대신)`:''} · ${b.s.filter(Boolean).length}/10`);cxSel()}
-const cbTabs=()=>`<div class="cxg cbv" role="tablist" aria-label="보기">${[['','도감'],['c','핵심 조합'],['b','조합판']].map(([v,l])=>`<button class="cxc${(S.cxv||'')===v?' on':''}" role="tab" aria-selected="${(S.cxv||'')===v}" data-cxv="${v}">${l}</button>`).join('')}</div>`;
+function cbAdd(k){const r=cbR(k),b=cbB();if(!r)return;const I=CB_P.map((p,i)=>i).filter(i=>CB_P[i]===r[0]);if(b.s.includes(k))return toast('이미 시뮬레이터에 있는 룬입니다.');if(I.length>1&&I.every(i=>b.s[i]))return toast(`${r[0]} 칸이 모두 찼습니다. 시뮬레이터에서 하나를 빼 주세요.`);const i=I.find(i=>!b.s[i])??I[0],w=cbWhy(r,i);if(w)return toast(w);const old=cbR(b.s[i]);b.s[i]=k;if(syCls(r))b.c=syCls(r);save();toast(`시뮬레이터 ${S.cbd.i+1}안에 넣었습니다${old?`(${old[4]} 대신)`:''} · ${b.s.filter(Boolean).length}/10`);cxSel()}
+const cbTabs=()=>`<div class="cxg cbv" role="tablist" aria-label="보기">${[['','도감'],['c','핵심 조합'],['b','시뮬레이터']].map(([v,l])=>`<button class="cxc${(S.cxv||'')===v?' on':''}" role="tab" aria-selected="${(S.cxv||'')===v}" data-cxv="${v}">${l}</button>`).join('')}</div>`;
 const cbRO=new ResizeObserver(()=>{clearTimeout(cbRO.t);cbRO.t=setTimeout(()=>{const w=$('cbl'),c=w&&w.querySelector('.cxhc');if(!c)return;const G=cxGeo(w);if(c.style.getPropertyValue('--w')!==G.w+'px'||c.style.width!==(G.C*G.w+(G.C-1)*G.g)+'px'){w.innerHTML=cbList();cbTiles()}},80)});
 function pgBoard(){const b=cbB();S.cxsel='';S.cbq='';if(cbI<0)cbI=Math.max(0,cbNext(9));requestAnimationFrame(()=>{cbPaint(1);cbRO.disconnect();if($('cbl'))cbRO.observe($('cbl'))});
- return `<div class="cx cbw">${cbTabs()}<div class="panel cxmain cbm"><div class="cbtop"><div class="cxg" role="group" aria-label="저장한 판">${[0,1].map(i=>`<button class="cxc${S.cbd.i===i?' on':''}" data-cbi="${i}" aria-pressed="${S.cbd.i===i}">${i+1}안<i>${S.cbd.b[i].s.filter(Boolean).length}</i></button>`).join('')}</div><button class="btn sm" data-cbclr="1">비우기</button><select id="cbcls" aria-label="직업"><option value="">직업 선택</option>${CLS.map(c=>`<option${c[0]===b.c?' selected':''}>${c[0]}</option>`).join('')}</select><button class="btn sm cbpng" id="cbpng" data-cbpng="1" title="조합판을 PNG 이미지로 저장" aria-label="조합판을 PNG 이미지로 저장"${b.s.some(Boolean)?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>PNG</button></div><div id="cbring"></div><div id="cbinfo"></div></div>
+ return `<div class="cx cbw">${cbTabs()}<div class="panel cxmain cbm"><div class="cbtop"><div class="cxg" role="group" aria-label="저장한 안">${[0,1].map(i=>`<button class="cxc${S.cbd.i===i?' on':''}" data-cbi="${i}" aria-pressed="${S.cbd.i===i}">${i+1}안<i>${S.cbd.b[i].s.filter(Boolean).length}</i></button>`).join('')}</div><button class="btn sm" data-cbclr="1">비우기</button><select id="cbcls" aria-label="직업"><option value="">직업 선택</option>${CLS.map(c=>`<option${c[0]===b.c?' selected':''}>${c[0]}</option>`).join('')}</select><button class="btn sm cbpng" id="cbpng" data-cbpng="1" title="시뮬레이터를 PNG 이미지로 저장" aria-label="시뮬레이터를 PNG 이미지로 저장"${b.s.some(Boolean)?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>PNG</button></div><div id="cbring"></div><div id="cbinfo"></div></div>
  <div class="panel cxmain cbpk" id="cbpick"><div class="cbbar" id="cbbar"></div><label class="cxs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="cbq" placeholder="넣을 룬 검색 — 예: 치명타" value="${esc(S.cbq||'')}" autocomplete="off" aria-label="넣을 룬 검색"></label><div id="cbl"></div></div></div>`}
-/* 조합판 PNG 저장: 화면 캡처가 아니라 캔버스에 다시 그린다. 왼쪽 고리·개수, 오른쪽 조건·시너지(순서대로 1~4단). 단 수는 전체가 16:10에 가깝고 빈 곳이 적은 쪽으로 고른다 */
+/* 시뮬레이터 PNG 저장: 화면 캡처가 아니라 캔버스에 다시 그린다. 왼쪽 고리·개수, 오른쪽 조건·시너지(순서대로 1~4단). 단 수는 전체가 16:10에 가깝고 빈 곳이 적은 쪽으로 고른다 */
 function cbShot(){
  const b=cbB(),L=cbL(),E=cbEdges(),cs=getComputedStyle(document.documentElement),V=n=>cs.getPropertyValue(n).trim(),FF=getComputedStyle(document.body).fontFamily,g=document.createElement('canvas').getContext('2d');
  const TC={빛:'#ecd28a',어둠:'#c2b7f6',용:'#f6aaa4','':'#9aa3b2'},SC={S:'#00e676',A:'#00d9ff',M:'#ff45f0',B:'#c6ff00',C:'#ffffff',X:'#ff1f3d'},txt=V('--txt'),mut=V('--muted'),sub=V('--subtle'),acc=V('--accent'),red=V('--red');
@@ -2827,7 +2827,7 @@ function cbShot(){
  const H=best?best.H:LH,W=best?best.W:PAD*2+LW,K=best?best.K:1,TH=H+PAD*2+HD+FTR,cv=g.canvas,Z=2;cv.width=Math.round(W*Z);cv.height=Math.round(TH*Z);g.scale(Z,Z);
  /* 바탕·머리글 */
  g.fillStyle=V('--bg1');g.fillRect(0,0,W,TH);let gr=g.createRadialGradient(PAD+LW*K/2,PAD+HD+H/2,20,PAD+LW*K/2,PAD+HD+H/2,LW*K*.75);gr.addColorStop(0,al(acc,.1));gr.addColorStop(1,al(acc,0));g.fillStyle=gr;g.fillRect(0,0,W,TH);
- hex(PAD+8,PAD+13,14,16);g.fillStyle=acc;g.fill();T(`룬 조합 ${S.cbd.i+1}안`+(b.c?' · '+b.c:''),PAD+24,PAD+14,19,750,txt);T(`${L.length}/10칸`,W-PAD,PAD+14,13,600,mut,'right');g.fillStyle=V('--line2');g.fillRect(PAD,PAD+34,W-PAD*2,1);
+ hex(PAD+8,PAD+13,14,16);g.fillStyle=acc;g.fill();T(`룬 시뮬레이터 ${S.cbd.i+1}안`+(b.c?' · '+b.c:''),PAD+24,PAD+14,19,750,txt);T(`${L.length}/10칸`,W-PAD,PAD+14,13,600,mut,'right');g.fillStyle=V('--line2');g.fillRect(PAD,PAD+34,W-PAD*2,1);
  /* 고리: 오른쪽이 길면 K배로 키워 높이를 맞춘다 */
  const top=PAD+HD,rx=0,ry=0,P=CB_XY.map(p=>[rx+p[0]/100*RW,ry+p[1]/100*RH]),n=E.filter(e=>e[2]!=='X').length,xn=E.length-n;
  g.save();g.translate(PAD,top+(H-LH*K)/2);g.scale(K,K);g.strokeStyle=V('--line2');g.lineWidth=1;g.setLineDash([2,6]);poly(CB_A.map((a,i)=>[a,P[i]]).sort((a,c)=>a[0]-c[0]).map(z=>z[1]));g.stroke();
@@ -2841,7 +2841,7 @@ function cbShot(){
  /* 오른쪽 단: 남는 높이는 카드에 고르게 나눠 아래 줄을 맞춘다 */
  if(best)split(best.M).forEach((a,i)=>{const x=PAD+LW*K+GAP+8+i*(CW+GAP),m=a.filter(z=>!z.k).length,ex=(H-ch(a))/m>44?0:(H-ch(a))/m;let o=0;a.forEach(z=>{const e=z.k?0:ex;z.d(x,top+z.y+o,z.h+e);o+=e})});
  T(`카드 문구로 따진 이론 조합 · 게임 캡처 ${CDX_DATE}`,PAD,TH-PAD+2,11,500,sub);if(best)T('MBNG Advisor · mbng-advisor.github.io/MBNG-Advisor',W-PAD,TH-PAD+2,11,600,mut,'right');return cv}
-async function cbSave(){if(!cbL().length)return toast('룬을 먼저 넣어 주세요.');try{await document.fonts?.ready;const cv=cbShot(),bl=await new Promise(r=>cv.toBlob(r,'image/png'));if(!bl)throw 0;const a=document.createElement('a'),u=URL.createObjectURL(bl);a.href=u;a.download=`룬조합판_${S.cbd.i+1}안${cbB().c?'_'+cbB().c:''}.png`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3e4);toast(`이미지를 저장했습니다 (${cv.width}×${cv.height}).`)}catch(e){toast('이미지를 만들지 못했습니다. 다른 브라우저에서 다시 시도해 주세요.')}}
+async function cbSave(){if(!cbL().length)return toast('룬을 먼저 넣어 주세요.');try{await document.fonts?.ready;const cv=cbShot(),bl=await new Promise(r=>cv.toBlob(r,'image/png'));if(!bl)throw 0;const a=document.createElement('a'),u=URL.createObjectURL(bl);a.href=u;a.download=`룬시뮬레이터_${S.cbd.i+1}안${cbB().c?'_'+cbB().c:''}.png`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3e4);toast(`이미지를 저장했습니다 (${cv.width}×${cv.height}).`)}catch(e){toast('이미지를 만들지 못했습니다. 다른 브라우저에서 다시 시도해 주세요.')}}
 /* ===== 핵심 조합 모음 (2026-12-23) =====
    카드 효과 문구로 따진 이론 조합(앱의 해석, 순위·피해량 계산 아님). 정리 문서 '룬 시너지 조합 정리' 1·2장과 같은 자료
    CMT [묶음, 핵심 1, 핵심 2, 만들어지는 효과, 세 번째 룬들] · CMS [세트, 무기, 엠블럼, 방어구 5, 맞물리는 점] */
@@ -2934,8 +2934,8 @@ function cmList(){const v=S.cmv==='s',q=ns(S.cmq||''),A=(v?CMS:CMT).map((x,i)=>(
  const M=A.map(o=>({...o,h:q?cmTh(o.x).filter(hit):[]})).filter(o=>!q||hit(o.x[1])||hit(o.x[2])||o.h.length),sec=[...new Set(M.map(o=>o.x[0]))];
  return sec.length?sec.map(s=>{const a=M.filter(o=>o.x[0]===s);return `<section class="cxsec"><h4><span>${esc(s)}</span><i>${a.length}</i></h4><div class="cmg">${a.map(({x,i,h})=>{const[a,b]=[x[1],x[2]].map(cmN);return `<button class="cmc${S.cmi===i?' on':''}" data-cmi="${i}"><span class="cmp" data-t="${cmRel(a,b)}">${cmHx(a)}${cmHx(b)}${cmHx(null,'+'+cmTh(x).length)}</span><span class="cmef">${esc(x[3])}</span>${q?`<small>${h.length?'세 번째 룬에 '+h.slice(0,2).map(esc).join(', ')+(h.length>2?` 외 ${h.length-2}`:''):'&nbsp;'}</small>`:''}</button>`}).join('')}</div></section>`}).join(''):'<div class="empty">조건에 맞는 조합이 없습니다.</div>'}
 function cmPane(){const p=cmPick(),X='<button class="cxx" data-cmi="-1" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
- if(!p)return `<div class="cxpi cx-n"><div class="cxhero">${cxHero('',0)}</div><div class="cxpt"><em>CORE COMBO</em><h3>조합을 골라 보세요</h3><p class="cxlead">${S.cmv==='s'?'세트를 누르면 맞물리는 점과 켜지는 조건이 나타납니다.':'핵심 두 룬이 만드는 효과에 세 번째 룬 하나를 더합니다.'} 고른 조합은 조합판으로 바로 불러올 수 있습니다. 룬을 꾹 누르면 상세 설명이 뜹니다.</p></div></div>`;
- const{v,x,L}=p,chip=r=>`<button class="syc cx-${CDX_T[r[3]]||'n'}" data-rk="${esc(cxKey(r))}">${esc(r[4])}</button>`,free=cbFree(),go=`<button class="btn primary cmgo" data-cmgo="1">${free<0?`${S.cbd.i+1}안을 바꿔 불러오기`:`조합판 ${free+1}안으로 불러오기`}</button>`;
+ if(!p)return `<div class="cxpi cx-n"><div class="cxhero">${cxHero('',0)}</div><div class="cxpt"><em>CORE COMBO</em><h3>조합을 골라 보세요</h3><p class="cxlead">${S.cmv==='s'?'세트를 누르면 맞물리는 점과 켜지는 조건이 나타납니다.':'핵심 두 룬이 만드는 효과에 세 번째 룬 하나를 더합니다.'} 고른 조합은 시뮬레이터로 바로 불러올 수 있습니다. 룬을 꾹 누르면 상세 설명이 뜹니다.</p></div></div>`;
+ const{v,x,L}=p,chip=r=>`<button class="syc cx-${CDX_T[r[3]]||'n'}" data-rk="${esc(cxKey(r))}">${esc(r[4])}</button>`,free=cbFree(),go=`<button class="btn primary cmgo" data-cmgo="1">${free<0?`${S.cbd.i+1}안을 바꿔 불러오기`:`시뮬레이터 ${free+1}안으로 불러오기`}</button>`;
  if(v){const C=cbCond(L),G=syGroups(L);return `<div class="cxpi cx-n">${X}<div class="cmbig">${cmMini(L)}</div><div class="cxpt"><em>FULL SET</em><h3>${esc(x[0])}</h3></div>${go}<p class="cmwhy">${esc(x[4])}</p>
   ${[['무기',0,1],['엠블럼',1,2],['방어구',2,7]].map(([t,a,b])=>`<div class="cmr"><i>${t}</i><div class="sycs">${L.slice(a,b).map(chip).join('')}</div></div>`).join('')}
   ${C.length?`<div class="cxsub">룬 구성으로 정해지는 조건</div>${cbCondUl(C)}`:''}
@@ -2955,13 +2955,13 @@ function cmWhy(a,b,n){const c=a+'|'+b;if(n==='찬란함'||n==='황혼 숨결')re
 function cmTri(L,n){const P=[[22,71],[78,71],[50,24]],E=[[0,1],[0,2],[1,2]];return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${E.map(([i,j])=>{const t=L[i]&&L[j]?cmRel(L[i],L[j]):'';return `<line${t?` data-t="${t}"`:' class="no"'} x1="${P[i][0]}" y1="${P[i][1]}" x2="${P[j][0]}" y2="${P[j][1]}"/>`}).join('')}</svg>${P.map((p,i)=>`<div style="left:${p[0]}%;top:${p[1]}%">${cmHx(L[i],n+'종')}</div>`).join('')}`}
 /* 비어 있는 판(지금 판 먼저). 없으면 -1 */
 function cbFree(){cbB();const B=S.cbd.b,e=i=>!(B[i]&&Array.isArray(B[i].s)&&B[i].s.some(Boolean));return e(S.cbd.i)?S.cbd.i:[0,1].findIndex(e)}
-let cmArm=0;function cmLoad(){const p=cmPick();if(!p)return;const f=cbFree(),i=f<0?S.cbd.i:f;if(f<0&&!(cmArm&&Date.now()-cmArm<4000)){cmArm=Date.now();return toast(`1안·2안이 모두 찼습니다. 한 번 더 누르면 ${i+1}안을 바꿉니다.`)}cmArm=0;S.cbd.i=i;S.cbd.b[i]={c:'',s:cmSlots(p.L)};S.cxv='b';S.cmi=-1;cbI=-1;save();toast(`조합판 ${i+1}안에 불러왔습니다.`);render();scrollTo({top:0,behavior:'instant'})}
+let cmArm=0;function cmLoad(){const p=cmPick();if(!p)return;const f=cbFree(),i=f<0?S.cbd.i:f;if(f<0&&!(cmArm&&Date.now()-cmArm<4000)){cmArm=Date.now();return toast(`1안·2안이 모두 찼습니다. 한 번 더 누르면 ${i+1}안을 바꿉니다.`)}cmArm=0;S.cbd.i=i;S.cbd.b[i]={c:'',s:cmSlots(p.L)};S.cxv='b';S.cmi=-1;cbI=-1;save();toast(`시뮬레이터 ${i+1}안에 불러왔습니다.`);render();scrollTo({top:0,behavior:'instant'})}
 function cmPaint(list){const w=$('cxw');if(!w)return;w.classList.toggle('sel',!!cmPick());$('cxp').innerHTML=cmPane();if(list)$('cml').innerHTML=cmList();document.querySelectorAll('.cmc').forEach(e=>e.classList.toggle('on',+e.dataset.cmi===S.cmi))}
 const cmHas=n=>CMT.filter(t=>t[1]===n||t[2]===n||cmTh(t).includes(n)).length,cmHasS=n=>CMS.filter(s=>cmSr(s).includes(n)).length;
 function pgCore(){S.cxsel='';if(cxNarrow())S.cmi=-1;const v=S.cmv==='s';
- return `<div class="cx${cmPick()?' sel':''}" id="cxw">${cbTabs()}<div class="panel cxmain"><div class="cxg" role="tablist" aria-label="조합 종류">${[['','세 룬 조합',CMT.length],['s','완성 세트',CMS.length]].map(([k,l,n])=>`<button class="cxc${(S.cmv||'')===k?' on':''}" role="tab" aria-selected="${(S.cmv||'')===k}" data-cmv="${k}">${l}<i>${n}</i></button>`).join('')}</div>
+ return `<div class="cx${cmPick()?' sel':''}" id="cxw">${cbTabs()}<div class="panel cxmain"><div class="cxg" role="tablist" aria-label="조합 종류">${[['','3룬 조합',CMT.length],['s','완성 세트',CMS.length]].map(([k,l,n])=>`<button class="cxc${(S.cmv||'')===k?' on':''}" role="tab" aria-selected="${(S.cmv||'')===k}" data-cmv="${k}">${l}<i>${n}</i></button>`).join('')}</div>
  <label class="cxs cmq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="cmq" placeholder="룬 이름으로 찾기 — 예: 용 사냥꾼" value="${esc(S.cmq||'')}" autocomplete="off" aria-label="조합 검색"></label>
- <div id="cml">${cmList()}</div>${xSrc('cm-src',`<p class="tiny">세 룬 조합은 핵심 두 룬 ${CMT.length}가지에 세 번째 룬을 하나씩 더한 572가지, 완성 세트는 ${CMS.length}개입니다. 룬 도감의 카드 효과 문구(게임 캡처 ${CDX_DATE})로 따져 앱에서 고른 이론 조합이며, 개수 제한과 칸 수는 모두 맞습니다. 순위가 아니고 피해량 계산이나 실전 검증도 아닙니다.</p>`,SY_DATE)}</div>
+ <div id="cml">${cmList()}</div>${xSrc('cm-src',`<p class="tiny">3룬 조합은 핵심 두 룬 ${CMT.length}가지에 세 번째 룬을 하나씩 더한 572가지, 완성 세트는 ${CMS.length}개입니다. 룬 도감의 카드 효과 문구(게임 캡처 ${CDX_DATE})로 따져 앱에서 고른 이론 조합이며, 개수 제한과 칸 수는 모두 맞습니다. 순위가 아니고 피해량 계산이나 실전 검증도 아닙니다.</p>`,SY_DATE)}</div>
  <aside class="cxp" id="cxp" aria-label="조합 상세">${cmPane()}</aside><div class="cxbg" data-cmi="-1"></div></div>`}
 /* ===== 데이터: 장비 제작 재료 (2026-11-01) =====
    잔영·해연 장비 76종의 재료와 수량. 나오몰리 제작비 화면을 사용자가 직접 녹화·캡처한 자료(2026-11-01)에서 읽음. 화면의 총 제작비와 74건 대조 일치
@@ -4243,7 +4243,7 @@ document.addEventListener('click',e=>{const t=e.target;let el;
  if(el=t.closest('[data-cbi]')){S.cbd.i=+el.dataset.cbi;cbI=-1;save();return render()}
  if(el=t.closest('[data-cbadd]')){cbAdd(el.dataset.cbadd);return}
  if(t.closest('[data-cbpng]'))return cbSave();
- if(el=t.closest('[data-cbclr]')){if(!cbB().s.some(Boolean))return;if(cbArm&&Date.now()-cbArm<4000){cbArm=0;cbB().s=Array(10).fill('');cbI=-1;save();toast('이 판을 비웠습니다.');return render()}cbArm=Date.now();toast('한 번 더 누르면 이 판을 비웁니다.');return}
+ if(el=t.closest('[data-cbclr]')){if(!cbB().s.some(Boolean))return;if(cbArm&&Date.now()-cbArm<4000){cbArm=0;cbB().s=Array(10).fill('');cbI=-1;save();toast(`${S.cbd.i+1}안을 비웠습니다.`);return render()}cbArm=Date.now();toast(`한 번 더 누르면 ${S.cbd.i+1}안을 비웁니다.`);return}
  if(el=t.closest('[data-cxf]')){const[k,v]=el.dataset.cxf.split('|'),f=cxF();f[k]=f[k]===v?'':v;save();return cxPaint()}
  if(el=t.closest('[data-cxgo]')){S.cxv='';S.cxq='';S.cx={};S.cxlt='';cxBk=null;S.cxsel=el.dataset.cxgo;cxOpen=1;save();return go('codex')}
  if(el=t.closest('[data-cxlt]')){if(cxNarrow())S.cxsel='';syToggle(el.dataset.cxlt);return}
