@@ -9,6 +9,21 @@
   "disclaimer": "넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.",
   "changes": [
     {
+      "date": "2026-12-29",
+      "at": "2026-12-29T09:17:11Z",
+      "auto": true,
+      "datasets": [
+        "maintenance"
+      ],
+      "summary": "점검 일정: 12/31 정기점검 06:00~11:00 공지",
+      "details": [
+        "12/31(목) 정기점검 안내 (06:00 ~ 11:00) (https://mabinogimobile.nexon.com/News/Notice/3611081)"
+      ],
+      "src": [
+        "board-notice"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "datasets": [
         "mado-gear-s3"

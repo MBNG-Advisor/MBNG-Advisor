@@ -858,5 +858,20 @@
     "src": [
       "ingame-mado-s3-craft"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "at": "2026-12-29T09:17:11Z",
+    "auto": true,
+    "datasets": [
+      "maintenance"
+    ],
+    "summary": "점검 일정: 12/31 정기점검 06:00~11:00 공지",
+    "details": [
+      "12/31(목) 정기점검 안내 (06:00 ~ 11:00) (https://mabinogimobile.nexon.com/News/Notice/3611081)"
+    ],
+    "src": [
+      "board-notice"
+    ]
   }
 ]

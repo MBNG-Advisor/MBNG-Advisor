@@ -6,7 +6,16 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:17:11 GMT</lastBuildDate>
+<item>
+<title>점검 일정 · 점검 일정: 12/31 정기점검 06:00~11:00 공지</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-6ccee06ff29edb5e</guid>
+<pubDate>Tue, 29 Dec 2026 09:17:11 GMT</pubDate>
+<category>maintenance</category>
+<description>12/31(목) 정기점검 안내 (06:00 ~ 11:00) (https://mabinogimobile.nexon.com/News/Notice/3611081)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>시즌 3 마도 저항 장비(서리·혹한) 제작 재료 · 서리·혹한 장비 76종의 재료 전체 추가: 금속·목재·가죽·옷감·실크·보석</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/mado-gear-s3/index.json</link>
@@ -567,17 +576,6 @@ NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(�
 <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 <category>link-bonus</category>
 <description>콜라보 상품 공지의 숙련 연계 언급은 변신 중 추가 공격력 미반영 안내로, 보너스 표와 무관</description>
-</item>
-<item>
-<title>소울스트림 생산·주간 구매 · 재확인: 변경 없음</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json</link>
-<guid isPermaLink="false">mbng-3400464d1a65e0c2</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
-<category>soulstream</category>
-<description>11/5 업데이트 노트의 소울스트림 언급은 멤버십 화면 안내
-소울스트림 가이드(2026-07-16 기준) 생산 구간 15개·구매 가격 4구간 전부 일치
-출처: 11/5(목) 업데이트 노트 https://mabinogimobile.nexon.com/News/Update/3575034
-출처: 소울스트림 가이드 https://mabinogimobile.nexon.com/Info/Guide/3481548</description>
 </item>
 </channel>
 </rss>
