@@ -159,7 +159,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
       "auto": false,
       "verified_at": "2026-11-09",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
       "tables": {
