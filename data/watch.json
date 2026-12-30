@@ -83,7 +83,10 @@
         "3609746": "(완료) 12/23(수) 정기점검 안내 (06:00 ~ 09:00)",
         "3609856": "12/23(수) 신규 스페셜 패키지 안내",
         "3610262": "1월 라이브 방송 사전 설문조사 안내",
-        "3611081": "12/31(목) 정기점검 안내 (06:00 ~ 11:00)"
+        "3611081": "12/31(목) 정기점검 안내 (06:00 ~ 11:00)",
+        "3611083": "1/1(금) 신규 알뜰 상품 안내",
+        "3611084": "12/31(목) 신규 스페셜 패키지 안내",
+        "3611085": "12/31(목) 서버 이전 신청권 판매 안내"
       }
     },
     "News/Update": {
@@ -103,7 +106,8 @@
         "3586879": "11/26(목) 업데이트 노트",
         "3592472": "12/3(목) 업데이트 노트",
         "3605161": "(추가) 12/17(목) 업데이트 노트",
-        "3609839": "(추가) 12/23(수) 업데이트 노트"
+        "3609839": "(추가) 12/23(수) 업데이트 노트",
+        "3614339": "12/31(목) 업데이트 노트"
       }
     }
   },
@@ -3576,6 +3580,46 @@
           "뱅가드 브리치"
         ]
       }
+    },
+    {
+      "key": "notice-3611084",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3611084",
+      "title": "12/31(목) 신규 스페셜 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3611084",
+      "date": "2026-12-30",
+      "detected_at": "2026-12-30T09:17:11Z",
+      "datasets": [
+        "soulstream"
+      ],
+      "matched": {
+        "soulstream": [
+          "소울스트림"
+        ]
+      }
+    },
+    {
+      "key": "update-3614339",
+      "kind": "post",
+      "board": "News/Update",
+      "post_id": "3614339",
+      "title": "12/31(목) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3614339",
+      "date": "2026-12-30",
+      "detected_at": "2026-12-30T09:17:05Z",
+      "datasets": [
+        "leveling-materials",
+        "season3-schedule"
+      ],
+      "matched": {
+        "leveling-materials": [
+          "메인 퀘스트"
+        ],
+        "season3-schedule": [
+          "크라테야"
+        ]
+      }
     }
   ],
   "posts": {
@@ -3782,6 +3826,27 @@
       "url": "https://mabinogimobile.nexon.com/News/Notice/3611081",
       "checked": "2026-12-30"
     },
+    "News/Notice/3611083": {
+      "hash": "22d30bfcd8a614980edf1a8966c021ccd762a22e0233b0258b5321aed017cff8",
+      "date": "2026-12-30",
+      "title": "1/1(금) 신규 알뜰 상품 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3611083",
+      "checked": "2026-12-30"
+    },
+    "News/Notice/3611084": {
+      "hash": "9415661a271494ca6f61bbb077ff224bba61b142823c6f92c8d7506542bf59a5",
+      "date": "2026-12-30",
+      "title": "12/31(목) 신규 스페셜 패키지 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3611084",
+      "checked": "2026-12-30"
+    },
+    "News/Notice/3611085": {
+      "hash": "45d771695b8d4e7caa5a52ad08a5f8a189de611b5369d4b3da38eee032101109",
+      "date": "2026-12-30",
+      "title": "12/31(목) 서버 이전 신청권 판매 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3611085",
+      "checked": "2026-12-30"
+    },
     "News/Update/3605161": {
       "hash": "ca7cb7558b018126aa2a28b953aa8d73025f8f01dbcea50a601494f1e00785a2",
       "date": "2026-12-16",
@@ -3794,6 +3859,13 @@
       "date": "2026-12-22",
       "title": "(추가) 12/23(수) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+      "checked": "2026-12-30"
+    },
+    "News/Update/3614339": {
+      "hash": "05a7c0ae8e6eae688960987e7c6fa7f99372f68afbb85239ffcb06e8a3f8004a",
+      "date": "2026-12-30",
+      "title": "12/31(목) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3614339",
       "checked": "2026-12-30"
     }
   }

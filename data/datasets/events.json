@@ -21,6 +21,66 @@
   "tables": {
     "events": [
       {
+        "id": "3614331",
+        "title": "[신년 맞이] 소원 해돋이 이벤트 안내",
+        "period": "2026.12.31(목) 점검 후 ~ 2027.1.3(일) 오전 5시 59분까지",
+        "start_date": "2026-12-31",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-03",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3614331",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3614330",
+        "title": "[신년 맞이] 운세 보고 가라냥 이벤트 안내",
+        "period": "2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-31",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3614330",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3614328",
+        "title": "[신년 맞이] 출석 이벤트 안내",
+        "period": "2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-31",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3614328",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3614327",
+        "title": "[신년 맞이] 마족 토벌 미션 이벤트 안내",
+        "period": "2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2026-12-31",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3614327",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
         "id": "3609855",
         "title": "[겨울 축제] 의상 제작 원데이 클래스 이벤트 안내",
         "period": "2026.12.24(목) 오전 6시 ~ 2027.1.7(목) 오전 5시 59분까지",

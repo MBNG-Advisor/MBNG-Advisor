@@ -25,6 +25,17 @@
           "소울스트림",
           "소울 구매"
         ]
+      },
+      {
+        "key": "notice-3611084",
+        "kind": "post",
+        "title": "12/31(목) 신규 스페셜 패키지 안내",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3611084",
+        "date": "2026-12-30",
+        "detected_at": "2026-12-30T09:17:11Z",
+        "matched": [
+          "소울스트림"
+        ]
       }
     ]
   },

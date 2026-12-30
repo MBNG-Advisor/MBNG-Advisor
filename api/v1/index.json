@@ -38,10 +38,10 @@
       "auto": true,
       "verified_at": "2026-12-30",
       "state": "ok",
-      "revision": 19,
+      "revision": 20,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 34
+        "events": 38
       }
     },
     {

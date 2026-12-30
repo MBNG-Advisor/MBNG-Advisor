@@ -6,7 +6,19 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:17:11 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:17:23 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 4건</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-c892d6fa7a69e239</guid>
+<pubDate>Wed, 30 Dec 2026 09:17:23 GMT</pubDate>
+<category>events</category>
+<description>추가: [신년 맞이] 소원 해돋이 이벤트 안내 (2026.12.31(목) 점검 후 ~ 2027.1.3(일) 오전 5시 59분까지)
+추가: [신년 맞이] 운세 보고 가라냥 이벤트 안내 (2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지)
+추가: [신년 맞이] 출석 이벤트 안내 (2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지)
+추가: [신년 맞이] 마족 토벌 미션 이벤트 안내 (2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>점검 일정 · 점검 일정: 12/31 정기점검 06:00~11:00 공지</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
@@ -568,14 +580,6 @@ NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(�
 앞부분(해금·입장·임무·부활)은 이전 본문 기록이 없어 대조하지 못했으나 주간 데이터와 무관
 이 행만 대조했으므로 verified_at은 2026-11-10 그대로 두고 사건을 reviewed로 처리
 출처: 뱅가드 브리치 가이드 https://mabinogimobile.nexon.com/Info/Guide/3344477</description>
-</item>
-<item>
-<title>숙련 연계 각인 룬 보너스 · 재확인: 변경 없음</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json</link>
-<guid isPermaLink="false">mbng-f38218e32ebb30e9</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
-<category>link-bonus</category>
-<description>콜라보 상품 공지의 숙련 연계 언급은 변신 중 추가 공격력 미반영 안내로, 보너스 표와 무관</description>
 </item>
 </channel>
 </rss>
