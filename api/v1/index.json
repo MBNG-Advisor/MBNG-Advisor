@@ -50,7 +50,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
       "auto": false,
       "verified_at": "2026-11-08",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
       "tables": {
@@ -64,7 +64,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/link-bonus.json",
       "auto": false,
       "verified_at": "2026-10-27",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/link-bonus/index.json",
       "tables": {
@@ -132,11 +132,11 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
       "auto": false,
       "verified_at": "2026-12-22",
-      "state": "check_needed",
-      "revision": 4,
+      "state": "ok",
+      "revision": 5,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
       "tables": {
-        "changes": 19
+        "changes": 20
       }
     },
     {
@@ -145,7 +145,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/soulstream.json",
       "auto": false,
       "verified_at": "2026-11-10",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/soulstream/index.json",
       "tables": {
@@ -159,7 +159,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
       "auto": false,
       "verified_at": "2026-11-09",
-      "state": "check_needed",
+      "state": "ok",
       "revision": 1,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
       "tables": {
@@ -172,8 +172,8 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/weekly.json",
       "auto": false,
       "verified_at": "2026-12-22",
-      "state": "check_needed",
-      "revision": 6,
+      "state": "ok",
+      "revision": 7,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {
         "items": 13

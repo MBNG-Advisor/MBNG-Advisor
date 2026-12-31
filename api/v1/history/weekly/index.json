@@ -11,6 +11,13 @@
   "title": "주간 숙제",
   "versions": [
     {
+      "revision": 7,
+      "date": "2027-01-01",
+      "hash": "b05f6a110fe9659d",
+      "summary": "12/23·12/31 업데이트 노트 대조: 기존 레이드 3종의 미스틱 던전 차원 열쇠가 시즌 3 열쇠로 바뀜",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/7.json"
+    },
+    {
       "revision": 6,
       "date": "2026-12-24",
       "hash": "6bd5233ffe322c88",

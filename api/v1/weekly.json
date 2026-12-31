@@ -12,71 +12,8 @@
   "description": "매주 월요일 06:00(한국 시간)에 초기화되는 주간 횟수 제한 콘텐츠와 주간 최대 횟수",
   "verified_at": "2026-12-22",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "update-3609839",
-        "kind": "post",
-        "title": "12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-22",
-        "detected_at": "2026-12-22T09:57:44Z",
-        "matched": [
-          "클리어 전리품"
-        ]
-      },
-      {
-        "key": "notice-3595154-bbc7a84",
-        "kind": "post-body-changed",
-        "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T12:17:12Z",
-        "matched": [
-          "주간 보상",
-          "주간 미션",
-          "펫 원정대",
-          "아르바이트",
-          "협동 미션"
-        ]
-      },
-      {
-        "key": "update-3609839-8009f8",
-        "kind": "post-edited",
-        "title": "(추가) 12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T01:25:10Z",
-        "matched": [
-          "클리어 전리품"
-        ]
-      },
-      {
-        "key": "update-3609839-b6d7d13",
-        "kind": "post-body-changed",
-        "title": "(추가) 12/23(수) 업데이트 노트 (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T06:01:25Z",
-        "matched": [
-          "클리어 전리품"
-        ]
-      },
-      {
-        "key": "devnote-3605317-9c3f2a",
-        "kind": "post-edited",
-        "title": "(수정) [시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
-        "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
-        "date": "2026-12-30",
-        "detected_at": "2026-12-30T04:17:10Z",
-        "matched": [
-          "주간 횟수",
-          "클리어 전리품",
-          "아르바이트",
-          "뱅가드 브리치"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "reset": "매주 월요일 06:00 (Asia/Seoul)",
@@ -269,6 +206,15 @@
       "title": "12/17(목) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
       "published": "2026-12-16"
+    },
+    {
+      "id": "upd-3609839",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "업데이트 노트",
+      "title": "12/23(수) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+      "published": "2026-12-22"
     }
   ],
   "data": {
@@ -363,10 +309,11 @@
             "from": "2026-12-21T06:00:00+09:00"
           }
         ],
-        "description": "보스별 주 1회, 난이도와 관계없이 공유. 시즌 3 기준 전리품은 크라테야만, 스카스·카브락·에이렐은 시즌 2 기준",
+        "description": "보스별 주 1회, 난이도와 관계없이 공유. 시즌 3 기준 전리품은 크라테야만, 스카스·카브락·에이렐은 시즌 2 기준(미스틱 던전 차원 열쇠만 시즌 3)",
         "src": [
           "guide-2839865",
           "upd-3605161",
+          "upd-3609839",
           "ntc-3599459",
           "notice-3605121"
         ]

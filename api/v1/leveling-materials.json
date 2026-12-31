@@ -12,64 +12,8 @@
   "description": "100레벨까지 스토리를 진행할 때 퀘스트가 요구하는 재료와 수량, 직접 만들어야 하는 요리의 재료",
   "verified_at": "2026-11-08",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "update-3609839",
-        "kind": "post",
-        "title": "12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-22",
-        "detected_at": "2026-12-22T09:57:44Z",
-        "matched": [
-          "메인 퀘스트"
-        ]
-      },
-      {
-        "key": "update-3609839-8009f8",
-        "kind": "post-edited",
-        "title": "(추가) 12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T01:25:10Z",
-        "matched": [
-          "메인 퀘스트"
-        ]
-      },
-      {
-        "key": "update-3609839-b6d7d13",
-        "kind": "post-body-changed",
-        "title": "(추가) 12/23(수) 업데이트 노트 (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T06:01:25Z",
-        "matched": [
-          "메인 퀘스트"
-        ]
-      },
-      {
-        "key": "devnote-3605317-9c3f2a",
-        "kind": "post-edited",
-        "title": "(수정) [시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
-        "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
-        "date": "2026-12-30",
-        "detected_at": "2026-12-30T04:17:10Z",
-        "matched": [
-          "메인 퀘스트"
-        ]
-      },
-      {
-        "key": "update-3614339",
-        "kind": "post",
-        "title": "12/31(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3614339",
-        "date": "2026-12-30",
-        "detected_at": "2026-12-30T09:17:05Z",
-        "matched": [
-          "메인 퀘스트"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "list_received": "2026-11-02"

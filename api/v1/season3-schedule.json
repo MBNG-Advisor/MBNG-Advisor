@@ -12,95 +12,8 @@
   "description": "시즌 3 '용의 피' 업데이트로 콘텐츠가 열리거나 끝나거나 바뀌는 시각",
   "verified_at": "2026-12-22",
   "status": {
-    "state": "check_needed",
-    "pending": [
-      {
-        "key": "update-3609839",
-        "kind": "post",
-        "title": "12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-22",
-        "detected_at": "2026-12-22T09:57:44Z",
-        "matched": [
-          "시즌3",
-          "시즌 3",
-          "나이트메어 드릴",
-          "룬다 어비스"
-        ]
-      },
-      {
-        "key": "notice-3595154-bbc7a84",
-        "kind": "post-body-changed",
-        "title": "(수정) 12월 31일(목) 서버 이전 신청권 출시 사전 안내 (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3595154",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T12:17:12Z",
-        "matched": [
-          "나이트메어 드릴"
-        ]
-      },
-      {
-        "key": "notice-3610262",
-        "kind": "post",
-        "title": "1월 라이브 방송 사전 설문조사 안내",
-        "url": "https://mabinogimobile.nexon.com/News/Notice/3610262",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T01:25:15Z",
-        "matched": [
-          "시즌3"
-        ]
-      },
-      {
-        "key": "update-3609839-8009f8",
-        "kind": "post-edited",
-        "title": "(추가) 12/23(수) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T01:25:10Z",
-        "matched": [
-          "시즌3",
-          "시즌 3",
-          "나이트메어 드릴",
-          "룬다 어비스"
-        ]
-      },
-      {
-        "key": "update-3609839-b6d7d13",
-        "kind": "post-body-changed",
-        "title": "(추가) 12/23(수) 업데이트 노트 (본문 수정)",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
-        "date": "2026-12-23",
-        "detected_at": "2026-12-23T06:01:25Z",
-        "matched": [
-          "시즌3",
-          "시즌 3",
-          "나이트메어 드릴",
-          "룬다 어비스"
-        ]
-      },
-      {
-        "key": "devnote-3605317-9c3f2a",
-        "kind": "post-edited",
-        "title": "(수정) [시즌3] 신규/복귀 모험가님을 위한 슬기로운 에린 생활 가이드 1탄",
-        "url": "https://mabinogimobile.nexon.com/News/Devnote/3605317",
-        "date": "2026-12-30",
-        "detected_at": "2026-12-30T04:17:10Z",
-        "matched": [
-          "시즌3"
-        ]
-      },
-      {
-        "key": "update-3614339",
-        "kind": "post",
-        "title": "12/31(목) 업데이트 노트",
-        "url": "https://mabinogimobile.nexon.com/News/Update/3614339",
-        "date": "2026-12-30",
-        "detected_at": "2026-12-30T09:17:05Z",
-        "matched": [
-          "크라테야"
-        ]
-      }
-    ]
+    "state": "ok",
+    "pending": []
   },
   "params": {
     "timezone": "Asia/Seoul",
@@ -150,6 +63,15 @@
       "title": "12/17(목) 업데이트 노트",
       "url": "https://mabinogimobile.nexon.com/News/Update/3605161",
       "published": "2026-12-16"
+    },
+    {
+      "id": "upd-3609839",
+      "type": "official",
+      "type_label": "넥슨 공식 공개 글",
+      "kind": "업데이트 노트",
+      "title": "12/23(수) 업데이트 노트",
+      "url": "https://mabinogimobile.nexon.com/News/Update/3609839",
+      "published": "2026-12-22"
     }
   ],
   "data": {
@@ -316,6 +238,15 @@
         "src": [
           "upd-3605161",
           "ntc-3599459"
+        ]
+      },
+      {
+        "at": "2026-12-28T06:00:00+09:00",
+        "when": "12/28(월) 06:00",
+        "area": "보상",
+        "change": "레이드 에이렐(어려움·매우 어려움)·카브락(입문·어려움·매우 어려움)·적월의 스카스(매우 어려움) 전리품의 미스틱 던전 차원 열쇠(안정된 열쇠·조각 포함)가 시즌 2 → 시즌 3",
+        "src": [
+          "upd-3609839"
         ]
       },
       {
