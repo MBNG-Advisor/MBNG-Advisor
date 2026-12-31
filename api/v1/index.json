@@ -38,7 +38,7 @@
       "auto": true,
       "verified_at": "2026-12-31",
       "state": "ok",
-      "revision": 21,
+      "revision": 22,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
         "events": 37
@@ -107,7 +107,7 @@
       "auto": true,
       "verified_at": "2026-12-31",
       "state": "ok",
-      "revision": 16,
+      "revision": 17,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
         "schedule": 26

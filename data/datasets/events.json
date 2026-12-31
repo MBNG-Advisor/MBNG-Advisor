@@ -473,13 +473,13 @@
       {
         "id": "3429301",
         "title": "(추가) 모험가의 기록 상시 이벤트 안내",
-        "period": "2026.4.23(목) ~ 별도 안내 시 까지",
+        "period": "2026.4.23(목) ~ 2026.12.31(목) 오후 11시 59분까지",
         "start_date": "2026-04-23",
         "start_time": null,
         "start_note": null,
-        "end_date": null,
-        "end_time": null,
-        "end_note": "별도 안내 시",
+        "end_date": "2026-12-31",
+        "end_time": "23:59",
+        "end_note": null,
         "url": "https://mabinogimobile.nexon.com/News/Events/3429301",
         "src": [
           "board-events"

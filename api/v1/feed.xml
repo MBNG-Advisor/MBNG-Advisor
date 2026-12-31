@@ -6,7 +6,25 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:17:39 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 02:17:18 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 변경 1건</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-d17364e79c41003f</guid>
+<pubDate>Thu, 31 Dec 2026 02:17:18 GMT</pubDate>
+<category>events</category>
+<description>변경: (추가) 모험가의 기록 상시 이벤트 안내 (2026.4.23(목) ~ 2026.12.31(목) 오후 11시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
+<item>
+<title>점검 일정 · 점검 일정: 12/31 정기점검 06:00~10:20 완료</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-773e9a0640725abe</guid>
+<pubDate>Thu, 31 Dec 2026 02:17:11 GMT</pubDate>
+<category>maintenance</category>
+<description>(완료) 12/31(목) 정기점검 안내 (06:00 ~ 10:20) (https://mabinogimobile.nexon.com/News/Notice/3611081)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 종료 1건</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
@@ -554,29 +572,6 @@ NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(�
 <category>maintenance</category>
 <description>(완료) 11/12(목) 정기점검 안내 (06:00 ~ 09:30) (https://mabinogimobile.nexon.com/News/Notice/3578822)
 출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
-</item>
-<item>
-<title>어비스 구멍 주기 · 어비스 구멍 주기 공개</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/abyss-hole/index.json</link>
-<guid isPermaLink="false">mbng-6738c9a9b3b1a7ad</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
-<category>abyss-hole</category>
-<description>15분 열림 + 닫힌 뒤 36시간 = 주기 36시간 15분(2,175분), 점검 사이에는 일정, 점검 뒤 시각 재설정(게임 확인 2026-11-10)
-회차 시각은 점검마다 바뀌어 싣지 않음
-출처: 어비스 구멍 15분 열림, 닫힌 뒤 36시간 후 재등장(주기 36시간 15분), 점검 사이 일정, 점검 뒤 시각 재설정</description>
-</item>
-<item>
-<title>점검 일정·진행 중 이벤트 · 점검 일정·진행 중 이벤트 공개(감시가 자동 갱신)</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
-<guid isPermaLink="false">mbng-66fcde79e63e7bd3</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
-<category>maintenance</category>
-<category>events</category>
-<description>점검 일정: 2026-09-01 이후 점검 공지 18건(정기 9, 임시 7, 정기점검 미진행 2)
-진행 중 이벤트: 이벤트 게시판 진행중 25건
-두 데이터는 공식 게시판을 그대로 옮기며, 감시가 1시간마다 읽어 바로 갱신
-출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice
-출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
 </item>
 </channel>
 </rss>

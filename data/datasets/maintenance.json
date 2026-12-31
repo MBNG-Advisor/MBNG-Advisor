@@ -458,17 +458,18 @@
         "kind": "정기",
         "date": "2026-12-31",
         "start": "06:00",
-        "end": "11:00",
+        "end": "10:20",
         "start_at": "2026-12-31T06:00:00+09:00",
-        "end_at": "2026-12-31T11:00:00+09:00",
-        "completed": false,
+        "end_at": "2026-12-31T10:20:00+09:00",
+        "completed": true,
         "canceled": false,
-        "title": "12/31(목) 정기점검 안내 (06:00 ~ 11:00)",
+        "title": "(완료) 12/31(목) 정기점검 안내 (06:00 ~ 10:20)",
         "url": "https://mabinogimobile.nexon.com/News/Notice/3611081",
         "posted": "2026-12-29",
         "src": [
           "board-notice"
-        ]
+        ],
+        "planned_end": "11:00"
       }
     ]
   }

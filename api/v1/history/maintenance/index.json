@@ -11,6 +11,13 @@
   "title": "점검 일정",
   "versions": [
     {
+      "revision": 17,
+      "date": "2026-12-31",
+      "hash": "cef460a46a81ea0f",
+      "summary": "점검 일정: 12/31 정기점검 06:00~10:20 완료",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/maintenance/17.json"
+    },
+    {
       "revision": 16,
       "date": "2026-12-29",
       "hash": "c1e35f322e90eab7",

@@ -24,6 +24,36 @@
       ]
     },
     {
+      "date": "2026-12-31",
+      "at": "2026-12-31T02:17:11Z",
+      "auto": true,
+      "datasets": [
+        "maintenance"
+      ],
+      "summary": "점검 일정: 12/31 정기점검 06:00~10:20 완료",
+      "details": [
+        "(완료) 12/31(목) 정기점검 안내 (06:00 ~ 10:20) (https://mabinogimobile.nexon.com/News/Notice/3611081)"
+      ],
+      "src": [
+        "board-notice"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "at": "2026-12-31T02:17:18Z",
+      "auto": true,
+      "datasets": [
+        "events"
+      ],
+      "summary": "진행 중 이벤트: 변경 1건",
+      "details": [
+        "변경: (추가) 모험가의 기록 상시 이벤트 안내 (2026.4.23(목) ~ 2026.12.31(목) 오후 11시 59분까지)"
+      ],
+      "src": [
+        "board-events"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "at": "2026-12-30T09:17:23Z",
       "auto": true,
