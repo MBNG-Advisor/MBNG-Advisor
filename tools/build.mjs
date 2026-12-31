@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -257,6 +258,13 @@ const APPGEN = {
   'maintenance': d => `const MAINT=${rowsJs(d.tables.schedule.map(r => [r.date, r.start_at, r.end_at, r.kind, r.completed ? 1 : 0, r.canceled ? 1 : 0, r.url.replace(OFF, '')]))};`
 };
 let app = rd(APP);
+// 앱 버전: CHANGELOG.md 맨 위 항목이 원본이다. 아래 항목보다 높아야 한다
+const vers = [...rd('CHANGELOG.md').matchAll(/^## (\d+)\.(\d+)\.(\d+) \((\d{4}-\d{2}-\d{2})\)\r?$/gm)].map(m => ({ n: m.slice(1, 4).map(Number), date: m[4] }));
+const VER = vers.length ? vers[0].n.join('.') : '';
+const vcmp = (a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+if (!VER) fail('CHANGELOG.md: "## 3.1.0 (2027-01-01)" 형식의 항목이 없음');
+if (vers.some((v, i) => i && vcmp(vers[i - 1].n, v.n) <= 0)) fail('CHANGELOG.md: 버전은 위로 갈수록 높아야 함');
+if (VER) { const re = /const APP_VER=\[[^\]]*\];/; if (re.test(app)) app = app.replace(re, () => `const APP_VER=['${VER}','${vers[0].date}'];`); else fail(`${APP}: APP_VER가 없음`) }
 for (const id of ids) {
   const g = APPGEN[id];
   const re = new RegExp(`/\\*@data:${id}\\*/[\\s\\S]*?/\\*@end:${id}\\*/`);
@@ -278,6 +286,12 @@ for (const [p, s] of Object.entries(out)) {
 // 원본에서 사라진 데이터의 API 파일도 찾는다
 const keep = new Set(Object.keys(out).filter(p => p.startsWith('api/v1/')).map(p => path.basename(p)));
 for (const f of fs.existsSync(path.join(ROOT, 'api/v1')) ? fs.readdirSync(path.join(ROOT, 'api/v1')) : []) if (!keep.has(f) && !fs.statSync(path.join(ROOT, 'api/v1', f)).isDirectory()) { if (CHECK) stale.push('api/v1/' + f + ' (남은 파일)'); else fs.unlinkSync(path.join(ROOT, 'api/v1', f)) }
+// 태그를 붙인 버전과 앱이 다르면 버전을 올리라고 알린다. 자동 갱신 구간(@data·@rune)은 빼고 비교하고, 태그가 없으면(CI 등) 건너뛴다
+try {
+  const bare = t => t.replace(/\r/g, '').replace(/\/\*@(?!end)[^*]+\*\/[\s\S]*?\/\*@end:[^*]+\*\//g, '');
+  const old = execFileSync('git', ['show', `v${VER}:${APP}`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'ignore'] });
+  if (bare(old) !== bare(app)) console.warn(`알림: 앱이 v${VER} 태그와 다릅니다. 배포하기 전에 CHANGELOG.md에 새 버전을 적으세요`);
+} catch {}
 if (CHECK) {
   if (stale.length) { console.error('원본과 어긋남. node tools/build.mjs 로 다시 만드세요\n- ' + stale.join('\n- ')); process.exit(1) }
   console.log(`검사 통과: 데이터 ${ids.length}종, 출처 ${Object.keys(sources).length}개`);

@@ -7,5 +7,6 @@
 - `index.html`은 GitHub Pages 주소에서 앱으로 넘겨 주는 연결 파일입니다.
 - 아이콘: 탭 아이콘은 HTML 안에 들어 있어 파일 하나만 열어도 보입니다. 홈 화면 아이콘(`icons/`, `manifest.webmanifest`)은 배포 주소에서 씁니다.
   원본은 `icons/icon-512.png`(512×512)이고, 작은 아이콘과 HTML 안의 로고는 이 파일을 줄여 만듭니다.
+- 버전 기록: `CHANGELOG.md`
 - 데이터 상태와 출처: `docs/DATA_STATUS.md.txt`, 진행 계획: `docs/ROADMAP.md.txt`
 - 입력값은 브라우저 localStorage `mbng_advisor_v3`에 저장됩니다(예전 `erin_hub_v3` 값은 처음 열 때 자동으로 옮겨집니다).
