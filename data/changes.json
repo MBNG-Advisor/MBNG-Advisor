@@ -891,5 +891,20 @@
     "src": [
       "board-events"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "at": "2026-12-31T00:17:39Z",
+    "auto": true,
+    "datasets": [
+      "events"
+    ],
+    "summary": "진행 중 이벤트: 종료 1건",
+    "details": [
+      "종료: [겨울 축제] 눈꽃 온타임 이벤트 안내"
+    ],
+    "src": [
+      "board-events"
+    ]
   }
 ]

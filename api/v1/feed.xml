@@ -6,7 +6,16 @@
 <atom:link href="https://mbng-advisor.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Wed, 30 Dec 2026 09:17:23 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:17:39 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 종료 1건</title>
+<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-c9dbfa1e66886082</guid>
+<pubDate>Thu, 31 Dec 2026 00:17:39 GMT</pubDate>
+<category>events</category>
+<description>종료: [겨울 축제] 눈꽃 온타임 이벤트 안내
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 추가 4건</title>
 <link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
@@ -568,18 +577,6 @@ NEXON NOW 페이지 주소가 바뀌어 출처 주소를 새 주소로 고침(�
 두 데이터는 공식 게시판을 그대로 옮기며, 감시가 1시간마다 읽어 바로 갱신
 출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice
 출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
-</item>
-<item>
-<title>주간 숙제 · 재확인: 변경 없음 (뱅가드 브리치 가이드 기준일 갱신)</title>
-<link>https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/weekly/index.json</link>
-<guid isPermaLink="false">mbng-b8e99487853a7251</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
-<category>weekly</category>
-<description>감시가 찾은 본문 변경(2026-11-10 21:17)은 가이드 기준일 표기 2026/11/5 → 2026/11/10
-전리품 문단(주간 최대 1번, 2026/11/9(월) 오전 6시 이후, 매주 월요일 초기화)은 이전 본문과 같고 데이터 값과 일치
-앞부분(해금·입장·임무·부활)은 이전 본문 기록이 없어 대조하지 못했으나 주간 데이터와 무관
-이 행만 대조했으므로 verified_at은 2026-11-10 그대로 두고 사건을 reviewed로 처리
-출처: 뱅가드 브리치 가이드 https://mabinogimobile.nexon.com/Info/Guide/3344477</description>
 </item>
 </channel>
 </rss>

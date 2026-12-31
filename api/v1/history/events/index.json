@@ -11,6 +11,13 @@
   "title": "진행 중 이벤트",
   "versions": [
     {
+      "revision": 21,
+      "date": "2026-12-31",
+      "hash": "1cfdda74cae51620",
+      "summary": "값 변경",
+      "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/21.json"
+    },
+    {
       "revision": 20,
       "date": "2026-12-30",
       "hash": "0266916943ed3bf6",
