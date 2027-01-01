@@ -76,8 +76,20 @@
     },
     "season3-schedule": {
       "verified_at": "2026-12-22",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "notice-3615262",
+          "kind": "post",
+          "title": "2027년 새해 맞이 감사 인사 및 쿠폰 선물 안내",
+          "url": "https://mabinogimobile.nexon.com/News/Notice/3615262",
+          "date": "2027-01-01",
+          "detected_at": "2027-01-01T03:17:07Z",
+          "matched": [
+            "시즌3"
+          ]
+        }
+      ]
     },
     "soulstream": {
       "verified_at": "2026-11-10",

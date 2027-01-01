@@ -38,10 +38,10 @@
       "auto": true,
       "verified_at": "2027-01-01",
       "state": "ok",
-      "revision": 22,
+      "revision": 23,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 37
+        "events": 38
       }
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/season3-schedule.json",
       "auto": false,
       "verified_at": "2026-12-22",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 5,
       "history": "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/history/season3-schedule/index.json",
       "tables": {

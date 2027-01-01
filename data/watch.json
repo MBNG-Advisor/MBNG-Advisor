@@ -86,7 +86,8 @@
         "3611081": "(완료) 12/31(목) 정기점검 안내 (06:00 ~ 10:20)",
         "3611083": "1/1(금) 신규 알뜰 상품 안내",
         "3611084": "12/31(목) 신규 스페셜 패키지 안내",
-        "3611085": "12/31(목) 서버 이전 신청권 판매 안내"
+        "3611085": "12/31(목) 서버 이전 신청권 판매 안내",
+        "3615262": "2027년 새해 맞이 감사 인사 및 쿠폰 선물 안내"
       }
     },
     "News/Update": {
@@ -3620,6 +3621,24 @@
           "크라테야"
         ]
       }
+    },
+    {
+      "key": "notice-3615262",
+      "kind": "post",
+      "board": "News/Notice",
+      "post_id": "3615262",
+      "title": "2027년 새해 맞이 감사 인사 및 쿠폰 선물 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3615262",
+      "date": "2027-01-01",
+      "detected_at": "2027-01-01T03:17:07Z",
+      "datasets": [
+        "season3-schedule"
+      ],
+      "matched": {
+        "season3-schedule": [
+          "시즌3"
+        ]
+      }
     }
   ],
   "posts": {
@@ -3845,6 +3864,13 @@
       "date": "2026-12-30",
       "title": "12/31(목) 서버 이전 신청권 판매 안내",
       "url": "https://mabinogimobile.nexon.com/News/Notice/3611085",
+      "checked": "2027-01-01"
+    },
+    "News/Notice/3615262": {
+      "hash": "90cbee6cb1695226408ba673052895e90b7bd5129e201c989b7ac5aebb95a757",
+      "date": "2027-01-01",
+      "title": "2027년 새해 맞이 감사 인사 및 쿠폰 선물 안내",
+      "url": "https://mabinogimobile.nexon.com/News/Notice/3615262",
       "checked": "2027-01-01"
     },
     "News/Update/3605161": {

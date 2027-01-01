@@ -51,6 +51,21 @@
         ]
       },
       {
+        "id": "3614329",
+        "title": "[신년 맞이] 온타임 이벤트 안내",
+        "period": "2027.1.1(금) 낮 12시 ~ 2027.1.14(목) 오전 5시 59분까지",
+        "start_date": "2027-01-01",
+        "start_time": "12:00",
+        "start_note": null,
+        "end_date": "2027-01-14",
+        "end_time": "05:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3614329",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
         "id": "3614328",
         "title": "[신년 맞이] 출석 이벤트 안내",
         "period": "2026.12.31(목) 점검 후 ~ 2027.1.14(목) 오전 5시 59분까지",
